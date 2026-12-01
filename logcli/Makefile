@@ -11,12 +11,12 @@ export ARCH RARCH
 
 REPONAME=grafana/loki
 PACKAGE=logcli
-VERSION=3.7.10
+VERSION=3.7.11
 RELEASE=1PGSTY
 ASSET=logcli-linux-$(ARCH).zip
 FILENAME=logcli-$(VERSION)-linux-$(ARCH).zip
-SHA256_amd64=1d68c194adc7cab3efdf18ac67a63a9286f1e9634600c97c36ab3ce614c690be
-SHA256_arm64=2aebfe4bf2128b753a3df85bfac3ae479c7f7b50d04af7b42e604897247cf368
+SHA256_amd64=105e26da6cc476a204fc7f5e65d81f9f3b8e8da15ae58da14e2b45cc5514aae9
+SHA256_arm64=94b4126170dd99e48a6a141c551ccd26c3d4ffebd8afa450d9debd9818817cca
 SHA256=$(SHA256_$(ARCH))
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(ASSET)
