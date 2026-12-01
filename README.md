@@ -21,7 +21,7 @@ Artifacts are available from the [**pigsty-infra**](https://pigsty.io/docs/repo/
 
 ## What's inside?
 
-The local APT and YUM repositories index the 28 DEBs and 28 RPMs imported on November 24 for amd64 and arm64. Previous package files are retained locally. CDN publication is pending.
+The December 1 changelog consolidates the recent updates to the signed local APT and YUM repositories. CDN publication of the latest additions is pending.
 
 Pigsty Infra RPM & DEB packages for `amd64`(`x86_64`) & `arm64`(`aarch64`).
 
@@ -33,7 +33,7 @@ release, called out inline. External-build exceptions are also noted inline.
 
 - [prometheus](https://github.com/prometheus/prometheus) : 3.16.0 (includes version-pinned upstream console templates and libraries)
 - [pushgateway](https://github.com/prometheus/pushgateway) : 1.11.4
-- [alertmanager](https://github.com/prometheus/alertmanager) : 0.35.0
+- [alertmanager](https://github.com/prometheus/alertmanager) : 0.35.1
 - [blackbox-exporter](https://github.com/prometheus/blackbox_exporter) : 0.29.1
 - [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter) : 1.5.3
 - [node-exporter](https://github.com/prometheus/node_exporter) : 1.13.1
@@ -45,17 +45,17 @@ release, called out inline. External-build exceptions are also noted inline.
 - [redis-exporter](https://github.com/oliver006/redis_exporter) : 1.99.0
 - [kafka-exporter](https://github.com/danielqsj/kafka_exporter) : 1.11.0
 - [jmx-exporter](https://github.com/prometheus/jmx_exporter) : 1.7.0 (noarch)
-- [mongodb-exporter](https://github.com/percona/mongodb_exporter) : 0.54.0
+- [mongodb-exporter](https://github.com/percona/mongodb_exporter) : 0.55.0
 - [promscale](https://github.com/timescale/promscale) : 0.17.0 (obsolete, frozen; upstream discontinued)
 - [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) : 1.157.0
-- [VictoriaLogs](https://github.com/VictoriaMetrics/VictoriaLogs) : 1.54.0
+- [VictoriaLogs](https://github.com/VictoriaMetrics/VictoriaLogs) : 1.55.0
 - [VictoriaTraces](https://github.com/VictoriaMetrics/VictoriaTraces) : 0.13.0
 - [duckdb](https://github.com/duckdb/duckdb) : 2.0.1
 - [etcd](https://github.com/etcd-io/etcd) : 3.7.4
 - [k3s](https://github.com/k3s-io/k3s) : 1.37.2 (upstream v1.37.2+k3s1) (release 2PGSTY)
 - [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.2%2Bk3s1) : 1.37.2 (amd64/arm64 system images) (release 2PGSTY)
 
-- [mtail](https://github.com/jaqx0r/mtail) : 3.4.22
+- [mtail](https://github.com/jaqx0r/mtail) : 3.4.23
 - [restic](https://github.com/restic/restic) : 0.20.0
 - [juicefs](https://github.com/juicedata/juicefs) : 1.4.2
 - [tigerfs](https://github.com/timescale/tigerfs) : 0.7.0
@@ -70,35 +70,35 @@ release, called out inline. External-build exceptions are also noted inline.
 - [pg-timetable](https://github.com/cybertec-postgresql/pg_timetable): 7.1.0
 - [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage): 1.7.0 (binary-only package; service lifecycle managed by Pigsty)
 - [ferretdb](https://github.com/FerretDB/FerretDB): 2.7.0
-- [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) 0.17.9
-- [loki](https://github.com/grafana/loki) : 3.7.10
-- [logcli](https://grafana.com/docs/loki/latest/query/logcli/) : 3.7.10
-- [loki-canary](https://grafana.com/docs/loki/latest/operations/loki-canary/) : 3.7.10
+- [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) 0.18.0
+- [loki](https://github.com/grafana/loki) : 3.7.11
+- [logcli](https://grafana.com/docs/loki/latest/query/logcli/) : 3.7.11
+- [loki-canary](https://grafana.com/docs/loki/latest/operations/loki-canary/) : 3.7.11
 - [promtail](https://github.com/grafana/loki/releases/tag/v3.6.11) : 3.6.11 (obsolete, EOL; 3.6.11 artifacts remain available; absent from Loki 3.7 releases)
-- [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/) 0.34.0
-- [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/) 1.0.2
+- [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/) 0.35.0
+- [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/) 1.0.3
 - [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/) 4.1.8
 - [grafana-plugins](https://github.com/pgsty/infra-pkg/tree/main/grafana-plugins) 13.3.1 (noarch)
 - [kafka](https://kafka.apache.org/downloads) 4.4.0
 - [caddy](https://github.com/caddyserver/caddy) 2.11.9 (creates `/usr/share/caddy` as the default document root)
-- [headscale](https://github.com/juanfont/headscale) 0.29.7
+- [headscale](https://github.com/juanfont/headscale) 0.29.8
 - [tailcat](https://github.com/tailscale/tailcat) 0.8.0
-- [hugo](https://github.com/gohugoio/hugo) 0.170.1
-- [seaweedfs](https://github.com/seaweedfs/seaweedfs) 4.55
+- [hugo](https://github.com/gohugoio/hugo) 0.171.0
+- [seaweedfs](https://github.com/seaweedfs/seaweedfs) 4.56
 - [sealos](https://github.com/labring/sealos/releases/tag/v5.0.1) 5.0.1 (`2PGSTY`; **locked / 锁定**, final Apache-2.0 stable release; no further upstream updates; locally indexed as 5.0.1-2PGSTY; historical 5.1.1 removed; APT/DNF select the locked version by default; publication pending; see [version lock](sealos/LOCKED.md))
-- [garage](https://git.deuxfleurs.fr/Deuxfleurs/garage) 2.5.0
-- [rustfs](https://github.com/rustfs/rustfs) 1.0.6 (stable release; `1PGSTY`)
+- [garage](https://git.deuxfleurs.fr/Deuxfleurs/garage) 2.6.0
+- [rustfs](https://github.com/rustfs/rustfs) 1.0.7 (stable release; `1PGSTY`)
 - [xray](https://github.com/XTLS/Xray-core) 26.11.9
 - [v2ray](https://github.com/v2fly/v2ray-core) 5.53.0
 - [gost](https://github.com/ginuerzh/gost) 2.12.0
-- [sabiql](https://github.com/riii111/sabiql) 3.1.0 (requires glibc 2.39)
-- [timescaledb-tools](https://github.com/timescale/timescaledb-tune) 0.19.1 (release `2PGSTY`; bundles timescaledb-parallel-copy 0.14.0; Go 1.27.4 source builds)
+- [sabiql](https://github.com/riii111/sabiql) 3.3.0 (requires glibc 2.39)
+- [timescaledb-tools](https://github.com/timescale/timescaledb-tune) 0.19.1 (release `3PGSTY`; bundles timescaledb-parallel-copy 0.14.1; Go 1.27.4 source builds)
 - [timescaledb-event-streamer](https://github.com/noctarius/timescaledb-event-streamer) 0.20.0
-- [agentsview](https://github.com/kenn-io/agentsview) 0.48.0
-- [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.11) 0.1.11 (T3 Code desktop; official DEBs, locally repackaged RPMs `1PGSTY`; `make t3-code` alias; glibc 2.34+, KDE capture / arm64 Cursor sandbox 2.39+)
-- [pi-coding-agent](https://github.com/earendil-works/pi) 1.6.0 (complete upstream runtime)
+- [agentsview](https://github.com/kenn-io/agentsview) 0.49.1
+- [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.13) 0.1.13 (T3 Code desktop; official DEBs, locally repackaged RPMs `1PGSTY`; `make t3-code` alias; glibc 2.34+, KDE capture / arm64 Cursor sandbox 2.39+)
+- [pi-coding-agent](https://github.com/earendil-works/pi) 1.7.0 (complete upstream runtime)
 - [codex](https://github.com/openai/codex) 0.172.0
-- [stalwart](https://github.com/stalwartlabs/stalwart) 1.2.0 (breaking database-layout change; [migration from 0.16.x required](https://stalw.art/docs/migration/upgrade-0-16/))
+- [stalwart](https://github.com/stalwartlabs/stalwart) 1.2.2 (breaking database-layout change; [migration from 0.16.x required](https://stalw.art/docs/migration/upgrade-0-16/)) Built locally. Admission is on hold pending SELv2 redistribution authorization. The repository selects 1.2.1.
 - [maddy](https://github.com/foxcpp/maddy) 0.9.8
 - [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) 1.18.0 (dual-architecture CGO source build; checksum-pinned local recipe)
 - [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest) 4.1.0
@@ -108,24 +108,23 @@ release, called out inline. External-build exceptions are also noted inline.
 - [sqlcmd](https://github.com/microsoft/go-sqlcmd) 1.11.0
 - [asciinema](https://github.com/asciinema/asciinema) 3.2.1
 - [opencode](https://github.com/anomalyco/opencode) 1.19.6-1PGSTY
-- [uv](https://github.com/astral-sh/uv) 0.13.9
+- [uv](https://github.com/astral-sh/uv) 0.13.10
 - [pgschema](https://github.com/pgplex/pgschema) 1.15.0
-- [crush](https://github.com/charmbracelet/crush) 0.102.0
+- [crush](https://github.com/charmbracelet/crush) 0.104.0
   - repacked from the official Linux archives with the FSL-1.1-MIT license, completions, and man page
 - [rclone](https://github.com/rclone/rclone) 1.76.0
 - [cloudflared](https://github.com/cloudflare/cloudflared) 2026.11.2
 - [pev2](https://github.com/dalibo/pev2/releases) 1.25.0 (noarch)
 - [pig](https://github.com/pgsty/pig) 1.11.0
-- [sow](https://github.com/pgsty/sow) 0.8.0
 - [golang](https://go.dev/dl/) 1.27.4
   - x86_64: https://go.dev/dl/go1.27.4.linux-amd64.tar.gz
   - arm64: https://go.dev/dl/go1.27.4.linux-arm64.tar.gz
-- [nodejs](https://nodejs.org/en/download/) 26.13.1 (release 1PGSTY; RPM epoch 2; npm global prefix `/usr/local`; requires `libatomic`)
-  - x86_64: https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.xz
-  - arm64: https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-arm64.tar.xz
+- [nodejs](https://nodejs.org/en/download/) 26.14.0 (release 1PGSTY; RPM epoch 2; npm global prefix `/usr/local`; requires `libatomic`)
+  - x86_64: https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz
+  - arm64: https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.xz
 
 
-- [rust-toolchain](https://www.rust-lang.org/) 1.100.0 (signed upstream toolchain, private prefix `/usr/lib/pgsty/rust`)
+- [rust-toolchain](https://www.rust-lang.org/) 1.100.1 (signed upstream toolchain, private prefix `/usr/lib/pgsty/rust`)
 - [cargo-pgrx-0191](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.1) 0.19.1 (retained exact version slot)
 - [cargo-pgrx-0192](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.2) 0.19.2 (new exact version slot; native EL8 builds)
 - [cargo-pgrx-0193](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.3) 0.19.3 (new exact version slot; 0191/0192 retained; native EL8 builds)
@@ -139,46 +138,51 @@ release, called out inline. External-build exceptions are also noted inline.
 These recipes preserve the vendor-published native DEB/RPM packages byte for
 byte, including their original release metadata.
 
-- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.273) 1.4.273 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
+- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.284) 1.4.284 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
 
 - [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_5.6) 5.6 (DEB `ivorysql-5`; RPM `ivorysql5`; PostgreSQL 18.6 kernel)
 
-- [barn](https://github.com/pgsty/barn) 1.3.0 (native packages)
-  - deb amd64: https://github.com/pgsty/barn/releases/download/v1.3.0/barn_1.3.0_linux_amd64.deb
-  - rpm amd64: https://github.com/pgsty/barn/releases/download/v1.3.0/barn_1.3.0_linux_amd64.rpm
-  - deb arm64: https://github.com/pgsty/barn/releases/download/v1.3.0/barn_1.3.0_linux_arm64.deb
-  - rpm arm64: https://github.com/pgsty/barn/releases/download/v1.3.0/barn_1.3.0_linux_arm64.rpm
-- [claude-code](https://github.com/anthropics/claude-code) 2.1.331 (official APT/DNF packages preserved byte-for-byte in `dist`. See the changelog for import status and the migration from the legacy `claude` package.)
-  - deb amd64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.331-1_amd64.deb
-  - deb arm64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.331-1_arm64.deb
-  - rpm amd64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.331-1.x86_64.rpm
-  - rpm arm64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.331-1.aarch64.rpm
-- [code](https://code.visualstudio.com/) 1.147.0
-  - deb amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/code_1.147.0-1794903003_amd64.deb
-  - deb arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/code_1.147.0-1794902973_arm64.deb
-  - rpm amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/code-1.147.0-1794903054.el8.x86_64.rpm
-  - rpm arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/code-1.147.0-1794903026.el8.aarch64.rpm
+- [barn](https://github.com/pgsty/barn) 1.4.0 (native packages)
+  - deb amd64: https://github.com/pgsty/barn/releases/download/v1.4.0/barn_1.4.0_linux_amd64.deb
+  - rpm amd64: https://github.com/pgsty/barn/releases/download/v1.4.0/barn_1.4.0_linux_amd64.rpm
+  - deb arm64: https://github.com/pgsty/barn/releases/download/v1.4.0/barn_1.4.0_linux_arm64.deb
+  - rpm arm64: https://github.com/pgsty/barn/releases/download/v1.4.0/barn_1.4.0_linux_arm64.rpm
+- [sow](https://github.com/pgsty/sow/releases/tag/v0.9.0) 0.9.0 (upstream native packages)
+  - deb amd64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow_0.9.0-1PGSTY_amd64.deb
+  - rpm amd64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow-0.9.0-1PGSTY.x86_64.rpm
+  - deb arm64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow_0.9.0-1PGSTY_arm64.deb
+  - rpm arm64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow-0.9.0-1PGSTY.aarch64.rpm
+- [claude-code](https://github.com/anthropics/claude-code) 2.1.333 (official APT/DNF packages preserved byte-for-byte in `dist`. See the changelog for import status and the migration from the legacy `claude` package.)
+  - deb amd64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.333-1_amd64.deb
+  - deb arm64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.333-1_arm64.deb
+  - rpm amd64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.333-1.x86_64.rpm
+  - rpm arm64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.333-1.aarch64.rpm
+- [code](https://code.visualstudio.com/) 1.148.0
+  - deb amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/code_1.148.0-1795526052_amd64.deb
+  - deb arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/code_1.148.0-1795525917_arm64.deb
+  - rpm amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/code-1.148.0-1795526106.el8.x86_64.rpm
+  - rpm arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/code-1.148.0-1795525969.el8.aarch64.rpm
 - [code-server](https://github.com/coder/code-server): 4.146.0
   - deb amd64: https://github.com/coder/code-server/releases/download/v4.146.0/code-server_4.146.0_amd64.deb
   - deb arm64: https://github.com/coder/code-server/releases/download/v4.146.0/code-server_4.146.0_arm64.deb
   - rpm amd64: https://github.com/coder/code-server/releases/download/v4.146.0/code-server-4.146.0-amd64.rpm
   - rpm arm64: https://github.com/coder/code-server/releases/download/v4.146.0/code-server-4.146.0-arm64.rpm
-- [grafana](https://github.com/grafana/grafana/) : 13.3.1
-  - deb amd64: https://dl.grafana.com/grafana/release/13.3.1/grafana_13.3.1_42849527790_linux_amd64.deb
-  - rpm amd64: https://dl.grafana.com/grafana/release/13.3.1/grafana_13.3.1_42849527790_linux_amd64.rpm
-  - deb arm64: https://dl.grafana.com/grafana/release/13.3.1/grafana_13.3.1_42849527790_linux_arm64.deb
-  - rpm arm64: https://dl.grafana.com/grafana/release/13.3.1/grafana_13.3.1_42849527790_linux_arm64.rpm
+- [grafana](https://github.com/grafana/grafana/) : 13.3.2
+  - deb amd64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_amd64.deb
+  - rpm amd64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_amd64.rpm
+  - deb arm64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_arm64.deb
+  - rpm arm64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_arm64.rpm
   - upstream: https://grafana.com/grafana/download?edition=oss
 - [OpenBao](https://github.com/openbao/openbao) : 2.7.3
   - deb amd64: https://github.com/openbao/openbao/releases/download/v2.7.3/openbao_2.7.3_linux_amd64.deb
   - deb arm64: https://github.com/openbao/openbao/releases/download/v2.7.3/openbao_2.7.3_linux_arm64.deb
   - rpm amd64: https://github.com/openbao/openbao/releases/download/v2.7.3/openbao_2.7.3_linux_amd64.rpm
   - rpm arm64: https://github.com/openbao/openbao/releases/download/v2.7.3/openbao_2.7.3_linux_arm64.rpm
-- [OpenTofu](https://github.com/opentofu/opentofu) : 1.13.10
-  - deb amd64: https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_amd64.deb
-  - deb arm64: https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_arm64.deb
-  - rpm amd64: https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_amd64.rpm
-  - rpm arm64: https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_arm64.rpm
+- [OpenTofu](https://github.com/opentofu/opentofu) : 1.13.11
+  - deb amd64: https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.deb
+  - deb arm64: https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.deb
+  - rpm amd64: https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.rpm
+  - rpm arm64: https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.rpm
 - [kes](https://github.com/pgsty/kes): 20261026000000.0.0 (AGPL-3.0-only; upstream native packages)
   - deb amd64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-10-26T00-00-00Z/kes_20261026000000.0.0_amd64.deb
   - deb arm64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-10-26T00-00-00Z/kes_20261026000000.0.0_arm64.deb
@@ -191,11 +195,11 @@ byte, including their original release metadata.
   - deb amd64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli_20261112000000.0.0_amd64.deb
   - deb arm64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli_20261112000000.0.0_arm64.deb
   - native layout: `/usr/local/bin/mcli` (previous repack: `/usr/bin/mcli`); preserves upstream legal files, RPM release `1`, DEB version without a release suffix; repository RPMs use the PGSTY signing key
-- [pgext](https://github.com/pgsty/pgext) 1.7.3 (PostgreSQL extension catalog CLI and web app; upstream native packages)
-  - rpm arm64: https://github.com/pgsty/pgext/releases/download/v1.7.3/pgext-1.7.3-1PGSTY.aarch64.rpm
-  - rpm amd64: https://github.com/pgsty/pgext/releases/download/v1.7.3/pgext-1.7.3-1PGSTY.x86_64.rpm
-  - deb amd64: https://github.com/pgsty/pgext/releases/download/v1.7.3/pgext_1.7.3-1PGSTY_amd64.deb
-  - deb arm64: https://github.com/pgsty/pgext/releases/download/v1.7.3/pgext_1.7.3-1PGSTY_arm64.deb
+- [pgext](https://github.com/pgsty/pgext) 1.8.0 (PostgreSQL extension catalog CLI and web app; upstream native packages)
+  - rpm arm64: https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext-1.8.0-1PGSTY.aarch64.rpm
+  - rpm amd64: https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext-1.8.0-1PGSTY.x86_64.rpm
+  - deb amd64: https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext_1.8.0-1PGSTY_amd64.deb
+  - deb arm64: https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext_1.8.0-1PGSTY_arm64.deb
 - [silo](https://github.com/pgsty/silo): 20261112000000.0.0
   - rpm arm64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo-20261112000000.0.0-1PGSTY.aarch64.rpm
   - rpm amd64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo-20261112000000.0.0-1PGSTY.x86_64.rpm
@@ -207,141 +211,151 @@ byte, including their original release metadata.
   - rpm amd64: https://github.com/pgsty/silo-console/releases/download/v2.7.2/silo-console_2.7.2_linux_amd64.rpm
   - deb arm64: https://github.com/pgsty/silo-console/releases/download/v2.7.2/silo-console_2.7.2_linux_arm64.deb
   - rpm arm64: https://github.com/pgsty/silo-console/releases/download/v2.7.2/silo-console_2.7.2_linux_arm64.rpm
-- [vector](https://github.com/vectordotdev/vector/releases) : 0.62.0
-  - deb amd64: https://github.com/vectordotdev/vector/releases/download/v0.62.0/vector_0.62.0-1_amd64.deb
-  - deb arm64: https://github.com/vectordotdev/vector/releases/download/v0.62.0/vector_0.62.0-1_arm64.deb
-  - rpm amd64: https://github.com/vectordotdev/vector/releases/download/v0.62.0/vector-0.62.0-1.x86_64.rpm
-  - rpm arm64: https://github.com/vectordotdev/vector/releases/download/v0.62.0/vector-0.62.0-1.aarch64.rpm
+- [vector](https://github.com/vectordotdev/vector/releases) : 0.63.0
+  - deb amd64: https://github.com/vectordotdev/vector/releases/download/v0.63.0/vector_0.63.0-1_amd64.deb
+  - deb arm64: https://github.com/vectordotdev/vector/releases/download/v0.63.0/vector_0.63.0-1_arm64.deb
+  - rpm amd64: https://github.com/vectordotdev/vector/releases/download/v0.63.0/vector-0.63.0-1.x86_64.rpm
+  - rpm arm64: https://github.com/vectordotdev/vector/releases/download/v0.63.0/vector-0.63.0-1.aarch64.rpm
   - warning: vendor 0.57.0 DEB upgrades may restart Vector; binaries require glibc 2.28 and are not EL7-compatible
 
 --------
 
 ## Changelog
 
-**2026-11-25**
+**2026-12-01**
 
-| Name | Old | New | Comment |
-|---|---|---|---|
-| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.48.0) | 0.47.0 | 0.48.0 | Incremental ChatGPT import from Chrome, plus Gemini and Grok imports |
-| [barn](https://github.com/pgsty/barn/releases/tag/v1.3.0) | 1.2.0 | 1.3.0 | `rocky` → Rocky 10, `ubuntu` → Ubuntu 26.04 |
-| [cargo-pgrx-0194](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.4) | — | 0.19.4 | PG13–19, Rust 1.96.0+, glibc 2.28+. For CVE-2026-6460, rebuild with patched pgrx and PG headers |
-| [cargo-pgrx-0195](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.5) | — | 0.19.5 | PG13–19, Rust 1.96.0+ |
-| [cargo-pgrx-0200](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.0) | — | 0.20.0 | PG15–19, Rust 1.99.1+, glibc 2.28+. For CVE-2026-6460, rebuild with patched pgrx and PG headers |
-| [cargo-pgrx-0201](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.1) | — | 0.20.1 | PG15–19, Rust 1.99.1+. Cross-compile with `package --bundle` |
-| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/InRelease) | 2.1.322 | 2.1.331 | |
-| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.11.2) | 2026.10.7 | 2026.11.2 | |
-| [code](https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest) | 1.146.0 | 1.147.0 | arm64 Unix socket filtering needs external `apply-seccomp` |
-| [code-server](https://github.com/coder/code-server/releases/tag/v4.146.0) | 4.145.2 | 4.146.0 | arm64 Unix socket filtering needs external `apply-seccomp` |
-| [codex](https://github.com/openai/codex/releases/tag/rust-v0.172.0) | 0.167.2 | 0.172.0 | |
-| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.102.0) | 0.100.0 | 0.102.0 | |
-| [duckdb](https://github.com/duckdb/duckdb/releases/tag/v2.0.1) | 2.0.0 | 2.0.1 | |
-| [etcd](https://github.com/etcd-io/etcd/releases/tag/v3.7.4) | 3.7.3 | 3.7.4 | |
-| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.8) | 4.1.6 | 4.1.8 | |
-| [grafana-plugins](https://grafana.com/grafana/plugins/marcusolsson-json-datasource/) | 13.3.0 | 13.3.1 | JSON datasource 1.4.4 → 1.4.5 |
-| [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.2) | 1.0.1 | 1.0.2 | |
-| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.170.1) | 0.169.0 | 0.170.1 | |
-| [logcli](https://github.com/grafana/loki/releases/tag/v3.7.10) | 3.7.9 | 3.7.10 | |
-| [loki](https://github.com/grafana/loki/releases/tag/v3.7.10) | 3.7.9 | 3.7.10 | |
-| [loki-canary](https://github.com/grafana/loki/releases/tag/v3.7.10) | 3.7.9 | 3.7.10 | |
-| [maddy](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) | 0.9.7 | 0.9.8 | |
-| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.18.0) | 1.16.0 | 1.18.0 | Requires glibc 2.28+ |
-| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.4.22) | 3.4.20 | 3.4.22 | |
-| [node-exporter](https://github.com/prometheus/node_exporter/releases/tag/v1.13.1) | 1.12.1 | 1.13.1 | |
-| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.1.0) | 3.21.0 | 4.1.0 | [Login and authorization changes](https://github.com/NpgsqlRest/NpgsqlRest/blob/v4.0.0/changelog/v4.0.0.md). x86_64 requires x86-64-v2 |
-| [openbao](https://github.com/openbao/openbao/releases/tag/v2.7.3) | 2.7.2 | 2.7.3 | |
-| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.6) | 1.19.5-2PGSTY | 1.19.6-1PGSTY | V1 channel |
-| [opentofu](https://github.com/opentofu/opentofu/releases/tag/v1.13.10) | 1.13.9 | 1.13.10 | Package `tofu` fixes GO-2026-6859 |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.273) | — | 1.4.273 | First indexed at 1.4.267. MIT source, `unknown` package license |
-| [pgbot](https://github.com/pgrundev/pgbot/releases/tag/v0.11.1) | 0.9.0 | 0.11.1 | |
-| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.7.3) | 1.7.1 | 1.7.3 | Targets PG15–19 (PG15–18 on EL8). Fixes build plans with no eligible PG version |
-| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v1.15.0) | 1.14.1 | 1.15.0 | Stable 1.x channel |
-| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.6.0) | 1.5.2 | 1.6.0 | |
-| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.6) | 16.5 | 16.6 | |
-| [redis-exporter](https://github.com/oliver006/redis_exporter/releases/tag/v1.99.0) | 1.97.0 | 1.99.0 | Fixes latency histograms and stream group metrics. Redacts Redis addresses in parse errors |
-| [restic](https://github.com/restic/restic/releases/tag/v0.20.0) | 0.19.1 | 0.20.0 | Fixes restore ownership and duplicate node checks |
-| [rust-toolchain](https://www.rust-lang.org/) | 1.99.1 | 1.100.0 | glibc 2.17+, installed under `/usr/lib/pgsty/rust` |
-| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.6) | 1.0.5 | 1.0.6 | |
-| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.1.0) | 3.0.3 | 3.1.0 | Requires glibc 2.39+ |
-| [sealos](https://github.com/labring/sealos/releases/tag/v5.0.1) | 5.1.1 | 5.0.1-2PGSTY | Permanently pinned to the last Apache-2.0 release. Downgrade 5.1.1 manually |
-| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.55) | 4.53 | 4.55 | Packaged as `4.55.0` |
-| [sow](https://github.com/pgsty/sow/releases/tag/v0.8.0) | 0.7.1 | 0.8.0 | R2 GC logs candidates by default. Finish interrupted local GC on 0.7.1 before upgrading |
-| [sql-studio](https://github.com/frectonz/sql-studio/releases/tag/0.1.54) | 0.1.53 | 0.1.54 | |
-| [sqlcmd](https://github.com/microsoft/go-sqlcmd/releases/tag/v1.11.0) | 1.10.0 | 1.11.0 | |
-| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.0) | 1.1.0 | 1.2.0 | Grant new default-role permissions and upgrade WebUI to 2.1.1 |
-| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.11) | — | 0.1.11 | First indexed. Core helpers need glibc 2.34+, KDE capture and arm64 Cursor sandbox need 2.39+ |
-| [tailcat](https://github.com/tailscale/tailcat/releases/tag/v0.8.0) | 0.7.0 | 0.8.0 | Go client authorization now uses `Server.AllowClient` |
-| [timescaledb-tools](https://github.com/timescale/timescaledb-parallel-copy/releases/tag/v0.14.0) | 0.19.1-1PGSTY | 0.19.1-2PGSTY | parallel-copy 0.13.2 → 0.14.0. Sorting flag renamed to `-dangerously-enable-client-side-sorting` |
-| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.9) | 0.13.7 | 0.13.9 | |
-| [vector](https://github.com/vectordotdev/vector/releases/tag/v0.62.0) | 0.61.0 | 0.62.0 | [Interpolation follows parsing, some metrics removed](https://vector.dev/releases/0.62.0/#breaking-changes). MongoDB source requires 4.4+ |
-| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.54.0) | 1.53.0 | 1.54.0 | Updates vlagent and vlogscli |
-| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0) | 1.156.0 | 1.157.0 | Cluster and vmutils updated. `vmctl vm-native` requires `--vm-native-filter-time-end` |
+| Name                                                                                                            | Old           | New           | Comment                                                                             |
+|-----------------------------------------------------------------------------------------------------------------|---------------|---------------|-------------------------------------------------------------------------------------|
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.49.1)                                        | 0.47.0        | 0.49.1        |                                                                                     |
+| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.1)                                 | 0.35.0        | 0.35.1        |                                                                                     |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.4.0)                                                       | 1.2.0         | 1.4.0         | Upgrade Barn before refreshing the Rocky 10 and Ubuntu 26.04 catalog                |
+| [cargo-pgrx-0194](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.4)                             | —             | 0.19.4        | PG13–19, rebuild extensions for CVE-2026-6460                                       |
+| [cargo-pgrx-0195](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.5)                             | —             | 0.19.5        | PG13–19, Rust 1.96+                                                                 |
+| [cargo-pgrx-0200](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.0)                             | —             | 0.20.0        | PG15–19, rebuild extensions for CVE-2026-6460                                       |
+| [cargo-pgrx-0201](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.1)                             | —             | 0.20.1        | PG15–19, Rust 1.99.1+                                                               |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz)    | 2.1.322       | 2.1.333-1     |                                                                                     |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.11.2)                                 | 2026.10.7     | 2026.11.2     |                                                                                     |
+| [code](https://code.visualstudio.com/updates)                                                                   | 1.146.0       | 1.148.0       | arm64 socket filtering needs `apply-seccomp`                                        |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.146.0)                                       | 4.145.2       | 4.146.0       | arm64 socket filtering needs `apply-seccomp`                                        |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.172.0)                                             | 0.167.2       | 0.172.0       |                                                                                     |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)                                           | 0.100.0       | 0.104.0       |                                                                                     |
+| [duckdb](https://github.com/duckdb/duckdb/releases/tag/v2.0.1)                                                  | 2.0.0         | 2.0.1         |                                                                                     |
+| [etcd](https://github.com/etcd-io/etcd/releases/tag/v3.7.4)                                                     | 3.7.3         | 3.7.4         |                                                                                     |
+| [garage](https://git.deuxfleurs.fr/Deuxfleurs/garage/releases/tag/v2.6.0)                                       | 2.5.0         | 2.6.0         |                                                                                     |
+| [grafana](https://grafana.com/grafana/download/13.3.2)                                                          | 13.3.1        | 13.3.2        |                                                                                     |
+| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.8)               | 4.1.6         | 4.1.8         |                                                                                     |
+| [grafana-plugins](https://grafana.com/grafana/plugins/marcusolsson-json-datasource/)                            | 13.3.0        | 13.3.1        | JSON datasource 1.4.5                                                               |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.35.0)      | 0.34.0        | 0.35.0        | VictoriaLogs ≥ 1.54.0                                                               |
+| [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.3) | 1.0.1         | 1.0.3         |                                                                                     |
+| [headscale](https://github.com/juanfont/headscale/releases/tag/v0.29.8)                                         | 0.29.7        | 0.29.8        | Tailscale client ≥ 1.80.0                                                           |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.0)                                                  | 0.169.0       | 0.171.0       |                                                                                     |
+| [logcli](https://github.com/grafana/loki/releases/tag/v3.7.11)                                                  | 3.7.9         | 3.7.11        |                                                                                     |
+| [loki](https://github.com/grafana/loki/releases/tag/v3.7.11)                                                    | 3.7.9         | 3.7.11        |                                                                                     |
+| [loki-canary](https://github.com/grafana/loki/releases/tag/v3.7.11)                                             | 3.7.9         | 3.7.11        |                                                                                     |
+| [maddy](https://github.com/foxcpp/maddy/releases/tag/v0.9.8)                                                    | 0.9.7         | 0.9.8         |                                                                                     |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.18.0)                                   | 1.16.0        | 1.18.0        | glibc 2.28+                                                                         |
+| [mongodb-exporter](https://github.com/percona/mongodb_exporter/releases/tag/v0.55.0)                            | 0.54.0        | 0.55.0        |                                                                                     |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.4.23)                                                   | 3.4.20        | 3.4.23        |                                                                                     |
+| [node-exporter](https://github.com/prometheus/node_exporter/releases/tag/v1.13.1)                               | 1.12.1        | 1.13.1        |                                                                                     |
+| [nodejs](https://nodejs.org/dist/v26.14.0/)                                                                     | 26.13.1       | 26.14.0       | RPM epoch 2                                                                         |
+| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.1.0)                                      | 3.21.0        | 4.1.0         | Login and authorization changed, amd64 needs x86-64-v2                              |
+| [openbao](https://github.com/openbao/openbao/releases/tag/v2.7.3)                                               | 2.7.2         | 2.7.3         |                                                                                     |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.6)                                          | 1.19.5-2PGSTY | 1.19.6-1PGSTY |                                                                                     |
+| [opentofu](https://github.com/opentofu/opentofu/releases/tag/v1.13.11)                                          | 1.13.9        | 1.13.11       | Package `tofu`, fixes GO-2026-6859                                                  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.284)                                              | —             | 1.4.284       | Official DEBs and RPMs                                                              |
+| [pgbot](https://github.com/pgrundev/pgbot/releases/tag/v0.11.1)                                                 | 0.9.0         | 0.11.1        |                                                                                     |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.8.0)                                                     | 1.7.1         | 1.8.0         | Use `pgext repo` on build hosts                                                     |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v1.15.0)                                             | 1.14.1        | 1.15.0        |                                                                                     |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.7.0)                                     | 1.5.2         | 1.7.0         |                                                                                     |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.6)                                          | 16.5          | 16.6          |                                                                                     |
+| [redis-exporter](https://github.com/oliver006/redis_exporter/releases/tag/v1.99.0)                              | 1.97.0        | 1.99.0        |                                                                                     |
+| [restic](https://github.com/restic/restic/releases/tag/v0.20.0)                                                 | 0.19.1        | 0.20.0        |                                                                                     |
+| [rust-toolchain](https://static.rust-lang.org/dist/2026-11-27/channel-rust-stable.toml)                         | 1.99.1        | 1.100.1       | glibc ≥ 2.17                                                                        |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.7)                                                   | 1.0.5         | 1.0.7         |                                                                                     |
+| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.3.0)                                                 | 3.0.3         | 3.3.0         | glibc ≥ 2.39                                                                        |
+| [sealos](https://github.com/labring/sealos/releases/tag/v5.0.1)                                                 | 5.1.1         | 5.0.1-2PGSTY  | Apache-2.0 pin, manual downgrade                                                    |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.56)                                           | 4.53          | 4.56          | Packaged as 4.56.0                                                                  |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.9.0)                                                         | 0.7.1         | 0.9.0         | Finish interrupted GC on 0.7.1. Use `--strict` for validation                       |
+| [sql-studio](https://github.com/frectonz/sql-studio/releases/tag/0.1.54)                                        | 0.1.53        | 0.1.54        |                                                                                     |
+| [sqlcmd](https://github.com/microsoft/go-sqlcmd/releases/tag/v1.11.0)                                           | 1.10.0        | 1.11.0        |                                                                                     |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.1)                                        | 1.1.0         | 1.2.1         | 1.2.2 held pending SELv2 redistribution authorization                               |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.13)                                              | —             | 0.1.13        | glibc 2.34+ (optional helpers 2.39+)                                                |
+| [tailcat](https://github.com/tailscale/tailcat/releases/tag/v0.8.0)                                             | 0.7.0         | 0.8.0         |                                                                                     |
+| [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.0)                                   | 0.17.9        | 0.18.0        | Upgrade replicas from 0.17.6+ first. Minimum client 0.16.4                          |
+| [timescaledb-tools](https://github.com/timescale/timescaledb-parallel-copy/releases/tag/v0.14.1)                | 0.19.1-1PGSTY | 0.19.1-3PGSTY | parallel-copy 0.13.2 → 0.14.1                                                       |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.10)                                                      | 0.13.7        | 0.13.10       |                                                                                     |
+| [vector](https://vector.dev/releases/0.63.0/)                                                                   | 0.61.0        | 0.63.0        | VRL metric fields and Kubernetes CA handling changed. MongoDB source needs 4.4+     |
+| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                           | 1.53.0        | 1.55.0        |                                                                                     |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)                    | 1.156.0       | 1.157.0       | Includes cluster and vmutils. `vmctl vm-native` needs `--vm-native-filter-time-end` |
+| [vlagent](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                                 | 1.53.0        | 1.55.0        |                                                                                     |
+| [vlogscli](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                                | 1.53.0        | 1.55.0        |                                                                                     |
 
 **2026-11-12**
 
-| Name | Old | New | Comment |
-|---|---|---|---|
-| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.47.0) | 0.46.1 | 0.47.0 | |
-| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.0) | 0.34.1 | 0.35.0 | |
-| [barn](https://github.com/pgsty/barn/releases/tag/v1.2.0) | 1.1.0 | 1.2.0 | |
-| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages) | 2.1.319 | 2.1.322 | Official package. Migrate existing `claude` installs manually |
-| [code](https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest) | 1.145.2 | 1.146.0 | |
-| [codex](https://github.com/openai/codex/releases/tag/rust-v0.167.2) | 0.167.0 | 0.167.2 | Full runtime with `bwrap` |
-| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.2) | 0.55.1 | 0.55.2 | |
-| [golang](https://go.dev/dl/?mode=json) | 1.27.3 | 1.27.4 | |
-| [grafana](https://github.com/grafana/grafana/releases/tag/v13.3.1) | 13.3.0 | 13.3.1 | |
-| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_5.6) | 5.4 | 5.6 | PG 18.6. DEB `ivorysql-5`, RPM `ivorysql5` |
-| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-11-12T00-00-00Z) | 20261109000000.0.0 | 20261112000000.0.0 | |
-| [nodejs](https://nodejs.org/dist/index.json) | 24.22.1 | 26.13.1 | Node 26 LTS, RPM epoch 2, npm global prefix `/usr/local` |
-| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.5) | 1.19.5-1PGSTY | 1.19.5-2PGSTY | Packaging revision only |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.256) | — | 1.4.256 | Official DEBs and RPMs verified, pending import |
-| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.6.1) | 1.6.0 | 1.6.1 | |
-| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.0) | 1.6.0 | 1.7.0 | |
-| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.7.1) | 1.6.0 | 1.7.1 | |
-| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.5.2) | — | 1.5.2 | First indexed with full runtime |
-| [pig](https://github.com/pgsty/pig/releases/tag/v1.11.0) | 1.10.4 | 1.11.0 | Pigsty 4.6.0 support, 625 extensions in the catalog |
-| [rainfrog](https://github.com/achristmascarl/rainfrog/releases/tag/v0.4.7) | 0.4.6 | 0.4.7 | |
-| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.5) | 1.0.4 | 1.0.5 | |
-| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.0.3) | 3.0.2 | 3.0.3 | |
-| [sealos](https://github.com/labring/sealos/releases/tag/v5.1.1) | 5.0.1 | 5.1.1 | [Sustainable Use License](https://github.com/labring/sealos/blob/v5.1.1/LICENSE.md) in source, Apache 2.0 in RPM metadata |
-| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-11-12T00-00-00Z) | 20261026000000.0.0 | 20261112000000.0.0 | Embeds Console 2.7.2 |
-| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.7.2) | 2.7.0 | 2.7.2 | Matches SILO 20261112 |
-| [sow](https://github.com/pgsty/sow/releases/tag/v0.7.1) | 0.7.0 | 0.7.1 | |
-| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.1.0) | 1.0.3 | 1.1.0 | |
-| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.9) | — | 0.1.9 | Built, pending import. RPM uses the official DEB payload |
-| [timescaledb-tools](https://github.com/timescale/timescaledb-tune/releases/tag/v0.19.1) | 0.19.0 | 0.19.1 | tune 0.19.1, parallel-copy 0.13.2 |
-| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.156.0) | 1.155.0 | 1.156.0 | Updates victoria-metrics-cluster and vmutils |
-| [xray](https://github.com/XTLS/Xray-core/releases/tag/v26.11.9) | 26.10.31 | 26.11.9 | |
+| Name                                                                                                      | Old                | New                | Comment                                                       |
+|-----------------------------------------------------------------------------------------------------------|--------------------|--------------------|---------------------------------------------------------------|
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.47.0)                                  | 0.46.1             | 0.47.0             |                                                               |
+| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.0)                           | 0.34.1             | 0.35.0             |                                                               |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.2.0)                                                 | 1.1.0              | 1.2.0              |                                                               |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages) | 2.1.319            | 2.1.322            | Official package. Migrate existing `claude` installs manually |
+| [code](https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest)                       | 1.145.2            | 1.146.0            |                                                               |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.167.2)                                       | 0.167.0            | 0.167.2            | Full runtime with `bwrap`                                     |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.2)                                         | 0.55.1             | 0.55.2             |                                                               |
+| [golang](https://go.dev/dl/?mode=json)                                                                    | 1.27.3             | 1.27.4             |                                                               |
+| [grafana](https://github.com/grafana/grafana/releases/tag/v13.3.1)                                        | 13.3.0             | 13.3.1             |                                                               |
+| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_5.6)                                | 5.4                | 5.6                | PG 18.6. DEB `ivorysql-5`, RPM `ivorysql5`                    |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-11-12T00-00-00Z)                             | 20261109000000.0.0 | 20261112000000.0.0 |                                                               |
+| [nodejs](https://nodejs.org/dist/index.json)                                                              | 24.22.1            | 26.13.1            | Node 26 LTS, RPM epoch 2, npm global prefix `/usr/local`      |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.5)                                    | 1.19.5-1PGSTY      | 1.19.5-2PGSTY      | Packaging revision only                                       |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.256)                                        | —                  | 1.4.256            | Official DEBs and RPMs verified, pending import               |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.6.1)                                   | 1.6.0              | 1.6.1              |                                                               |
+| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.0)               | 1.6.0              | 1.7.0              |                                                               |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.7.1)                                               | 1.6.0              | 1.7.1              |                                                               |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.5.2)                               | —                  | 1.5.2              | First indexed with full runtime                               |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.11.0)                                                  | 1.10.4             | 1.11.0             | Pigsty 4.6.0 support, 625 extensions in the catalog           |
+| [rainfrog](https://github.com/achristmascarl/rainfrog/releases/tag/v0.4.7)                                | 0.4.6              | 0.4.7              |                                                               |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.5)                                             | 1.0.4              | 1.0.5              |                                                               |
+| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.0.3)                                           | 3.0.2              | 3.0.3              |                                                               |
+| [sealos](https://github.com/labring/sealos/releases/tag/v5.1.1)                                           | 5.0.1              | 5.1.1              | Sustainable Use License in source, Apache 2.0 in RPM          |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-11-12T00-00-00Z)                           | 20261026000000.0.0 | 20261112000000.0.0 | Embeds Console 2.7.2                                          |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.7.2)                                 | 2.7.0              | 2.7.2              | Matches SILO 20261112                                         |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.7.1)                                                   | 0.7.0              | 0.7.1              |                                                               |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.1.0)                                  | 1.0.3              | 1.1.0              |                                                               |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.9)                                         | —                  | 0.1.9              | Built, pending import. RPM uses the official DEB payload      |
+| [timescaledb-tools](https://github.com/timescale/timescaledb-tune/releases/tag/v0.19.1)                   | 0.19.0             | 0.19.1             | tune 0.19.1, parallel-copy 0.13.2                             |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.156.0)              | 1.155.0            | 1.156.0            | Updates victoria-metrics-cluster and vmutils                  |
+| [xray](https://github.com/XTLS/Xray-core/releases/tag/v26.11.9)                                           | 26.10.31           | 26.11.9            |                                                               |
 
 **2026-11-09**
 
 Consolidated the November 8 and 9 scans and rechecked PGEXT and SILO Console. Sixteen recipes have been built and verified locally, producing 62 packages (31 DEB and 31 RPM). All cover amd64/arm64 except the noarch Grafana plugin bundle. Downloads used `http://127.0.0.1:8888`. This batch has been imported into the local APT/YUM repositories; package and index signatures and checksums are verified. Online publication remains pending.
 
-| Name | Old | New | Comment |
-|---|---|---|---|
-| barn | 1.0.0 | 1.1.0 | Upstream native packages |
-| claude | 2.1.318 | 2.1.319 | Repacked for both architectures |
-| code | 1.145.1 | 1.145.2 | Upstream native packages |
-| code-server | 4.145.0 | 4.145.2 | Upstream native packages |
-| grafana-plugins | 13.2.3 | 13.3.0 | noarch; six plugins updated below |
-| grafana-victorialogs-ds | 0.33.1 | 0.34.0 | Repacked for both architectures |
-| mcli | 20261026000000.0.0 | 20261109000000.0.0 | Upstream native packages |
-| mtail | 3.4.19 | 3.4.20 | Repacked for both architectures |
-| pg-exporter | 1.5.0 | 1.6.0 | Repacked for both architectures |
-| pgext | — | 1.6.0 | New recipe; previous scan found 1.5.0 |
-| pgschema | 1.13.4 | 1.14.1 | Repacked for both architectures |
-| pgstream | 1.5.0 | 1.6.0 | Source build from pinned commit |
-| rclone | 1.75.2 | 1.76.0 | Repacked for both architectures |
-| seaweedfs | 4.52 | 4.53 | Package version: 4.53.0 |
-| silo-console | 2.6.0 | 2.7.0 | Upstream draft; local acceptance |
-| sow | 0.6.1 | 0.7.0 | Repacked for both architectures |
-| marcusolsson-dynamictext-panel | 6.3.0 | 6.3.1 | grafana-plugins |
-| marcusolsson-json-datasource | 1.4.3 | 1.4.4 | grafana-plugins |
-| volkovlabs-echarts-panel | 7.2.5 | 7.3.0 | grafana-plugins |
-| volkovlabs-form-panel | 6.3.5 | 6.3.6 | grafana-plugins |
-| volkovlabs-image-panel | 7.3.3 | 7.3.4 | grafana-plugins |
-| volkovlabs-table-panel | 3.6.8 | 3.6.9 | grafana-plugins |
-| nFPM | 2.43.1 | 2.48.0 | Build tool; three platforms cached |
-| Zig | 0.15.2 | 0.17.1 | Download only; Linux amd64/arm64 |
+| Name                           | Old                | New                | Comment                               |
+|--------------------------------|--------------------|--------------------|---------------------------------------|
+| barn                           | 1.0.0              | 1.1.0              | Upstream native packages              |
+| claude                         | 2.1.318            | 2.1.319            | Repacked for both architectures       |
+| code                           | 1.145.1            | 1.145.2            | Upstream native packages              |
+| code-server                    | 4.145.0            | 4.145.2            | Upstream native packages              |
+| grafana-plugins                | 13.2.3             | 13.3.0             | noarch; six plugins updated below     |
+| grafana-victorialogs-ds        | 0.33.1             | 0.34.0             | Repacked for both architectures       |
+| mcli                           | 20261026000000.0.0 | 20261109000000.0.0 | Upstream native packages              |
+| mtail                          | 3.4.19             | 3.4.20             | Repacked for both architectures       |
+| pg-exporter                    | 1.5.0              | 1.6.0              | Repacked for both architectures       |
+| pgext                          | —                  | 1.6.0              | New recipe; previous scan found 1.5.0 |
+| pgschema                       | 1.13.4             | 1.14.1             | Repacked for both architectures       |
+| pgstream                       | 1.5.0              | 1.6.0              | Source build from pinned commit       |
+| rclone                         | 1.75.2             | 1.76.0             | Repacked for both architectures       |
+| seaweedfs                      | 4.52               | 4.53               | Package version: 4.53.0               |
+| silo-console                   | 2.6.0              | 2.7.0              | Upstream draft; local acceptance      |
+| sow                            | 0.6.1              | 0.7.0              | Repacked for both architectures       |
+| marcusolsson-dynamictext-panel | 6.3.0              | 6.3.1              | grafana-plugins                       |
+| marcusolsson-json-datasource   | 1.4.3              | 1.4.4              | grafana-plugins                       |
+| volkovlabs-echarts-panel       | 7.2.5              | 7.3.0              | grafana-plugins                       |
+| volkovlabs-form-panel          | 6.3.5              | 6.3.6              | grafana-plugins                       |
+| volkovlabs-image-panel         | 7.3.3              | 7.3.4              | grafana-plugins                       |
+| volkovlabs-table-panel         | 3.6.8              | 3.6.9              | grafana-plugins                       |
+| nFPM                           | 2.43.1             | 2.48.0             | Build tool; three platforms cached    |
+| Zig                            | 0.15.2             | 0.17.1             | Download only; Linux amd64/arm64      |
 
 [PGEXT 1.6.0](https://github.com/pgsty/pgext/releases/tag/v1.6.0) is published, superseding the previously scanned 1.5.0, and is added as a native-package recipe. SILO Console 2.7.0 was still an upstream draft when checked; the public latest release remained 2.6.0. Its four draft assets were SHA256-verified and retained byte for byte for local acceptance. The draft was not published.
 
@@ -408,290 +422,290 @@ Consolidates the October 24 and 27 updates: 56 packages, including 5 additions. 
 
 Repository RPMs use PGSTY signatures in place of upstream signatures. APT/YUM metadata is also signed with the PGSTY key.
 
-| Name | Old | New | Comment |
-|:-----|:----|:----|:--------|
-| silo | 20261018000000.0.0 | 20261026000000.0.0 | S3 object storage |
-| silo-console | — | 2.5.1 | New standalone console |
-| mcli | 20261018000000.0.0 | 20261026000000.0.0 | Native package; /usr/local/bin/mcli |
-| kes | 20261018000000.0.0 | 20261026000000.0.0 | Key management service |
-| pig | 1.10.0 | 1.10.2 |  |
-| barn | 0.9.0 | 0.9.1 | 0.x prerelease |
-| sow | 0.6.0 | 0.6.1 |  |
-| agentsview | 0.45.0 | 0.46.1 |  |
-| blackbox-exporter | 0.29.0 | 0.29.1 |  |
-| claude | 2.1.303 | 2.1.311 | Official native binary |
-| cloudflared | 2026.10.1 | 2026.10.4 |  |
-| code | 1.142.0 | 1.143.1 |  |
-| code-server | 4.141.0 | 4.143.1 |  |
-| codex | 0.163.0 | 0.164.0 |  |
-| crush | 0.98.1 | 0.98.2 |  |
-| dblab | 0.53.0 | 0.54.0 |  |
-| duckdb | 1.5.6 | 2.0.0 |  |
-| etcd | 3.7.2 | 3.7.3 |  |
-| garage | 2.4.1 | 2.5.0 |  |
-| golang | 1.27.2 | 1.27.3 |  |
-| grafana-infinity-ds | 4.1.1 | 4.1.3 |  |
-| headscale | 0.29.5 | 0.29.6 |  |
-| juicefs | 1.4.1 | 1.4.2 |  |
-| kafka-exporter | 1.10.0 | 1.11.0 |  |
-| logcli | 3.7.8 | 3.7.9 |  |
-| loki | 3.7.8 | 3.7.9 |  |
-| loki-canary | 3.7.8 | 3.7.9 |  |
-| mcp-toolbox | 1.14.0 | 1.15.0 | CGO; glibc 2.28 |
-| mongodb-exporter | 0.53.0 | 0.54.0 |  |
-| mtail | 3.4.17 | 3.4.18 |  |
-| mysqld-exporter | 0.20.0 | 0.21.0 | Metric type changes |
-| nodejs | 24.22.0 | 24.22.1 | 24.x LTS security update |
-| openbao | 2.7.1 | 2.7.2 |  |
-| opencode | 1.19.3 | 1.19.4 | Bun security fixes |
-| opentofu | 1.13.1 | 1.13.2 | Package: tofu |
-| pev2 | 1.24.0 | 1.25.0 | noarch RPM / all DEB |
-| pg-exporter | 1.4.1 | 1.5.0 |  |
-| pgbot | — | 0.9.0 | New; beta |
-| pggo | — | 0.1.1 | New |
-| pgsync | — | 0.1.1 | New; beta |
-| pgterm | — | 0.4.0 | New; beta |
-| postgrest | 16.4 | 16.5 |  |
-| prometheus | 3.15.0 | 3.15.1 |  |
-| promtail | 3.6.7 | 3.6.11 | EOL artifact backfill |
-| redis-exporter | 1.94.0 | 1.96.0 |  |
-| rustfs | 1.0.3 | 1.0.4 |  |
-| sabiql | 3.0.1 | 3.0.2 |  |
-| seaweedfs | 4.48 | 4.51 |  |
-| stalwart | 0.16.27 | 1.0.0 | Major release |
-| uv | 0.13.1 | 0.13.5 |  |
-| vector | 0.59.0 | 0.60.0 |  |
-| victoria-metrics | 1.154.0 | 1.155.0 | Updated with cluster and vmutils |
-| victoria-metrics-cluster | 1.154.0 | 1.155.0 |  |
-| vmutils | 1.154.0 | 1.155.0 |  |
-| victoria-traces | 0.12.0 | 0.12.1 |  |
-| xray | 26.3.27 | 26.10.21 | Security update |
+| Name                     | Old                | New                | Comment                             |
+|:-------------------------|:-------------------|:-------------------|:------------------------------------|
+| silo                     | 20261018000000.0.0 | 20261026000000.0.0 | S3 object storage                   |
+| silo-console             | —                  | 2.5.1              | New standalone console              |
+| mcli                     | 20261018000000.0.0 | 20261026000000.0.0 | Native package; /usr/local/bin/mcli |
+| kes                      | 20261018000000.0.0 | 20261026000000.0.0 | Key management service              |
+| pig                      | 1.10.0             | 1.10.2             |                                     |
+| barn                     | 0.9.0              | 0.9.1              | 0.x prerelease                      |
+| sow                      | 0.6.0              | 0.6.1              |                                     |
+| agentsview               | 0.45.0             | 0.46.1             |                                     |
+| blackbox-exporter        | 0.29.0             | 0.29.1             |                                     |
+| claude                   | 2.1.303            | 2.1.311            | Official native binary              |
+| cloudflared              | 2026.10.1          | 2026.10.4          |                                     |
+| code                     | 1.142.0            | 1.143.1            |                                     |
+| code-server              | 4.141.0            | 4.143.1            |                                     |
+| codex                    | 0.163.0            | 0.164.0            |                                     |
+| crush                    | 0.98.1             | 0.98.2             |                                     |
+| dblab                    | 0.53.0             | 0.54.0             |                                     |
+| duckdb                   | 1.5.6              | 2.0.0              |                                     |
+| etcd                     | 3.7.2              | 3.7.3              |                                     |
+| garage                   | 2.4.1              | 2.5.0              |                                     |
+| golang                   | 1.27.2             | 1.27.3             |                                     |
+| grafana-infinity-ds      | 4.1.1              | 4.1.3              |                                     |
+| headscale                | 0.29.5             | 0.29.6             |                                     |
+| juicefs                  | 1.4.1              | 1.4.2              |                                     |
+| kafka-exporter           | 1.10.0             | 1.11.0             |                                     |
+| logcli                   | 3.7.8              | 3.7.9              |                                     |
+| loki                     | 3.7.8              | 3.7.9              |                                     |
+| loki-canary              | 3.7.8              | 3.7.9              |                                     |
+| mcp-toolbox              | 1.14.0             | 1.15.0             | CGO; glibc 2.28                     |
+| mongodb-exporter         | 0.53.0             | 0.54.0             |                                     |
+| mtail                    | 3.4.17             | 3.4.18             |                                     |
+| mysqld-exporter          | 0.20.0             | 0.21.0             | Metric type changes                 |
+| nodejs                   | 24.22.0            | 24.22.1            | 24.x LTS security update            |
+| openbao                  | 2.7.1              | 2.7.2              |                                     |
+| opencode                 | 1.19.3             | 1.19.4             | Bun security fixes                  |
+| opentofu                 | 1.13.1             | 1.13.2             | Package: tofu                       |
+| pev2                     | 1.24.0             | 1.25.0             | noarch RPM / all DEB                |
+| pg-exporter              | 1.4.1              | 1.5.0              |                                     |
+| pgbot                    | —                  | 0.9.0              | New; beta                           |
+| pggo                     | —                  | 0.1.1              | New                                 |
+| pgsync                   | —                  | 0.1.1              | New; beta                           |
+| pgterm                   | —                  | 0.4.0              | New; beta                           |
+| postgrest                | 16.4               | 16.5               |                                     |
+| prometheus               | 3.15.0             | 3.15.1             |                                     |
+| promtail                 | 3.6.7              | 3.6.11             | EOL artifact backfill               |
+| redis-exporter           | 1.94.0             | 1.96.0             |                                     |
+| rustfs                   | 1.0.3              | 1.0.4              |                                     |
+| sabiql                   | 3.0.1              | 3.0.2              |                                     |
+| seaweedfs                | 4.48               | 4.51               |                                     |
+| stalwart                 | 0.16.27            | 1.0.0              | Major release                       |
+| uv                       | 0.13.1             | 0.13.5             |                                     |
+| vector                   | 0.59.0             | 0.60.0             |                                     |
+| victoria-metrics         | 1.154.0            | 1.155.0            | Updated with cluster and vmutils    |
+| victoria-metrics-cluster | 1.154.0            | 1.155.0            |                                     |
+| vmutils                  | 1.154.0            | 1.155.0            |                                     |
+| victoria-traces          | 0.12.0             | 0.12.1             |                                     |
+| xray                     | 26.3.27            | 26.10.21           | Security update                     |
 
 **2026-10-19**
 
-| Name | Old | New | Comment |
-|:---|:---|:---|:---|
-| barn | — | 0.9.0 | New; upstream prerelease; native DEB/RPM for both architectures; imported locally; repository RPM copies signed |
-| claude | 2.1.301 | 2.1.303 | Official checksums and actual Linux binary versions verified for both architectures; imported locally |
-| grafana-victorialogs-ds | 0.33.0 | 0.33.1 | Both architectures; imported locally |
-| kes | — | 20261018000000.0.0 | New PGSTY KES package; native DEB/RPM for both architectures; original bytes and upstream RPM signatures preserved; imported locally |
-| mcli | 20260916000000.0.0 | 20261018000000.0.0 | Both architectures; imported locally |
-| mtail | 3.4.16 | 3.4.17 | Both architectures; imported locally |
-| opencode | 1.19.2 | 1.19.3 | Both architectures; imported locally |
-| pig | 1.9.0 | 1.10.0 | Both architectures; imported locally |
-| rustfs | 1.0.1 | 1.0.3 | Both architectures; imported locally |
-| silo | 20260916000000.0.0 | 20261018000000.0.0 | Formal release; native DEB/RPM for both architectures; original bytes and upstream RPM signatures preserved; imported locally |
-| sow | 0.5.0 | 0.6.0 | Both architectures; imported locally |
-| stalwart | 0.16.26 | 0.16.27 | Both architectures; imported locally |
+| Name                    | Old                | New                | Comment                                                                                                                              |
+|:------------------------|:-------------------|:-------------------|:-------------------------------------------------------------------------------------------------------------------------------------|
+| barn                    | —                  | 0.9.0              | New; upstream prerelease; native DEB/RPM for both architectures; imported locally; repository RPM copies signed                      |
+| claude                  | 2.1.301            | 2.1.303            | Official checksums and actual Linux binary versions verified for both architectures; imported locally                                |
+| grafana-victorialogs-ds | 0.33.0             | 0.33.1             | Both architectures; imported locally                                                                                                 |
+| kes                     | —                  | 20261018000000.0.0 | New PGSTY KES package; native DEB/RPM for both architectures; original bytes and upstream RPM signatures preserved; imported locally |
+| mcli                    | 20260916000000.0.0 | 20261018000000.0.0 | Both architectures; imported locally                                                                                                 |
+| mtail                   | 3.4.16             | 3.4.17             | Both architectures; imported locally                                                                                                 |
+| opencode                | 1.19.2             | 1.19.3             | Both architectures; imported locally                                                                                                 |
+| pig                     | 1.9.0              | 1.10.0             | Both architectures; imported locally                                                                                                 |
+| rustfs                  | 1.0.1              | 1.0.3              | Both architectures; imported locally                                                                                                 |
+| silo                    | 20260916000000.0.0 | 20261018000000.0.0 | Formal release; native DEB/RPM for both architectures; original bytes and upstream RPM signatures preserved; imported locally        |
+| sow                     | 0.5.0              | 0.6.0              | Both architectures; imported locally                                                                                                 |
+| stalwart                | 0.16.26            | 0.16.27            | Both architectures; imported locally                                                                                                 |
 
 **2026-10-16**
 
-| Name | Old | New | Comment |
-|:---|:---|:---|:---|
-| claude | 2.1.296 | 2.1.301 | Official checksums and actual Linux binary versions verified for both architectures; imported locally |
-| cloudflared | 2026.10.0 | 2026.10.1 | Both architectures; imported locally |
-| code | 1.141.0 | 1.142.0 | Upstream native DEB/RPM for both architectures; imported locally; repository RPM copies signed |
-| codex | 0.162.1 | 0.163.0 | Both architectures; imported locally |
-| dblab | 0.52.1 | 0.53.0 | Both architectures; imported locally |
-| grafana | 13.2.3 | 13.2.4 | Upstream native DEB/RPM for both architectures; imported locally; repository RPM copies signed |
-| grafana-victorialogs-ds | 0.32.0 | 0.33.0 | Both architectures; imported locally |
-| headscale | 0.29.4 | 0.29.5 | Both architectures; imported locally |
-| hugo | 0.167.0 | 0.168.0 | Both architectures; imported locally |
-| kafka | 4.3.1 | 4.4.0 | Noarch RPM and all DEB; upstream SHA512 verified; imported locally |
-| mtail | 3.4.15 | 3.4.16 | Both architectures; imported locally |
-| nodejs | 24.21.0 | 24.22.0 | Both architectures; imported locally |
-| opencode | 1.18.35 | 1.19.2 | Both architectures; imported locally |
-| pgschema | 1.13.1 | 1.13.3 | Both architectures; imported locally |
-| redis-exporter | 1.93.0 | 1.94.0 | Both architectures; imported locally |
-| rust-toolchain | 1.99.0 | 1.99.1 | Upstream signatures and dual-architecture ELF ABI checks passed; imported locally |
-| stalwart | 0.16.25 | 0.16.26 | Both architectures; imported locally |
-| timescaledb-tools | 0.19.0-1PGSTY | 0.19.0-2PGSTY | parallel-copy 0.13.0 to 0.13.1, built with Go 1.27.2; tune remains 0.19.0; package release incremented; imported locally |
-| uv | 0.13.0 | 0.13.1 | Both architectures; imported locally |
-| victoria-metrics | 1.153.0 | 1.154.0 | Updates victoria-metrics, victoria-metrics-cluster and vmutils together; imported locally |
+| Name                    | Old           | New           | Comment                                                                                                                  |
+|:------------------------|:--------------|:--------------|:-------------------------------------------------------------------------------------------------------------------------|
+| claude                  | 2.1.296       | 2.1.301       | Official checksums and actual Linux binary versions verified for both architectures; imported locally                    |
+| cloudflared             | 2026.10.0     | 2026.10.1     | Both architectures; imported locally                                                                                     |
+| code                    | 1.141.0       | 1.142.0       | Upstream native DEB/RPM for both architectures; imported locally; repository RPM copies signed                           |
+| codex                   | 0.162.1       | 0.163.0       | Both architectures; imported locally                                                                                     |
+| dblab                   | 0.52.1        | 0.53.0        | Both architectures; imported locally                                                                                     |
+| grafana                 | 13.2.3        | 13.2.4        | Upstream native DEB/RPM for both architectures; imported locally; repository RPM copies signed                           |
+| grafana-victorialogs-ds | 0.32.0        | 0.33.0        | Both architectures; imported locally                                                                                     |
+| headscale               | 0.29.4        | 0.29.5        | Both architectures; imported locally                                                                                     |
+| hugo                    | 0.167.0       | 0.168.0       | Both architectures; imported locally                                                                                     |
+| kafka                   | 4.3.1         | 4.4.0         | Noarch RPM and all DEB; upstream SHA512 verified; imported locally                                                       |
+| mtail                   | 3.4.15        | 3.4.16        | Both architectures; imported locally                                                                                     |
+| nodejs                  | 24.21.0       | 24.22.0       | Both architectures; imported locally                                                                                     |
+| opencode                | 1.18.35       | 1.19.2        | Both architectures; imported locally                                                                                     |
+| pgschema                | 1.13.1        | 1.13.3        | Both architectures; imported locally                                                                                     |
+| redis-exporter          | 1.93.0        | 1.94.0        | Both architectures; imported locally                                                                                     |
+| rust-toolchain          | 1.99.0        | 1.99.1        | Upstream signatures and dual-architecture ELF ABI checks passed; imported locally                                        |
+| stalwart                | 0.16.25       | 0.16.26       | Both architectures; imported locally                                                                                     |
+| timescaledb-tools       | 0.19.0-1PGSTY | 0.19.0-2PGSTY | parallel-copy 0.13.0 to 0.13.1, built with Go 1.27.2; tune remains 0.19.0; package release incremented; imported locally |
+| uv                      | 0.13.0        | 0.13.1        | Both architectures; imported locally                                                                                     |
+| victoria-metrics        | 1.153.0       | 1.154.0       | Updates victoria-metrics, victoria-metrics-cluster and vmutils together; imported locally                                |
 
 **2026-10-11**
 
-| Name | Old | New | Comment |
-|:---|:---|:---|:---|
-| agentsview | 0.44.0 | 0.45.0 | Both architectures; imported locally |
-| blackbox-exporter | 0.28.0 | 0.29.0 | Both architectures; imported locally |
-| claude | 2.1.289 | 2.1.296 | Both architectures; imported locally |
-| cloudflared | 2026.9.3 | 2026.10.0 | Both architectures; imported locally |
-| code | 1.140.0 | 1.141.0 | Upstream DEB/RPM; imported locally |
-| code-server | 4.140.0 | 4.141.0 | Upstream DEB/RPM; imported locally |
-| codex | 0.160.0 | 0.162.1 | Both architectures; imported locally |
-| crush | 0.97.1 | 0.98.1 | Both architectures; imported locally |
-| dblab | 0.51.0 | 0.52.1 | Both architectures; imported locally |
-| golang | 1.27.1 | 1.27.2 | Both architectures; imported locally |
-| grafana-infinity-ds | 4.0.0 | 4.1.1 | Both architectures; imported locally |
-| grafana-plugins | 13.2.2 | 13.2.3 | Noarch; JSON datasource 1.4.3; imported locally |
-| jmx-exporter | 1.6.0 | 1.7.0 | Noarch; imported locally |
-| mcp-toolbox | 1.13.1 | 1.14.0 | CGO source build; glibc 2.28; imported locally |
-| opencode | 1.18.34 | 1.18.35 | Both architectures; imported locally |
-| pig | 1.8.1 | 1.9.0 | Both architectures; imported locally |
-| pushgateway | 1.11.3 | 1.11.4 | Both architectures; imported locally |
-| rclone | 1.75.1 | 1.75.2 | Both architectures; imported locally |
-| stalwart | 0.16.24 | 0.16.25 | Both architectures; imported locally |
-| uv | 0.12.23 | 0.13.0 | Both architectures; imported locally |
-| vector | 0.58.0 | 0.59.0 | Upstream DEB/RPM; imported locally |
+| Name                | Old      | New       | Comment                                         |
+|:--------------------|:---------|:----------|:------------------------------------------------|
+| agentsview          | 0.44.0   | 0.45.0    | Both architectures; imported locally            |
+| blackbox-exporter   | 0.28.0   | 0.29.0    | Both architectures; imported locally            |
+| claude              | 2.1.289  | 2.1.296   | Both architectures; imported locally            |
+| cloudflared         | 2026.9.3 | 2026.10.0 | Both architectures; imported locally            |
+| code                | 1.140.0  | 1.141.0   | Upstream DEB/RPM; imported locally              |
+| code-server         | 4.140.0  | 4.141.0   | Upstream DEB/RPM; imported locally              |
+| codex               | 0.160.0  | 0.162.1   | Both architectures; imported locally            |
+| crush               | 0.97.1   | 0.98.1    | Both architectures; imported locally            |
+| dblab               | 0.51.0   | 0.52.1    | Both architectures; imported locally            |
+| golang              | 1.27.1   | 1.27.2    | Both architectures; imported locally            |
+| grafana-infinity-ds | 4.0.0    | 4.1.1     | Both architectures; imported locally            |
+| grafana-plugins     | 13.2.2   | 13.2.3    | Noarch; JSON datasource 1.4.3; imported locally |
+| jmx-exporter        | 1.6.0    | 1.7.0     | Noarch; imported locally                        |
+| mcp-toolbox         | 1.13.1   | 1.14.0    | CGO source build; glibc 2.28; imported locally  |
+| opencode            | 1.18.34  | 1.18.35   | Both architectures; imported locally            |
+| pig                 | 1.8.1    | 1.9.0     | Both architectures; imported locally            |
+| pushgateway         | 1.11.3   | 1.11.4    | Both architectures; imported locally            |
+| rclone              | 1.75.1   | 1.75.2    | Both architectures; imported locally            |
+| stalwart            | 0.16.24  | 0.16.25   | Both architectures; imported locally            |
+| uv                  | 0.12.23  | 0.13.0    | Both architectures; imported locally            |
+| vector              | 0.58.0   | 0.59.0    | Upstream DEB/RPM; imported locally              |
 
 **2026-10-05**
 
 Local build batch: 22 recipes upgraded, producing 96 RPM/DEB artifacts for 24 packages. All downloads used the port 8888 Xray proxy; MCP Toolbox was built from source for both architectures with CGO enabled. All 96 artifacts were imported into the local `repo/apt/infra` and `repo/yum/infra` repositories, with Pigsty RPM/metadata signatures and dual-architecture APT/DNF client verification. Vendor byte preservation below refers to the cached/build artifacts; repository RPM copies are signed separately. Online upload has not been performed.
 
-| Name | Old | New | Comment |
-|---|---|---|---|
-| caddy | 2.11.4 | 2.11.7 | Verified and built dual-architecture RPM/DEB |
-| claude | 2.1.284 | 2.1.289 | Official manifest SHA256 and both Linux binary versions verified |
-| code | 1.139.1 | 1.140.0 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| code-server | 4.139.1 | 4.140.0 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| codex | 0.159.0 | 0.160.0 | Verified and built dual-architecture RPM/DEB |
-| crush | 0.96.1 | 0.97.1 | Verified and built dual-architecture RPM/DEB |
-| grafana | 13.2.2 | 13.2.3 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| k3s | 1.37.0 | 1.37.1 | Upstream v1.37.1+k3s1; stable channel remains 1.36.5+k3s1 |
-| k3s-images | 1.37.0 | 1.37.1 | Dual-arch air-gap images and exact K3s dependency updated together |
-| maddy | 0.9.5 | 0.9.6 | Verified and built dual-architecture RPM/DEB |
-| mcp-toolbox | 1.12.0 | 1.13.1 | Dual-arch source build with Go 1.27.1, CGO and Zig 0.15.2; glibc 2.28 target; release 2PGSTY preserves the existing repository build |
-| mtail | 3.4.14 | 3.4.15 | Verified and built dual-architecture RPM/DEB |
-| openbao | 2.7.0 | 2.7.1 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| opencode | 1.18.33 | 1.18.34 | Verified and built dual-architecture RPM/DEB |
-| opentofu | 1.12.6 | 1.13.1 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| pg-hardstorage | 1.4.2 | 1.5.0 | Verified and built dual-architecture RPM/DEB |
-| redis-exporter | 1.92.1 | 1.93.0 | Verified and built dual-architecture RPM/DEB |
-| rust-toolchain | 1.98.1 | 1.99.0 | Upstream signatures and dual-architecture ELF ABI checks passed |
-| rustfs | 1.0.0 | 1.0.1 | Verified and built dual-architecture RPM/DEB |
-| uv | 0.12.20 | 0.12.23 | Verified and built dual-architecture RPM/DEB |
-| victoria-logs | 1.52.0 | 1.53.0 | victoria-logs, vlogscli and vlagent updated together |
-| victoria-traces | 0.11.1 | 0.12.0 | Verified and built dual-architecture RPM/DEB |
+| Name            | Old     | New     | Comment                                                                                                                              |
+|-----------------|---------|---------|--------------------------------------------------------------------------------------------------------------------------------------|
+| caddy           | 2.11.4  | 2.11.7  | Verified and built dual-architecture RPM/DEB                                                                                         |
+| claude          | 2.1.284 | 2.1.289 | Official manifest SHA256 and both Linux binary versions verified                                                                     |
+| code            | 1.139.1 | 1.140.0 | Official native dual-arch DEB/RPM preserved byte-for-byte                                                                            |
+| code-server     | 4.139.1 | 4.140.0 | Official native dual-arch DEB/RPM preserved byte-for-byte                                                                            |
+| codex           | 0.159.0 | 0.160.0 | Verified and built dual-architecture RPM/DEB                                                                                         |
+| crush           | 0.96.1  | 0.97.1  | Verified and built dual-architecture RPM/DEB                                                                                         |
+| grafana         | 13.2.2  | 13.2.3  | Official native dual-arch DEB/RPM preserved byte-for-byte                                                                            |
+| k3s             | 1.37.0  | 1.37.1  | Upstream v1.37.1+k3s1; stable channel remains 1.36.5+k3s1                                                                            |
+| k3s-images      | 1.37.0  | 1.37.1  | Dual-arch air-gap images and exact K3s dependency updated together                                                                   |
+| maddy           | 0.9.5   | 0.9.6   | Verified and built dual-architecture RPM/DEB                                                                                         |
+| mcp-toolbox     | 1.12.0  | 1.13.1  | Dual-arch source build with Go 1.27.1, CGO and Zig 0.15.2; glibc 2.28 target; release 2PGSTY preserves the existing repository build |
+| mtail           | 3.4.14  | 3.4.15  | Verified and built dual-architecture RPM/DEB                                                                                         |
+| openbao         | 2.7.0   | 2.7.1   | Official native dual-arch DEB/RPM preserved byte-for-byte                                                                            |
+| opencode        | 1.18.33 | 1.18.34 | Verified and built dual-architecture RPM/DEB                                                                                         |
+| opentofu        | 1.12.6  | 1.13.1  | Official native dual-arch DEB/RPM preserved byte-for-byte                                                                            |
+| pg-hardstorage  | 1.4.2   | 1.5.0   | Verified and built dual-architecture RPM/DEB                                                                                         |
+| redis-exporter  | 1.92.1  | 1.93.0  | Verified and built dual-architecture RPM/DEB                                                                                         |
+| rust-toolchain  | 1.98.1  | 1.99.0  | Upstream signatures and dual-architecture ELF ABI checks passed                                                                      |
+| rustfs          | 1.0.0   | 1.0.1   | Verified and built dual-architecture RPM/DEB                                                                                         |
+| uv              | 0.12.20 | 0.12.23 | Verified and built dual-architecture RPM/DEB                                                                                         |
+| victoria-logs   | 1.52.0  | 1.53.0  | victoria-logs, vlogscli and vlagent updated together                                                                                 |
+| victoria-traces | 0.11.1  | 0.12.0  | Verified and built dual-architecture RPM/DEB                                                                                         |
 
 **2026-09-29**
 
 Local build batch: 26 recipes upgraded and cargo-pgrx-0193 added, producing 116 RPM/DEB artifacts for 29 packages. Downloads used the port 8888 Xray proxy. MCP Toolbox is handled separately. This entry does not imply publication to the live repository.
 
-| Name | Old | New | Comment |
-|---|---|---|---|
-| agentsview | 0.43.0 | 0.44.0 | Verified and built dual-architecture RPM/DEB |
-| cargo-pgrx-0193 | - | 0.19.3 | New exact 0.19.3 slot; 0191/0192 retained; native EL8 source builds for both architectures |
-| claude | 2.1.278 | 2.1.284 | Downloaded via port 8888; official manifest SHA256 and both Linux binary versions verified |
-| cloudflared | 2026.9.1 | 2026.9.3 | Verified and built dual-architecture RPM/DEB |
-| code | 1.138.0 | 1.139.1 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| code-server | 4.137.0 | 4.139.1 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| codex | 0.155.1 | 0.159.0 | Verified and built dual-architecture RPM/DEB |
-| crush | 0.95.0 | 0.96.1 | Verified and built dual-architecture RPM/DEB |
-| dblab | 0.50.0 | 0.51.0 | Verified and built dual-architecture RPM/DEB |
-| duckdb | 1.5.5 | 1.5.6 | Verified and built dual-architecture RPM/DEB |
-| etcd | 3.7.1 | 3.7.2 | Verified and built dual-architecture RPM/DEB |
-| headscale | 0.29.3 | 0.29.4 | Verified and built dual-architecture RPM/DEB |
-| hugo | 0.166.0 | 0.167.0 | Verified and built dual-architecture RPM/DEB |
-| mtail | 3.4.12 | 3.4.14 | Verified and built dual-architecture RPM/DEB |
-| openbao | 2.6.2 | 2.7.0 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| opencode | 1.18.31 | 1.18.33 | Verified and built dual-architecture RPM/DEB |
-| pgschema | 1.13.0 | 1.13.1 | Verified and built dual-architecture RPM/DEB |
-| postgrest | 16.3 | 16.4 | Verified and built dual-architecture RPM/DEB |
-| prometheus | 3.14.0 | 3.15.0 | Verified and built dual-architecture RPM/DEB |
-| rainfrog | 0.4.5 | 0.4.6 | Verified and built dual-architecture RPM/DEB |
-| redis-exporter | 1.91.1 | 1.92.1 | Verified and built dual-architecture RPM/DEB |
-| seaweedfs | 4.47 | 4.48 | Verified and built dual-architecture RPM/DEB |
-| sow | 0.4.0 | 0.5.0 | Existing 0.3/0.4 Managed workspaces require explicit migration |
-| stalwart | 0.16.22 | 0.16.24 | Verified and built dual-architecture RPM/DEB |
-| tailcat | 0.6.0 | 0.7.0 | Verified and built dual-architecture RPM/DEB |
-| uv | 0.12.17 | 0.12.20 | Verified and built dual-architecture RPM/DEB |
-| victoria-metrics | 1.152.0 | 1.153.0 | Single-node, cluster, and vmutils packages updated together |
+| Name             | Old      | New      | Comment                                                                                    |
+|------------------|----------|----------|--------------------------------------------------------------------------------------------|
+| agentsview       | 0.43.0   | 0.44.0   | Verified and built dual-architecture RPM/DEB                                               |
+| cargo-pgrx-0193  | -        | 0.19.3   | New exact 0.19.3 slot; 0191/0192 retained; native EL8 source builds for both architectures |
+| claude           | 2.1.278  | 2.1.284  | Downloaded via port 8888; official manifest SHA256 and both Linux binary versions verified |
+| cloudflared      | 2026.9.1 | 2026.9.3 | Verified and built dual-architecture RPM/DEB                                               |
+| code             | 1.138.0  | 1.139.1  | Official native dual-arch DEB/RPM preserved byte-for-byte                                  |
+| code-server      | 4.137.0  | 4.139.1  | Official native dual-arch DEB/RPM preserved byte-for-byte                                  |
+| codex            | 0.155.1  | 0.159.0  | Verified and built dual-architecture RPM/DEB                                               |
+| crush            | 0.95.0   | 0.96.1   | Verified and built dual-architecture RPM/DEB                                               |
+| dblab            | 0.50.0   | 0.51.0   | Verified and built dual-architecture RPM/DEB                                               |
+| duckdb           | 1.5.5    | 1.5.6    | Verified and built dual-architecture RPM/DEB                                               |
+| etcd             | 3.7.1    | 3.7.2    | Verified and built dual-architecture RPM/DEB                                               |
+| headscale        | 0.29.3   | 0.29.4   | Verified and built dual-architecture RPM/DEB                                               |
+| hugo             | 0.166.0  | 0.167.0  | Verified and built dual-architecture RPM/DEB                                               |
+| mtail            | 3.4.12   | 3.4.14   | Verified and built dual-architecture RPM/DEB                                               |
+| openbao          | 2.6.2    | 2.7.0    | Official native dual-arch DEB/RPM preserved byte-for-byte                                  |
+| opencode         | 1.18.31  | 1.18.33  | Verified and built dual-architecture RPM/DEB                                               |
+| pgschema         | 1.13.0   | 1.13.1   | Verified and built dual-architecture RPM/DEB                                               |
+| postgrest        | 16.3     | 16.4     | Verified and built dual-architecture RPM/DEB                                               |
+| prometheus       | 3.14.0   | 3.15.0   | Verified and built dual-architecture RPM/DEB                                               |
+| rainfrog         | 0.4.5    | 0.4.6    | Verified and built dual-architecture RPM/DEB                                               |
+| redis-exporter   | 1.91.1   | 1.92.1   | Verified and built dual-architecture RPM/DEB                                               |
+| seaweedfs        | 4.47     | 4.48     | Verified and built dual-architecture RPM/DEB                                               |
+| sow              | 0.4.0    | 0.5.0    | Existing 0.3/0.4 Managed workspaces require explicit migration                             |
+| stalwart         | 0.16.22  | 0.16.24  | Verified and built dual-architecture RPM/DEB                                               |
+| tailcat          | 0.6.0    | 0.7.0    | Verified and built dual-architecture RPM/DEB                                               |
+| uv               | 0.12.17  | 0.12.20  | Verified and built dual-architecture RPM/DEB                                               |
+| victoria-metrics | 1.152.0  | 1.153.0  | Single-node, cluster, and vmutils packages updated together                                |
 
 **2026-09-19**
 
 Local build batch; all downloads used the port 8118 proxy. This entry does not imply publication to the live repository.
 
-| Name | Old | New | Comment |
-|---|---|---|---|
-| agentsview | 0.41.1 | 0.43.0 | Verified and built dual-architecture RPM/DEB |
-| alertmanager | 0.34.0 | 0.34.1 | Verified and built dual-architecture RPM/DEB |
-| cargo-pgrx-0192 | - | 0.19.2 | New exact 0.19.2 slot; 0191 retained; native EL8 builds |
-| claude | 2.1.252 | 2.1.278 | Downloaded through port 8118, manifest verified; version executed on both Linux architectures |
-| cloudflared | 2026.8.3 | 2026.9.1 | Verified and built dual-architecture RPM/DEB |
-| code | 1.135.0 | 1.138.0 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| code-server | 4.135.0 | 4.137.0 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| codex | 0.152.0 | 0.155.1 | Verified and built dual-architecture RPM/DEB |
-| crush | 0.92.0 | 0.95.0 | Verified and built dual-architecture RPM/DEB |
-| dblab | 0.49.0 | 0.50.0 | Verified and built dual-architecture RPM/DEB |
-| garage | 2.3.0 | 2.4.1 | Verified and built dual-architecture RPM/DEB |
-| golang | 1.27.0 | 1.27.1 | Verified and built dual-architecture RPM/DEB |
-| grafana | 13.2.0 | 13.2.2 | Official native dual-arch DEB/RPM preserved byte-for-byte |
-| grafana-plugins | 13.0.0 | 13.2.2 | Curated bundle: 10 plugins updated, 4 retained; official ZIP SHA256 verified |
-| grafana-victorialogs-ds | 0.31.0 | 0.32.0 | Verified and built dual-architecture RPM/DEB |
-| grafana-victoriametrics-ds | 0.25.2 | 0.26.1 | Verified and built dual-architecture RPM/DEB |
-| hugo | 0.165.0 | 0.166.0 | Verified and built dual-architecture RPM/DEB |
-| k3s | 1.36.4 | 1.37.0 | Upstream v1.37.0+k3s1; images updated together; stable channel remains 1.36.4 |
-| k3s-images | 1.36.4 | 1.37.0 | Dual-architecture air-gap images pinned to v1.37.0+k3s1 |
-| kafka-exporter | 1.9.0 | 1.10.0 | Verified and built dual-architecture RPM/DEB |
-| logcli | 3.7.7 | 3.7.8 | Verified and built dual-architecture RPM/DEB |
-| loki | 3.7.7 | 3.7.8 | Verified and built dual-architecture RPM/DEB |
-| loki-canary | 3.7.7 | 3.7.8 | Verified and built dual-architecture RPM/DEB |
-| mcli | 20260901000000.0.0 | 20260916000000.0.0 | Maps to RELEASE.2026-09-16T00-00-00Z |
-| mcp-toolbox | 1.8.0 | 1.12.0 | New cached-binary recipe; dual-arch CGO source builds targeting glibc 2.28 |
-| mtail | 3.4.10 | 3.4.12 | Verified and built dual-architecture RPM/DEB |
-| nodejs | 24.20.0 | 24.21.0 | Node.js 24 LTS |
-| opencode | 1.18.25 | 1.18.31 | Verified and built dual-architecture RPM/DEB |
-| pev2 | 1.23.0 | 1.24.0 | Verified and built noarch RPM/DEB |
-| pg-hardstorage | 1.3.4 | 1.4.2 | Verified and built dual-architecture RPM/DEB |
-| pgschema | 1.12.5 | 1.13.0 | Verified and built dual-architecture RPM/DEB |
-| pgstream | 1.4.1 | 1.5.0 | Verified and built dual-architecture RPM/DEB |
-| pig | 1.8.0 | 1.8.1 | Verified and built dual-architecture RPM/DEB |
-| postgrest | 16.2 | 16.3 | Verified and built dual-architecture RPM/DEB |
-| rclone | 1.75.0 | 1.75.1 | Verified and built dual-architecture RPM/DEB |
-| redis-exporter | 1.90.0 | 1.91.1 | Verified and built dual-architecture RPM/DEB |
-| rust-toolchain | 1.97.1 | 1.98.1 | Upstream signature verification and dual-architecture ELF ABI checks |
-| rustfs | 1.0.0-rc.4 | 1.0.0 | Stable 1.0.0 replaces rc.4; prerelease package metadata removed |
-| sabiql | 2.0.1 | 3.0.1 | Adds MySQL support; Oracle MySQL CLI 8.4 is required for MySQL connections |
-| seaweedfs | 4.45 | 4.47 | Verified and built dual-architecture RPM/DEB |
-| silo | 20260806000000.0.0 | 20260916000000.0.0 | Official native dual-arch RPM/DEB; upstream security and correctness release |
-| stalwart | 0.16.20 | 0.16.22 | Verified and built dual-architecture RPM/DEB |
-| tailcat | 0.4.0 | 0.6.0 | Verified and built dual-architecture RPM/DEB |
-| uv | 0.12.8 | 0.12.17 | Verified and built dual-architecture RPM/DEB |
-| victoria-metrics | 1.151.0 | 1.152.0 | Single-node, cluster, and vmutils packages updated together |
-| victoria-traces | 0.10.0 | 0.11.1 | Verified and built dual-architecture RPM/DEB |
+| Name                       | Old                | New                | Comment                                                                                       |
+|----------------------------|--------------------|--------------------|-----------------------------------------------------------------------------------------------|
+| agentsview                 | 0.41.1             | 0.43.0             | Verified and built dual-architecture RPM/DEB                                                  |
+| alertmanager               | 0.34.0             | 0.34.1             | Verified and built dual-architecture RPM/DEB                                                  |
+| cargo-pgrx-0192            | -                  | 0.19.2             | New exact 0.19.2 slot; 0191 retained; native EL8 builds                                       |
+| claude                     | 2.1.252            | 2.1.278            | Downloaded through port 8118, manifest verified; version executed on both Linux architectures |
+| cloudflared                | 2026.8.3           | 2026.9.1           | Verified and built dual-architecture RPM/DEB                                                  |
+| code                       | 1.135.0            | 1.138.0            | Official native dual-arch DEB/RPM preserved byte-for-byte                                     |
+| code-server                | 4.135.0            | 4.137.0            | Official native dual-arch DEB/RPM preserved byte-for-byte                                     |
+| codex                      | 0.152.0            | 0.155.1            | Verified and built dual-architecture RPM/DEB                                                  |
+| crush                      | 0.92.0             | 0.95.0             | Verified and built dual-architecture RPM/DEB                                                  |
+| dblab                      | 0.49.0             | 0.50.0             | Verified and built dual-architecture RPM/DEB                                                  |
+| garage                     | 2.3.0              | 2.4.1              | Verified and built dual-architecture RPM/DEB                                                  |
+| golang                     | 1.27.0             | 1.27.1             | Verified and built dual-architecture RPM/DEB                                                  |
+| grafana                    | 13.2.0             | 13.2.2             | Official native dual-arch DEB/RPM preserved byte-for-byte                                     |
+| grafana-plugins            | 13.0.0             | 13.2.2             | Curated bundle: 10 plugins updated, 4 retained; official ZIP SHA256 verified                  |
+| grafana-victorialogs-ds    | 0.31.0             | 0.32.0             | Verified and built dual-architecture RPM/DEB                                                  |
+| grafana-victoriametrics-ds | 0.25.2             | 0.26.1             | Verified and built dual-architecture RPM/DEB                                                  |
+| hugo                       | 0.165.0            | 0.166.0            | Verified and built dual-architecture RPM/DEB                                                  |
+| k3s                        | 1.36.4             | 1.37.0             | Upstream v1.37.0+k3s1; images updated together; stable channel remains 1.36.4                 |
+| k3s-images                 | 1.36.4             | 1.37.0             | Dual-architecture air-gap images pinned to v1.37.0+k3s1                                       |
+| kafka-exporter             | 1.9.0              | 1.10.0             | Verified and built dual-architecture RPM/DEB                                                  |
+| logcli                     | 3.7.7              | 3.7.8              | Verified and built dual-architecture RPM/DEB                                                  |
+| loki                       | 3.7.7              | 3.7.8              | Verified and built dual-architecture RPM/DEB                                                  |
+| loki-canary                | 3.7.7              | 3.7.8              | Verified and built dual-architecture RPM/DEB                                                  |
+| mcli                       | 20260901000000.0.0 | 20260916000000.0.0 | Maps to RELEASE.2026-09-16T00-00-00Z                                                          |
+| mcp-toolbox                | 1.8.0              | 1.12.0             | New cached-binary recipe; dual-arch CGO source builds targeting glibc 2.28                    |
+| mtail                      | 3.4.10             | 3.4.12             | Verified and built dual-architecture RPM/DEB                                                  |
+| nodejs                     | 24.20.0            | 24.21.0            | Node.js 24 LTS                                                                                |
+| opencode                   | 1.18.25            | 1.18.31            | Verified and built dual-architecture RPM/DEB                                                  |
+| pev2                       | 1.23.0             | 1.24.0             | Verified and built noarch RPM/DEB                                                             |
+| pg-hardstorage             | 1.3.4              | 1.4.2              | Verified and built dual-architecture RPM/DEB                                                  |
+| pgschema                   | 1.12.5             | 1.13.0             | Verified and built dual-architecture RPM/DEB                                                  |
+| pgstream                   | 1.4.1              | 1.5.0              | Verified and built dual-architecture RPM/DEB                                                  |
+| pig                        | 1.8.0              | 1.8.1              | Verified and built dual-architecture RPM/DEB                                                  |
+| postgrest                  | 16.2               | 16.3               | Verified and built dual-architecture RPM/DEB                                                  |
+| rclone                     | 1.75.0             | 1.75.1             | Verified and built dual-architecture RPM/DEB                                                  |
+| redis-exporter             | 1.90.0             | 1.91.1             | Verified and built dual-architecture RPM/DEB                                                  |
+| rust-toolchain             | 1.97.1             | 1.98.1             | Upstream signature verification and dual-architecture ELF ABI checks                          |
+| rustfs                     | 1.0.0-rc.4         | 1.0.0              | Stable 1.0.0 replaces rc.4; prerelease package metadata removed                               |
+| sabiql                     | 2.0.1              | 3.0.1              | Adds MySQL support; Oracle MySQL CLI 8.4 is required for MySQL connections                    |
+| seaweedfs                  | 4.45               | 4.47               | Verified and built dual-architecture RPM/DEB                                                  |
+| silo                       | 20260806000000.0.0 | 20260916000000.0.0 | Official native dual-arch RPM/DEB; upstream security and correctness release                  |
+| stalwart                   | 0.16.20            | 0.16.22            | Verified and built dual-architecture RPM/DEB                                                  |
+| tailcat                    | 0.4.0              | 0.6.0              | Verified and built dual-architecture RPM/DEB                                                  |
+| uv                         | 0.12.8             | 0.12.17            | Verified and built dual-architecture RPM/DEB                                                  |
+| victoria-metrics           | 1.151.0            | 1.152.0            | Single-node, cluster, and vmutils packages updated together                                   |
+| victoria-traces            | 0.10.0             | 0.11.1             | Verified and built dual-architecture RPM/DEB                                                  |
 
 **2026-09-01**
 
-| Name                | Old                                      | New                  | Comment                                                        |
-|:--------------------|:-----------------------------------------|:---------------------|:---------------------------------------------------------------|
-| claude              | 2.1.241                                  | 2.1.252              | official manifest verified via proxy; dual-arch RPM/DEB built  |
-| cloudflared         | 2026.8.2                                 | 2026.8.3             | verified raw binaries repacked as dual-arch RPM/DEB            |
-| code                | 1.134.0                                  | 1.135.0              | official native DEB/RPM preserved byte-for-byte                |
-| code-server         | 4.133.0                                  | 4.135.0              | checksum-pinned official native DEB/RPM                        |
-| codex               | 0.149.0                                  | 0.152.0              | stable tag `rust-v0.152.0`; dual-arch RPM/DEB built            |
-| crush               | 0.91.0                                   | 0.92.0               | official tarballs repacked as `1PGSTY` with legal files        |
-| dblab               | 0.48.1                                   | 0.49.0               | dual-architecture RPM/DEB built from verified release assets   |
-| k3s                 | 1.36.3                                   | 1.36.4               | upstream `v1.36.4+k3s1`; dual-arch RPM/DEB built               |
-| k3s-images          | 1.36.3                                   | 1.36.4               | exact-match dual-architecture air-gap images built             |
-| logcli              | 3.7.6                                    | 3.7.7                | dual-architecture RPM/DEB built                                |
-| loki                | 3.7.6                                    | 3.7.7                | dual-architecture RPM/DEB built                                |
-| loki-canary         | 3.7.6                                    | 3.7.7                | dual-architecture RPM/DEB built                                |
-| mcli                | 20260806000000.0.0                       | 20260901000000.0.0   | pgsty fork release assets rebuilt as `1PGSTY` RPM/DEB          |
-| mtail               | 3.4.9                                    | 3.4.10               | dual-architecture RPM/DEB built                                |
-| nodejs              | 24.19.0                                  | 24.20.0              | Node.js 24 LTS archives verified and rebuilt                   |
-| opencode            | 1.18.21                                  | 1.18.25              | dual-architecture RPM/DEB built                                |
-| pg-hardstorage      | 1.2.4                                    | 1.3.4                | verified static binaries repacked as `1PGSTY` RPM/DEB          |
-| pg-timetable        | 7.0.0                                    | 7.1.0                | dual-architecture RPM/DEB built                                |
-| pgschema            | 1.12.4                                   | 1.12.5               | verified raw binaries repacked as `1PGSTY` RPM/DEB             |
-| rainfrog            | 0.4.4                                    | 0.4.5                | dual-architecture RPM/DEB built                                |
-| redis-exporter      | 1.89.0                                   | 1.90.0               | dual-architecture RPM/DEB built                                |
-| rustfs              | 1.0.0-rc.3                               | 1.0.0-rc.4           | latest non-preview prerelease; packaged as `1.0.0~rc4`         |
-| seaweedfs           | 4.44                                     | 4.45                 | dual-architecture RPM/DEB built                                |
-| sow                 | 0.3.0                                    | 0.4.0                | dual-architecture RPM/DEB built                                |
-| sql-studio          | 0.1.51                                   | 0.1.53               | dual-architecture RPM/DEB built                                |
-| stalwart            | 0.16.18                                  | 0.16.20              | dual-architecture RPM/DEB built                                |
-| tailcat             | 0.0.0-20260830010511-7c2a6ea60429       | 0.4.0                | official release tarballs replace the pinned source snapshot  |
-| uv                  | 0.12.5                                   | 0.12.8               | dual-architecture RPM/DEB built                                |
-| vector              | 0.57.0                                   | 0.58.0               | official native DEB/RPM preserved byte-for-byte                |
-| victoria-metrics    | 1.150.0                                  | 1.151.0              | single-node, cluster, and vmutils artifacts built              |
+| Name             | Old                               | New                | Comment                                                       |
+|:-----------------|:----------------------------------|:-------------------|:--------------------------------------------------------------|
+| claude           | 2.1.241                           | 2.1.252            | official manifest verified via proxy; dual-arch RPM/DEB built |
+| cloudflared      | 2026.8.2                          | 2026.8.3           | verified raw binaries repacked as dual-arch RPM/DEB           |
+| code             | 1.134.0                           | 1.135.0            | official native DEB/RPM preserved byte-for-byte               |
+| code-server      | 4.133.0                           | 4.135.0            | checksum-pinned official native DEB/RPM                       |
+| codex            | 0.149.0                           | 0.152.0            | stable tag `rust-v0.152.0`; dual-arch RPM/DEB built           |
+| crush            | 0.91.0                            | 0.92.0             | official tarballs repacked as `1PGSTY` with legal files       |
+| dblab            | 0.48.1                            | 0.49.0             | dual-architecture RPM/DEB built from verified release assets  |
+| k3s              | 1.36.3                            | 1.36.4             | upstream `v1.36.4+k3s1`; dual-arch RPM/DEB built              |
+| k3s-images       | 1.36.3                            | 1.36.4             | exact-match dual-architecture air-gap images built            |
+| logcli           | 3.7.6                             | 3.7.7              | dual-architecture RPM/DEB built                               |
+| loki             | 3.7.6                             | 3.7.7              | dual-architecture RPM/DEB built                               |
+| loki-canary      | 3.7.6                             | 3.7.7              | dual-architecture RPM/DEB built                               |
+| mcli             | 20260806000000.0.0                | 20260901000000.0.0 | pgsty fork release assets rebuilt as `1PGSTY` RPM/DEB         |
+| mtail            | 3.4.9                             | 3.4.10             | dual-architecture RPM/DEB built                               |
+| nodejs           | 24.19.0                           | 24.20.0            | Node.js 24 LTS archives verified and rebuilt                  |
+| opencode         | 1.18.21                           | 1.18.25            | dual-architecture RPM/DEB built                               |
+| pg-hardstorage   | 1.2.4                             | 1.3.4              | verified static binaries repacked as `1PGSTY` RPM/DEB         |
+| pg-timetable     | 7.0.0                             | 7.1.0              | dual-architecture RPM/DEB built                               |
+| pgschema         | 1.12.4                            | 1.12.5             | verified raw binaries repacked as `1PGSTY` RPM/DEB            |
+| rainfrog         | 0.4.4                             | 0.4.5              | dual-architecture RPM/DEB built                               |
+| redis-exporter   | 1.89.0                            | 1.90.0             | dual-architecture RPM/DEB built                               |
+| rustfs           | 1.0.0-rc.3                        | 1.0.0-rc.4         | latest non-preview prerelease; packaged as `1.0.0~rc4`        |
+| seaweedfs        | 4.44                              | 4.45               | dual-architecture RPM/DEB built                               |
+| sow              | 0.3.0                             | 0.4.0              | dual-architecture RPM/DEB built                               |
+| sql-studio       | 0.1.51                            | 0.1.53             | dual-architecture RPM/DEB built                               |
+| stalwart         | 0.16.18                           | 0.16.20            | dual-architecture RPM/DEB built                               |
+| tailcat          | 0.0.0-20260830010511-7c2a6ea60429 | 0.4.0              | official release tarballs replace the pinned source snapshot  |
+| uv               | 0.12.5                            | 0.12.8             | dual-architecture RPM/DEB built                               |
+| vector           | 0.57.0                            | 0.58.0             | official native DEB/RPM preserved byte-for-byte               |
+| victoria-metrics | 1.150.0                           | 1.151.0            | single-node, cluster, and vmutils artifacts built             |
 
 
 **2026-08-30**
 
-| Name    | Old | New                                        | Comment                                                                    |
-|:--------|:----|:-------------------------------------------|:---------------------------------------------------------------------------|
-| tailcat | -   | 0.0.0-20260830010511-7c2a6ea60429         | pinned source and offline vendor bundle; dual-architecture static RPM/DEB  |
+| Name    | Old | New                               | Comment                                                                   |
+|:--------|:----|:----------------------------------|:--------------------------------------------------------------------------|
+| tailcat | -   | 0.0.0-20260830010511-7c2a6ea60429 | pinned source and offline vendor bundle; dual-architecture static RPM/DEB |
 
 
 **2026-08-24**
@@ -742,18 +756,18 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 **2026-08-12**
 
-| Name         | Old     | New     | Comment                                                                 |
-|:-------------|:--------|:--------|:------------------------------------------------------------------------|
-| loki         | 3.6.7   | 3.7.6   | dual-architecture RPM/DEB rebuilt from checksummed upstream archives    |
-| logcli       | 3.6.7   | 3.7.6   | dual-architecture RPM/DEB rebuilt from checksummed upstream archives    |
-| loki-canary  | -       | 3.7.6   | new binary-only dual-architecture RPM/DEB                               |
-| promtail     | 3.6.7   | 3.6.7   | obsolete final artifact retained; absent from Loki 3.7 source/releases  |
-| code         | 1.132.0 | 1.133.0 | official native DEB/RPM preserved byte-for-byte                         |
-| code-server  | 4.132.0 | 4.132.0 | checksum-pinned official native DEB/RPM recipe added                     |
-| grafana      | 13.1.3  | 13.1.3  | checksum-pinned official OSS native DEB/RPM recipe added                 |
-| mcp-toolbox  | 1.8.0   | 1.8.0   | standalone source build imported locally; no infra-pkg download recipe  |
-| silo         | 20260806000000 | 20260806000000.0.0 | checksum-pinned native DEB/RPM recipe added       |
-| vector       | 0.57.0  | 0.57.0  | checksum-pinned official native DEB/RPM recipe added                     |
+| Name        | Old            | New                | Comment                                                                |
+|:------------|:---------------|:-------------------|:-----------------------------------------------------------------------|
+| loki        | 3.6.7          | 3.7.6              | dual-architecture RPM/DEB rebuilt from checksummed upstream archives   |
+| logcli      | 3.6.7          | 3.7.6              | dual-architecture RPM/DEB rebuilt from checksummed upstream archives   |
+| loki-canary | -              | 3.7.6              | new binary-only dual-architecture RPM/DEB                              |
+| promtail    | 3.6.7          | 3.6.7              | obsolete final artifact retained; absent from Loki 3.7 source/releases |
+| code        | 1.132.0        | 1.133.0            | official native DEB/RPM preserved byte-for-byte                        |
+| code-server | 4.132.0        | 4.132.0            | checksum-pinned official native DEB/RPM recipe added                   |
+| grafana     | 13.1.3         | 13.1.3             | checksum-pinned official OSS native DEB/RPM recipe added               |
+| mcp-toolbox | 1.8.0          | 1.8.0              | standalone source build imported locally; no infra-pkg download recipe |
+| silo        | 20260806000000 | 20260806000000.0.0 | checksum-pinned native DEB/RPM recipe added                            |
+| vector      | 0.57.0         | 0.57.0             | checksum-pinned official native DEB/RPM recipe added                   |
 
 
 **2026-08-11**
