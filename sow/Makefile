@@ -1,62 +1,34 @@
-#==============================================================#
-# File      :   Makefile
-# Ctime     :   2026-08-11
-# Mtime     :   2026-08-11
-# Desc      :   Makefile shortcuts for sow rpm/deb build
-# Path      :   sow/Makefile
-# Copyright (C) 2018-2026 Ruohang Feng (rh@vonng.com)
-#==============================================================#
-ARCH  ?= amd64
+# Preserve the official SOW native RPM/DEB packages.
+ARCH ?= amd64
 ARCHS ?= amd64 arm64
-RARCH  = $(if $(filter arm64,$(ARCH)),aarch64,x86_64)
+RARCH = $(if $(filter arm64,$(ARCH)),aarch64,x86_64)
 export ARCH RARCH
 
+VENDOR_DIRECT=1
 REPONAME=pgsty/sow
 PACKAGE=sow
-VERSION=0.8.0
-RELEASE=1PGSTY
-RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
-FILENAME=$(PACKAGE)_$(VERSION)_linux_$(ARCH).tar.gz
-WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
-SHA256_amd64=d2de548971d399ff0a825cfebc0827bb78590be9af0948b18bc1d223248958b1
-SHA256_arm64=483403ea407eb5d9251d9d693fb811f6bbe325d82bb0c8f5cacd2b890b53ba07
-SHA256=$(SHA256_$(ARCH))
+VERSION=0.9.0
 PROXY ?= http://127.0.0.1:8888
-CURL=curl --proxy "$(PROXY)" --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
+
+DEB_FILE_amd64=sow_0.9.0-1PGSTY_amd64.deb
+DEB_URL_amd64=https://github.com/pgsty/sow/releases/download/v0.9.0/sow_0.9.0-1PGSTY_amd64.deb
+RPM_FILE_amd64=sow-0.9.0-1PGSTY.x86_64.rpm
+RPM_URL_amd64=https://github.com/pgsty/sow/releases/download/v0.9.0/sow-0.9.0-1PGSTY.x86_64.rpm
+DEB_FILE_arm64=sow_0.9.0-1PGSTY_arm64.deb
+DEB_URL_arm64=https://github.com/pgsty/sow/releases/download/v0.9.0/sow_0.9.0-1PGSTY_arm64.deb
+RPM_FILE_arm64=sow-0.9.0-1PGSTY.aarch64.rpm
+RPM_URL_arm64=https://github.com/pgsty/sow/releases/download/v0.9.0/sow-0.9.0-1PGSTY.aarch64.rpm
+SHA256_DEB_amd64=324de319cc18a57554295663718604664e217a9b456088b8661d985da38bc8a6
+SHA256_RPM_amd64=d14739581e3bdbdd0717538d42c1fd45e3bc535e3e5c22b6aba9924115f53006
+SHA256_DEB_arm64=e44285d96635aa98fc49920cbadbfe03a2f900ade4b9f68faa4a56bfe3583467
+SHA256_RPM_arm64=0da15045da7480cc04221ec27f47bffa5f8312535604d4061a0ea9ef4b9407a8
 
 default: all
 all:
 	@set -e; for a in $(ARCHS); do $(MAKE) ARCH=$$a one; done
-one: download verify extract build clean
-get: download verify extract
+one: download verify build clean
 
-link:
-	@echo $(REPONAME) $(VERSION) on $(RELEASE_PAGE)
-	@echo $(CURL) $(WEB_URL) -o $(FILENAME)
-
-meta:
-	$(CURL) --silent --show-error "https://api.github.com/repos/${REPONAME}/releases/latest" | tee meta.json
-
-download:
-	if [ -f ../tarball/$(FILENAME) ]; then cp ../tarball/$(FILENAME) .; else $(CURL) $(WEB_URL) -o $(FILENAME); fi
-
-verify:
-	if command -v sha256sum >/dev/null 2>&1; then echo "$(SHA256)  $(FILENAME)" | sha256sum -c -; else echo "$(SHA256)  $(FILENAME)" | shasum -a 256 -c -; fi
-	tar -tzf $(FILENAME) >/dev/null
-
-extract:
-	mkdir -p $(PACKAGE)
-	tar -xf $(FILENAME) -C $(PACKAGE)
-
-clean:
-	rm -rf $(PACKAGE) $(FILENAME) $(PACKAGE)*.rpm $(PACKAGE)*.deb
-
-build: rpm deb
-rpm:
-	../bin/nfpm package --config nfpm.yaml --packager rpm --target ../dist/rpm/
-deb:
-	../bin/nfpm package --config nfpm.yaml --packager deb --target ../dist/deb/
+include ../mk/vendor-direct.mk
 
 .NOTPARALLEL:
-
-.PHONY: all get link meta download verify extract clean build rpm deb one
+.PHONY: default all one get link download verify build verify-dist clean
