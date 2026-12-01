@@ -13,12 +13,12 @@ export ARCH RARCH
 
 REPONAME2=VictoriaMetrics/victoriametrics-datasource
 PACKAGE2=victoriametrics-metrics-datasource
-VERSION2=1.0.2
+VERSION2=1.0.3
 PROXY ?= http://127.0.0.1:8888
 CURL=curl --proxy "$(PROXY)" -fSL --retry 3
 FILENAME2=$(PACKAGE2)-v$(VERSION2).tar.gz
 WEB_URL2=https://github.com/$(REPONAME2)/releases/download/v$(VERSION2)/$(FILENAME2)
-SHA2562=040534dd3e1d1d665c9ea88c8c74f4cc4b731ee8426d96ae04565f11a068c2a5
+SHA2562=f0c536e535b3a5ce36c4684d09a0a0812e22516b8706e9e0be0b0fac119cfc21
 
 default: all
 all:

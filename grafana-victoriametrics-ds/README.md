@@ -1,4 +1,4 @@
-# VictoriaMetrics datasource: 0.26.1 to 1.0.2
+# VictoriaMetrics datasource: 0.26.1 to 1.0.3
 
 The 1.0.0 release preserves the plugin identity, backend name, installation
 directory, and Grafana requirements used by 0.26.1. The main functional changes
@@ -9,8 +9,9 @@ Version 1.0.1 retains that compatibility and adds fixes for
 query-editor browser storage, malformed `vmui` requests, and sensitive URLs in
 query errors. It also updates `golang.org/x/net` to v0.62.0.
 
-The current package is 1.0.2. Optimized label and label-value suggestions now
-use the selected time range instead of always querying the last six hours.
+Version 1.0.2 uses the selected time range for optimized label and label-value
+suggestions. Version 1.0.3 returns a query error for unexpected sample value
+types and omits the datasource response body from parse-error logs.
 The package build validates plugin identity, Grafana requirements, version,
 backend name, and architecture for both Linux targets. The historical
 Grafana/API upgrade tests below apply to the versions and dates stated there.
@@ -112,6 +113,7 @@ allowlist and restart requirement above still apply to 1.0.1.
 
 Sources:
 
+- [1.0.3 release notes](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.3)
 - [1.0.1 release notes](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.1)
 - [1.0.2 release notes](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.2)
 - [Source changes from 1.0.0](https://github.com/VictoriaMetrics/victoriametrics-datasource/compare/v1.0.0...v1.0.1)
