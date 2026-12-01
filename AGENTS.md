@@ -89,7 +89,18 @@ git check-ignore -v tarball/example.tar.gz dist/rpm/example.rpm tmp/example.json
 
 输出至少含：包名、四路实际版本、配方版本、目标 tag/版本、发布页、下载链接、处理方式、状态和必要备注。分别统计“需更新、已构建待入库、新增/补架构、已最新、固定/冻结、待确认/失败”；失败查询不算已最新。
 
-### 4.3 现有辅助脚本的边界
+### 4.3 上游版本扫描
+
+`bin/check-update.py` 读取顶层配方，按当前发行渠道打印本地版本、上游标签、状态和来源。默认并发 4，可传一个或多个包名。需要 Python 3.11+、Python 包 `packaging`、curl，以及已登录的 GitHub CLI（也支持 `GH_TOKEN`）。
+
+```bash
+bin/check-update.py --proxy http://127.0.0.1:8888
+bin/check-update.py -n 2 barn sow pgext
+bin/check-update.py --json timescaledb-tools
+python3 -m unittest discover -s tests
+```
+
+相同上游共用一次查询，每批最多合并 16 个 GitHub 仓库，同时取维护者标记的最新发布、最近 25 个发布和近期标签。`tag-ahead` 表示发现更高标签，需核实发行页和资产。非 GitHub 来源使用发行方目录，Grafana 合集逐项读取配方固定归档中的插件版本。`new_slots` 列出 crates.io 需要新增的 cargo-pgrx 槽。查询失败时保留其他包的结果并以非零状态退出。完整入库差异和双架构下载计划按 4.1、4.2 核对。
 
 本机 `bin/` 中可能有未纳入 Git 的扫描/更新助手，使用前先确认文件存在并读 `--help`：
 
@@ -253,8 +264,8 @@ APT 未引用包、旧 repodata、下载缓存和 Git 历史清理不包含在�
 | `~/pgsty/pigsty.cc/content/docs/repo/infra/log.md` | 中文变更记录 |
 | `~/pgsty/pigsty.io/content/docs/repo/infra/list.md` | 英文当前版本清单 |
 | `~/pgsty/pigsty.io/content/docs/repo/infra/log.md` | 英文变更记录 |
-| `~/pgsty/pgext/content/release/infra.md` | 英文发布记录 |
-| `~/pgsty/pgext/content/release/infra.zh.md` | 中文发布记录 |
+| `~/pgsty/pgext.cloud/content/release/infra.md` | 英文发布记录 |
+| `~/pgsty/pgext.cloud/content/release/infra.zh.md` | 中文发布记录 |
 
 - 日志默认用“**日期 + 表格**”，写旧版 → 新版及简短必要备注；同批增量合并到该日期，保留真实历史。合并日期遵照用户要求，不能任意改写旧批次。
 - 与 manifest 核对包名、版本、release、架构、是否官方原包、组合子包和 noarch。必要的迁移/ABI/冻结说明简短准确；不塞入下载过程、临时路径或过长操作叙述。
