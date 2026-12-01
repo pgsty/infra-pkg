@@ -12,14 +12,16 @@ RARCH  = $(if $(filter arm64,$(ARCH)),aarch64,x86_64)
 export ARCH RARCH
 
 PACKAGE=garage
-VERSION=2.5.0
+VERSION=2.6.0
 RELEASE_PAGE=https://git.deuxfleurs.fr/Deuxfleurs/garage/releases/tag/v$(VERSION)
 FILENAME=$(PACKAGE)
 CACHE=$(PACKAGE)-v$(VERSION)-linux-$(ARCH)
 PLATFORM=$(RARCH)-unknown-linux-musl
 WEB_URL=https://garagehq.deuxfleurs.fr/_releases/v$(VERSION)/$(PLATFORM)/garage
-SHA256_amd64=2ff667286217cd73ebcb1c03af993822365000441dfe31a80cb64c5189a9dea8
-SHA256_arm64=69b6040cef428b993500c17dd0d0c1240acf2f3f667b9b05ceba4b9660db4e8c
+# Both release binaries match /garage in the corresponding dxflrs/garage:v2.6.0
+# image (OCI index sha256:4b5a318fc9fe2fbec5d3af590eeafe05d83492e6411266fa0b9e215c20264013).
+SHA256_amd64=c270bd65431ca32f0b0d5df23bab71e3b64a08517fdf9037968f146ed17c51c7
+SHA256_arm64=529903efab83da4a0284e66891edcec6491af26e2dacca148f860245d39e7ff4
 SHA256=$(SHA256_$(ARCH))
 
 default: all
