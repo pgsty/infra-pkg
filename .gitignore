@@ -50,6 +50,7 @@ __pycache__/
 /silo-console/*.deb
 /silo-console/*.rpm
 /silo-console/*.part
+/garage/garage
 /grafana-infinity-ds/*.zip
 /grafana-infinity-ds/yesoreyeram-infinity-datasource/
 /k3s/k3s
@@ -75,6 +76,13 @@ __pycache__/
 /pgstream/pgstream/
 /pgstream/source/
 /sow/sow/
+/sow/*.deb
+/sow/*.rpm
+/sow/*.part
+/headscale/headscale_*_linux_*
+/headscale/headscale/
+/mongodb-exporter/mongodb_exporter/
+/victoria-logs/victoria-logs/
 /rclone/rclone/
 /rclone/rclone-v*-linux-*/
 /rclone/*.zip
@@ -88,6 +96,7 @@ __pycache__/
 
 
 bin/*
+!bin/check-update.py
 !bin/lint_specs.py
 !bin/nfpm
 !bin/render_debian_docs.py
@@ -147,3 +156,21 @@ bin/*
 /cargo-pgrx-*/target/
 /cargo-pgrx-*/stage/
 /cargo-pgrx-*/cargo-home/
+
+# Loki release archives and extracted Linux binaries.
+/loki/*.zip
+/loki/loki/
+/logcli/*.zip
+/logcli/logcli/
+/loki-canary/*.zip
+/loki-canary/loki-canary/
+
+# Hugo and TigerBeetle release payloads, and Vector vendor packages.
+/hugo/hugo
+/hugo/LICENSE
+/hugo/README.md
+/tigerbeetle/tigerbeetle
+/tigerbeetle/*.zip
+/vector/*.deb
+/vector/*.rpm
+/vector/*.part
