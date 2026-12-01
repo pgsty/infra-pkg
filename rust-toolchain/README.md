@@ -1,6 +1,6 @@
 # rust-toolchain
 
-This recipe repackages the checksum-pinned and GPG-verified Rust 1.100.0
+This recipe repackages the checksum-pinned and GPG-verified Rust 1.100.1
 standalone GNU/Linux toolchain. It installs `rustc`, the native standard
 library, Cargo, and rustfmt under the stable private prefix:
 
