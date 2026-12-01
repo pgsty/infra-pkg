@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: "linux"
 section: "database"
 priority: "optional"
-version: "v0.17.9"
+version: "v0.18.0"
 release: "1PGSTY"
 version_schema: semver
 description: The financial transactions database designed for mission critical safety and performance
