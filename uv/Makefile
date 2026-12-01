@@ -13,14 +13,14 @@ export ARCH RARCH
 
 REPONAME=astral-sh/uv
 PACKAGE=uv
-VERSION=0.13.9
+VERSION=0.13.10
 PROXY ?= http://127.0.0.1:8888
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/$(VERSION)
 DIRNAME=$(PACKAGE)-$(RARCH)-unknown-linux-musl
 FILENAME=$(DIRNAME).tar.gz
 CACHE=$(PACKAGE)-v$(VERSION)-linux-$(ARCH).tar.gz
-SHA256_amd64=58ccf5f1792b8a5a88d01bc910ea131a8b3db4a319a17ad5fad75e0845a3e271
-SHA256_arm64=37fbb7c5bc66cf99c12aa881949d216181e201dec449772c4329e56487d61179
+SHA256_amd64=5597970380083a340b7983af05a84824b4db1c62b7059c796935b7fd6dc95fd2
+SHA256_arm64=68174084fe40b6300361c5b2038066120dc62c92920c22a0f31f6fc74b066b57
 SHA256=$(SHA256_$(ARCH))
 WEB_URL=https://github.com/$(REPONAME)/releases/download/$(VERSION)/$(FILENAME)
 CURL=curl --proxy "$(PROXY)" --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
