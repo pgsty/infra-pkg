@@ -7,10 +7,10 @@
 # Copyright (C) 2018-2024 Ruohang Feng (rh@vonng.com)
 #==============================================================#
 PACKAGE=plugins
-VERSION=13.3.1
+VERSION=13.3.2
 DIRNAME=$(PACKAGE)-v$(VERSION).linux-amd64
 FILENAME=plugins-$(VERSION).tar.gz
-SHA256=d4783b1c718560d83c7f9adef2e45a190bcf43d8306a65aaf28e94fb45b22f08
+SHA256=821bee0ee44855c887110992005e681d30ed77caca5b3957a0a6e02b670f8d4d
 FILENAME2=chart.tgz
 SHA2562=b3aa73759d1890dd5be9e9527423ef1e92c76076f2aeb5476d5a6dbf7ecbc825
 PROXY ?= http://127.0.0.1:8888
