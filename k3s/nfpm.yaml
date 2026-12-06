@@ -3,8 +3,8 @@ arch: "${ARCH}"
 platform: "linux"
 section: "admin"
 priority: "optional"
-version: "1.37.2"
-release: "2PGSTY"
+version: "1.37.3"
+release: "1PGSTY"
 version_schema: semver
 description: "Lightweight Kubernetes distribution"
 maintainer: Ruohang Feng <rh@vonng.com>
