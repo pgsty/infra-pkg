@@ -13,9 +13,9 @@ export ARCH RARCH
 
 REPONAME="nginx/nginx-prometheus-exporter"
 PACKAGE="nginx_exporter"
-VERSION=1.5.3
-SHA256_amd64=3a0dd1ea6db57cd360544d0aed38df4adabcfeb31e931dc481d535c66f92641d
-SHA256_arm64=a0b1a5f5bba09483bd2e04c759c1a75fffe46ca72c0314ee2bb925d1742ff23b
+VERSION=1.5.4
+SHA256_amd64=93a8b31804cc0c4984d261bfd763765f11bf1651a5c03d3e9b0328228dd4430c
+SHA256_arm64=9a4ca1d0d56ba10eb755916c5fe80bbce26f47912b3f4dfeb5f12016ba792d7c
 SHA256=$(SHA256_$(ARCH))
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 DIRNAME="nginx-prometheus-exporter_$(VERSION)_linux_$(ARCH)"
