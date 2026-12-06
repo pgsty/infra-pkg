@@ -13,13 +13,13 @@ export ARCH RARCH
 
 REPONAME=stalwartlabs/stalwart
 PACKAGE=stalwart
-VERSION=1.2.2
+VERSION=1.2.3
 PROXY ?= http://127.0.0.1:8888
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 FILENAME1=$(PACKAGE)-$(RARCH)-unknown-linux-musl.tar.gz
 WEB_URL1=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME1)
-SHA256_amd64=685cea1cefa76088bb925006fc0297df2f66ffa45ec9be3d7639974a89f28935
-SHA256_arm64=39f65251de2b65a8ae0cdf61fd71de649a33cfe16c795d6f03079628d3893f41
+SHA256_amd64=3798014c4178b550d96404c83b704abd857513c7408dc646e0c544af9816487e
+SHA256_arm64=370abe9cba8d834bcdcd14e9640a64f9536cfba9e45745438db81a4643fb3a0c
 SHA256=$(SHA256_$(ARCH))
 CURL=curl --proxy "$(PROXY)" -fSL --retry 3
 
