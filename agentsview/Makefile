@@ -13,11 +13,11 @@ export ARCH RARCH
 
 REPONAME=kenn-io/agentsview
 PACKAGE=agentsview
-VERSION=0.49.1
+VERSION=0.50.0
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 FILENAME=$(PACKAGE)_$(VERSION)_linux_$(ARCH).tar.gz
-SHA256_amd64=600e55c450292969b0e6e6cf8b45adcbda6621eae19b46229ceb8f96184b1b29
-SHA256_arm64=7ab6b377057bee5566c441e6cc0962825cd8bca59b17aef1a5b1830fb2fc2ebd
+SHA256_amd64=4e2268b2b28bb4932f1e84b5e8bebe002da69e1d830d8835ef343c40070b32b6
+SHA256_arm64=8b90ac683e46ce6189dffccb53736d473e3d3f3b21365307de056fb95cd40d64
 SHA256=$(SHA256_$(ARCH))
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
 CURL=curl -fSL --retry 3
