@@ -15,6 +15,7 @@ __pycache__/
 *.pyc
 
 # Per-recipe build inputs and extracted vendor payloads.
+/blackbox-exporter/blackbox_exporter/
 /cloudflared/cloudflared-*-linux-*
 /cloudflared/cloudflared/
 /codex/codex/
@@ -174,3 +175,9 @@ bin/*
 /vector/*.deb
 /vector/*.rpm
 /vector/*.part
+
+# Exporter and PostgREST release payloads.
+/kafka-exporter/kafka_exporter/
+/nginx-exporter/nginx_exporter/
+/postgrest/postgrest/
+/postgrest/*.tar.xz
