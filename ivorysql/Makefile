@@ -7,21 +7,21 @@ export ARCH RARCH
 VENDOR_DIRECT=1
 REPONAME=IvorySQL/IvorySQL
 PACKAGE=ivorysql
-VERSION=5.6
+VERSION=6.0
 PROXY ?= http://127.0.0.1:8888
 
-RPM_FILE_arm64=IvorySQL-5.6-74c405c-20261016.aarch64.rpm
-RPM_URL_arm64=https://github.com/IvorySQL/IvorySQL/releases/download/IvorySQL_5.6/IvorySQL-5.6-74c405c-20261016.aarch64.rpm
-SHA256_RPM_arm64=71dd2ef8203d0bede0c699d8b4fd06d8f05f0d5fa6ac87f81ca55d4ec74c2399
-DEB_FILE_amd64=IvorySQL-5.6-74c405c-20261016.amd64.deb
-DEB_URL_amd64=https://github.com/IvorySQL/IvorySQL/releases/download/IvorySQL_5.6/IvorySQL-5.6-74c405c-20261016.amd64.deb
-SHA256_DEB_amd64=b11dd376545334a35ccfbbf59c31dac762f838d72090a420791ad16a21d73541
-DEB_FILE_arm64=IvorySQL-5.6-74c405c-20261016.arm64.deb
-DEB_URL_arm64=https://github.com/IvorySQL/IvorySQL/releases/download/IvorySQL_5.6/IvorySQL-5.6-74c405c-20261016.arm64.deb
-SHA256_DEB_arm64=ee01bcb1524cc3bb0ede8bad3b00182182544dfc9aff26e6e8590a2fd9210435
-RPM_FILE_amd64=IvorySQL-5.6-74c405c-20261016.x86_64.rpm
-RPM_URL_amd64=https://github.com/IvorySQL/IvorySQL/releases/download/IvorySQL_5.6/IvorySQL-5.6-74c405c-20261016.x86_64.rpm
-SHA256_RPM_amd64=e77aa62b5441424ae57311bd80a65ced124fb1370853623321ded170a6c8fe4d
+RPM_FILE_arm64=IvorySQL-6.0-2269591-20261203.aarch64.rpm
+RPM_URL_arm64=https://github.com/IvorySQL/IvorySQL/releases/download/IvorySQL_6.0/IvorySQL-6.0-2269591-20261203.aarch64.rpm
+SHA256_RPM_arm64=779451f55ae6c3575c8f007d21ba600acb9b1f711ce483a38846d3c19d31dc05
+DEB_FILE_amd64=IvorySQL-6.0-2269591-20261203.amd64.deb
+DEB_URL_amd64=https://github.com/IvorySQL/IvorySQL/releases/download/IvorySQL_6.0/IvorySQL-6.0-2269591-20261203.amd64.deb
+SHA256_DEB_amd64=ec45bdcedea356c4b80426bac1e439f263107bd88751ea39f4c04cbb64d962f9
+DEB_FILE_arm64=IvorySQL-6.0-2269591-20261203.arm64.deb
+DEB_URL_arm64=https://github.com/IvorySQL/IvorySQL/releases/download/IvorySQL_6.0/IvorySQL-6.0-2269591-20261203.arm64.deb
+SHA256_DEB_arm64=45153b29f1046617f6e51403936eb24c4682776b601127e5aa0d3caa2fb3ad5d
+RPM_FILE_amd64=IvorySQL-6.0-2269591-20261203.x86_64.rpm
+RPM_URL_amd64=https://github.com/IvorySQL/IvorySQL/releases/download/IvorySQL_6.0/IvorySQL-6.0-2269591-20261203.x86_64.rpm
+SHA256_RPM_amd64=897dd60497855fd0459ad7ab1d340d2ea928c4657307706c7e0416a4e47b6576
 
 default: all
 all:
