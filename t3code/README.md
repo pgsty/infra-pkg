@@ -3,12 +3,12 @@
 `make t3-code` (alias of `make t3code`) builds amd64 and arm64 packages.
 The package and desktop executable are named `t3code`, matching upstream.
 
-Upstream [v0.1.13](https://github.com/pingdotgg/t3code/releases/tag/v0.1.13)
+Upstream [v0.1.14](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14)
 publishes DEB packages for both architectures but no RPM. The recipe preserves
 the official DEBs byte for byte and uses their verified payloads to create
-`t3code-0.1.13-1PGSTY` RPMs with nFPM. SHA256 pins come from GitHub release asset
+`t3code-0.1.14-1PGSTY` RPMs with nFPM. SHA256 pins come from GitHub release asset
 digests. Building requires `dpkg-deb` and the repository's pinned nFPM.
-Output DEBs use `t3code_0.1.13_<arch>.deb` filenames for the repository's stash
+Output DEBs use `t3code_0.1.14_<arch>.deb` filenames for the repository's stash
 workflow; renaming does not change their contents or native metadata.
 
 The RPM keeps `/opt/T3 Code (Beta)`, desktop entries, icons, bundled runtime,

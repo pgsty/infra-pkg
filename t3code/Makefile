@@ -6,16 +6,16 @@ export ARCH RARCH
 
 VENDOR_DEB=1
 PACKAGE=t3code
-VERSION=0.1.13
+VERSION=0.1.14
 PROXY ?= http://127.0.0.1:8888
 CURL=curl -fSL --retry 3 --proxy "$(PROXY)"
 
-DEB_FILE_amd64=T3-Code-0.1.13-amd64.deb
-DEB_URL_amd64=https://github.com/pingdotgg/t3code/releases/download/v0.1.13/T3-Code-0.1.13-amd64.deb
-SHA256_DEB_amd64=630dfe9d041b42622d9e5d5b1138b3f1068136eb12af85ec34d491e33aeaa061
-DEB_FILE_arm64=T3-Code-0.1.13-arm64.deb
-DEB_URL_arm64=https://github.com/pingdotgg/t3code/releases/download/v0.1.13/T3-Code-0.1.13-arm64.deb
-SHA256_DEB_arm64=34ce948112c9d52891464fac2d4f61ddaabf94bbf1c706902156b822e32151d7
+DEB_FILE_amd64=T3-Code-0.1.14-amd64.deb
+DEB_URL_amd64=https://github.com/pingdotgg/t3code/releases/download/v0.1.14/T3-Code-0.1.14-amd64.deb
+SHA256_DEB_amd64=36bb7ef8ebfc46c6fb660dd732a93923302b1c1bc7378d78c141bc0a3bba3b03
+DEB_FILE_arm64=T3-Code-0.1.14-arm64.deb
+DEB_URL_arm64=https://github.com/pingdotgg/t3code/releases/download/v0.1.14/T3-Code-0.1.14-arm64.deb
+SHA256_DEB_arm64=491e9c95c2fc222f7e4f66a8100609326aa3fafa40c300744d3beebfc6546105
 DEB_FILE=$(DEB_FILE_$(ARCH))
 DEB_URL=$(DEB_URL_$(ARCH))
 SHA256_DEB=$(SHA256_DEB_$(ARCH))
