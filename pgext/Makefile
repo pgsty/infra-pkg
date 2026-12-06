@@ -7,21 +7,21 @@ export ARCH RARCH
 VENDOR_DIRECT=1
 REPONAME=pgsty/pgext
 PACKAGE=pgext
-VERSION=1.8.0
+VERSION=1.9.0
 PROXY ?= http://127.0.0.1:8888
 
-DEB_FILE_amd64=pgext_1.8.0-1PGSTY_amd64.deb
-DEB_URL_amd64=https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext_1.8.0-1PGSTY_amd64.deb
-RPM_FILE_amd64=pgext-1.8.0-1PGSTY.x86_64.rpm
-RPM_URL_amd64=https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext-1.8.0-1PGSTY.x86_64.rpm
-DEB_FILE_arm64=pgext_1.8.0-1PGSTY_arm64.deb
-DEB_URL_arm64=https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext_1.8.0-1PGSTY_arm64.deb
-RPM_FILE_arm64=pgext-1.8.0-1PGSTY.aarch64.rpm
-RPM_URL_arm64=https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext-1.8.0-1PGSTY.aarch64.rpm
-SHA256_DEB_amd64=a683cc649879ae4e43c74728fa36155a4acace2ff2617d314b4aa5e950b1d0be
-SHA256_RPM_amd64=8496855c65ad20ebab570e2c7486fa00c9089ecea41647dd8be5ea1684762efe
-SHA256_DEB_arm64=33a8ca0d615579ebb38daaff094fe18ad92e894234c44801a8053d149cea17c2
-SHA256_RPM_arm64=6307eceafdb23f005fe43d688e8246b84442d9e9d2e5974f4bfa3e94f104fb8a
+DEB_FILE_amd64=pgext_1.9.0-1PGSTY_amd64.deb
+DEB_URL_amd64=https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext_1.9.0-1PGSTY_amd64.deb
+RPM_FILE_amd64=pgext-1.9.0-1PGSTY.x86_64.rpm
+RPM_URL_amd64=https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext-1.9.0-1PGSTY.x86_64.rpm
+DEB_FILE_arm64=pgext_1.9.0-1PGSTY_arm64.deb
+DEB_URL_arm64=https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext_1.9.0-1PGSTY_arm64.deb
+RPM_FILE_arm64=pgext-1.9.0-1PGSTY.aarch64.rpm
+RPM_URL_arm64=https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext-1.9.0-1PGSTY.aarch64.rpm
+SHA256_DEB_amd64=da5a84ae8ce3a60ba507009fda4e9c1a7c197e10a7fff98fb80dcfe61205cb1b
+SHA256_RPM_amd64=32e00b46281efe20474f7f248de61c259b1c40ac50f6212f0419616189257cd6
+SHA256_DEB_arm64=52e96790e4f5df6856e3c12904ed438e2b390b7081924b9c660d74a6d1daeb88
+SHA256_RPM_arm64=e2c0cf09be3347c95bb156fc851a4260c9ecb0f05facd3fb577f69cdd583440b
 
 default: all
 all:
