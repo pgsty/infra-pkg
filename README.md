@@ -21,7 +21,7 @@ Artifacts are available from the [**pigsty-infra**](https://pigsty.io/docs/repo/
 
 ## What's inside?
 
-The December 6 batch contains 51 DEBs and 51 RPMs. Of the 26 packages built, 25 await admission. Stalwart is on hold pending SELv2 redistribution authorization.
+The December 6 batch contains 55 DEBs and 55 RPMs. The local APT and YUM repositories now contain 27 package updates. CDN publication is pending. Stalwart 1.2.3 remains on hold pending SELv2 redistribution authorization.
 
 Pigsty Infra RPM & DEB packages for `amd64`(`x86_64`) & `arm64`(`aarch64`).
 
@@ -55,7 +55,7 @@ release, called out inline. External-build exceptions are also noted inline.
 - [k3s](https://github.com/k3s-io/k3s) : 1.37.3 (upstream v1.37.3+k3s1) (release 1PGSTY)
 - [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) : 1.37.3 (amd64/arm64 system images) (release 1PGSTY)
 
-- [mtail](https://github.com/jaqx0r/mtail) : 3.4.23
+- [mtail](https://github.com/jaqx0r/mtail) : 3.5.0
 - [restic](https://github.com/restic/restic) : 0.20.0
 - [juicefs](https://github.com/juicedata/juicefs) : 1.4.2
 - [tigerfs](https://github.com/timescale/tigerfs) : 0.7.0
@@ -138,7 +138,7 @@ release, called out inline. External-build exceptions are also noted inline.
 These recipes preserve the vendor-published native DEB/RPM packages byte for
 byte, including their original release metadata.
 
-- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.291) 1.4.291 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
+- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.292) 1.4.292 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
 
 - [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) 6.0 (DEB `ivorysql-6`; RPM `ivorysql6`; PostgreSQL 19.0 kernel)
 
@@ -195,11 +195,11 @@ byte, including their original release metadata.
   - deb amd64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli_20261112000000.0.0_amd64.deb
   - deb arm64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli_20261112000000.0.0_arm64.deb
   - native layout: `/usr/local/bin/mcli` (previous repack: `/usr/bin/mcli`); preserves upstream legal files, RPM release `1`, DEB version without a release suffix; repository RPMs use the PGSTY signing key
-- [pgext](https://github.com/pgsty/pgext) 1.8.0 (PostgreSQL extension catalog CLI and web app; upstream native packages)
-  - rpm arm64: https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext-1.8.0-1PGSTY.aarch64.rpm
-  - rpm amd64: https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext-1.8.0-1PGSTY.x86_64.rpm
-  - deb amd64: https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext_1.8.0-1PGSTY_amd64.deb
-  - deb arm64: https://github.com/pgsty/pgext/releases/download/v1.8.0/pgext_1.8.0-1PGSTY_arm64.deb
+- [pgext](https://github.com/pgsty/pgext) 1.9.0 (PostgreSQL extension catalog CLI and web app; upstream native packages)
+  - rpm arm64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext-1.9.0-1PGSTY.aarch64.rpm
+  - rpm amd64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext-1.9.0-1PGSTY.x86_64.rpm
+  - deb amd64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext_1.9.0-1PGSTY_amd64.deb
+  - deb arm64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext_1.9.0-1PGSTY_arm64.deb
 - [silo](https://github.com/pgsty/silo): 20261112000000.0.0
   - rpm arm64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo-20261112000000.0.0-1PGSTY.aarch64.rpm
   - rpm amd64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo-20261112000000.0.0-1PGSTY.x86_64.rpm
@@ -224,7 +224,7 @@ byte, including their original release metadata.
 
 **2026-12-06**
 
-| Name | Indexed | Built | Comment |
+| Name | Old | New | Comment |
 | --- | --- | --- | --- |
 | [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0) | 0.49.1 | 0.50.0 |  |
 | [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0) | 1.4.0 | 1.5.0 |  |
@@ -242,14 +242,16 @@ byte, including their original release metadata.
 | [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 | Requires the matching K3s build |
 | [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
 | [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) | 1.18.0 | 1.19.0 | Built from source for glibc ≥ 2.28 |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.0) | 3.4.23 | 3.5.0 | Adds the ipmatch() function |
 | [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4) | 1.5.3 | 1.5.4 |  |
 | [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0) | 4.1.0 | 4.2.0 |  |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.291) | 1.4.284 | 1.4.291 |  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.292) | 1.4.284 | 1.4.292 | Multi-repository source control |
 | [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.0) | 1.6.1 | 1.7.0 | Optimizes statistics queries and handles two-part PgBouncer versions |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.0) | 1.8.0 | 1.9.0 | 632 packages. Migrate existing catalog IDs before import |
 | [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 |  |
 | [pig](https://github.com/pgsty/pig/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 | PG 19 support, 632 extensions |
 | [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7) | 16.6 | 16.7 |  |
-| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.3 | Held pending SELv2 redistribution authorization |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.1 | 1.2.3 held pending SELv2 redistribution authorization |
 | [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14) | 0.1.13 | 0.1.14 | Official DEBs, RPMs use the same payload |
 | [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13) | 0.13.10 | 0.13.13 |  |
 
