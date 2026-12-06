@@ -1,19 +1,19 @@
 upstream=https://github.com/googleapis/mcp-toolbox
-tag=v1.18.0
-source_commit=24762d91babd43d91afc3daeeece1cb446266c54
-source_url=https://github.com/googleapis/mcp-toolbox/tree/24762d91babd43d91afc3daeeece1cb446266c54
+tag=v1.19.0
+source_commit=e396fc7d4787ac3aaa9b369764d91e4f9241ba9e
+source_url=https://github.com/googleapis/mcp-toolbox/tree/e396fc7d4787ac3aaa9b369764d91e4f9241ba9e
 go=1.27.4
 zig=0.15.2
 cgo=1
 glibc_target=2.28
 build_type=binary
-commit_label=24762d91bab
+commit_label=e396fc7d478
 nfpm=2.49.0
-binary_builder_image=sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea
+binary_builder_host=darwin/arm64
 build_flags=-mod=readonly -buildvcs=false -p=8 -trimpath
-ldflags=-s -w -X github.com/googleapis/mcp-toolbox/cmd.buildType=binary -X github.com/googleapis/mcp-toolbox/cmd.commitSha=24762d91bab
-sha256_amd64=249417ac708049af2eae031eaaf69070ad685e09158091b6bc34efee81228a3d
-sha256_arm64=de6dcb88b13ecd988f95f9dc5bf7a5e50a5c1e2dafd9a8e48732dff0c4c6225c
-source_archive=mcp-toolbox-1.18.0-source.tar.gz
-source_archive_sha256=2141c2f80d6bff7cb3748a48494369b366e5c55428e691307d35e1e8cca69860
-provenance=Reused source-built binaries from /Users/vonng/tmp/mcp-toolbox/v1.18.0; four independent Linux install/MCP checks and 424 Go race-test packages passed. Repackaged by infra-pkg with nFPM 2.49.0.
+ldflags=-s -w -X github.com/googleapis/mcp-toolbox/cmd.buildType=binary -X github.com/googleapis/mcp-toolbox/cmd.commitSha=e396fc7d478
+sha256_amd64=5000f920b68f40fa1b58f6b890bee3ada11c08f5c40b5e5ab6dab575add78be8
+sha256_arm64=1016aa83dbd040cd8456149ef96ffc4e46540a4825999795c79ce78feaf9ca58
+source_archive=mcp-toolbox-1.19.0-source.tar.gz
+source_archive_sha256=7bf72cd3f63857a7139fb224d924fa78fd40489a79c9a23946a40bc2b25e94bc
+provenance=Built from the verified tag commit with go mod verify and Zig targeting Linux glibc 2.28.
