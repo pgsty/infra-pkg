@@ -35,7 +35,8 @@ OFFICIAL = {
 ALIASES = {"claude": "claude-code", "orca": "orca-ide", "t3-code": "t3code", "tofu": "opentofu",
            "vmutils": "victoria-metrics", "victoria-metrics-cluster": "victoria-metrics",
            "vlagent": "victoria-logs", "vlogscli": "victoria-logs", "pg_exporter": "pg-exporter",
-           "ivorysql5": "ivorysql", "ivorysql-5": "ivorysql"}
+           "ivorysql5": "ivorysql", "ivorysql-5": "ivorysql",
+           "ivorysql6": "ivorysql", "ivorysql-6": "ivorysql"}
 BATCH = 16
 FIELDS = "tagName url publishedAt isDraft isPrerelease"
 PROJECT = """{
