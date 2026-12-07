@@ -21,7 +21,7 @@ Artifacts are available from the [**pigsty-infra**](https://pigsty.io/docs/repo/
 
 ## What's inside?
 
-The December 7 batch contains 2 locally built package updates awaiting repository admission. Stalwart 1.2.3 remains on hold pending SELv2 redistribution authorization.
+The December 7 batch brings 32 package updates to the local APT and YUM repositories. Stalwart 1.2.3 remains on hold pending SELv2 redistribution authorization. CDN publication is pending.
 
 Pigsty Infra RPM & DEB packages for `amd64`(`x86_64`) & `arm64`(`aarch64`).
 
@@ -138,7 +138,7 @@ release, called out inline. External-build exceptions are also noted inline.
 These recipes preserve the vendor-published native DEB/RPM packages byte for
 byte, including their original release metadata.
 
-- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.293) 1.4.293 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
+- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.294) 1.4.294 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
 
 - [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) 6.0 (DEB `ivorysql-6`; RPM `ivorysql6`; PostgreSQL 19.0 kernel)
 
@@ -224,17 +224,6 @@ byte, including their original release metadata.
 
 **2026-12-07**
 
-| Name | Indexed | Built | Comment |
-| --- | --- | --- | --- |
-| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.0) | 4.146.0 | 4.149.0 | Code 1.149.0, configurable cookie lifetime |
-| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261026000000.0.0 | 20261207070000.0.0 | Go 1.27.4, cloud KMS SDK refresh, GPG-signed RPMs |
-| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | Matches SILO 20261207, GPG-signed RPMs |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.293) | 1.4.292 | 1.4.293 | Faster worktree removal |
-| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | Embeds Console 2.8.2 and mcli 20261207, GPG-signed RPMs |
-| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.2) | 2.7.2 | 2.8.2 | Matches SILO 20261207 |
-
-**2026-12-06**
-
 | Name | Old | New | Comment |
 | --- | --- | --- | --- |
 | [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0) | 0.49.1 | 0.50.0 |  |
@@ -243,6 +232,7 @@ byte, including their original release metadata.
 | [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz) | 2.1.333-1 | 2.1.337-1 |  |
 | [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0) | 2026.11.2 | 2026.12.0 |  |
 | [code](https://update.code.visualstudio.com/api/releases/stable) | 1.148.0 | 1.149.0 |  |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.0) | 4.146.0 | 4.149.0 | Code 1.149.0, configurable cookie lifetime |
 | [codex](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 0.172.0 | 0.174.0 |  |
 | [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) | 0.104.0 | 0.105.0 |  |
 | [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3) | 0.55.2 | 0.55.3 |  |
@@ -252,16 +242,20 @@ byte, including their original release metadata.
 | [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 |  |
 | [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 | Requires the matching K3s build |
 | [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
+| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261026000000.0.0 | 20261207070000.0.0 | Updates cloud KMS SDKs |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | Client for SILO 20261207 |
 | [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) | 1.18.0 | 1.19.0 | Built from source for glibc ≥ 2.28 |
 | [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.0) | 3.4.23 | 3.5.0 | Adds the ipmatch() function |
 | [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4) | 1.5.3 | 1.5.4 |  |
 | [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0) | 4.1.0 | 4.2.0 |  |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.292) | 1.4.284 | 1.4.292 | Multi-repository source control |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.294) | 1.4.284 | 1.4.294 | Multi-repository source control and worktree fixes |
 | [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.0) | 1.6.1 | 1.7.0 | Optimizes statistics queries and handles two-part PgBouncer versions |
 | [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.0) | 1.8.0 | 1.9.0 | 632 packages. Migrate existing catalog IDs before import |
 | [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 |  |
 | [pig](https://github.com/pgsty/pig/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 | PG 19 support, 632 extensions |
 | [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7) | 16.6 | 16.7 |  |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | Embeds Console 2.8.2 and mcli 20261207 |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.2) | 2.7.2 | 2.8.2 | Standalone console for SILO 20261207 |
 | [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.1 | 1.2.3 held pending SELv2 redistribution authorization |
 | [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14) | 0.1.13 | 0.1.14 | Official DEBs, RPMs use the same payload |
 | [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13) | 0.13.10 | 0.13.13 |  |
