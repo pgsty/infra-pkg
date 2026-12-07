@@ -10,23 +10,23 @@ export ARCH RARCH
 
 VENDOR_DIRECT=1
 PACKAGE=mcli
-VERSION=20261112000000.0.0
-TAG=RELEASE.2026-11-12T00-00-00Z
+VERSION=20261207070000.0.0
+TAG=RELEASE.2026-12-07T07-00-00Z
 RELEASE=1
 PROXY ?= http://127.0.0.1:8888
 
-DEB_FILE_amd64=mcli_20261112000000.0.0_amd64.deb
-DEB_FILE_arm64=mcli_20261112000000.0.0_arm64.deb
-RPM_FILE_amd64=mcli-20261112000000.0.0-1.x86_64.rpm
-RPM_FILE_arm64=mcli-20261112000000.0.0-1.aarch64.rpm
-DEB_URL_amd64=https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli_20261112000000.0.0_amd64.deb
-DEB_URL_arm64=https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli_20261112000000.0.0_arm64.deb
-RPM_URL_amd64=https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli-20261112000000.0.0-1.x86_64.rpm
-RPM_URL_arm64=https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli-20261112000000.0.0-1.aarch64.rpm
-SHA256_DEB_amd64=28663f8d54d2b01b451053b2e851b8775a91bd1e2c2a3bcc9ce5d1a45c494d82
-SHA256_DEB_arm64=2d03974597d05da274ca47cd8a42f2c2375e2f46f66a265150cb5faf4f603ef8
-SHA256_RPM_amd64=696959adc4ee4d92f4cf358a055754a566b972c29dfe89164891b8422892442a
-SHA256_RPM_arm64=9b4a7593de4df9765464c8ca64c01c75dbd2f4287b055f05ff10f9d2763dadd6
+DEB_FILE_amd64=mcli_$(VERSION)_amd64.deb
+DEB_FILE_arm64=mcli_$(VERSION)_arm64.deb
+RPM_FILE_amd64=mcli-$(VERSION)-$(RELEASE).x86_64.rpm
+RPM_FILE_arm64=mcli-$(VERSION)-$(RELEASE).aarch64.rpm
+DEB_URL_amd64=https://github.com/pgsty/mc/releases/download/$(TAG)/$(DEB_FILE_amd64)
+DEB_URL_arm64=https://github.com/pgsty/mc/releases/download/$(TAG)/$(DEB_FILE_arm64)
+RPM_URL_amd64=https://github.com/pgsty/mc/releases/download/$(TAG)/$(RPM_FILE_amd64)
+RPM_URL_arm64=https://github.com/pgsty/mc/releases/download/$(TAG)/$(RPM_FILE_arm64)
+SHA256_DEB_amd64=933292d1e155c453ee2fb5ff1e91624f3b1af8182196cf0ed8b2019beaf3754a
+SHA256_DEB_arm64=1ac25268e7c69b6d0bbe9f17fcf4e880143090e285224f088fa18cfe39b23304
+SHA256_RPM_amd64=8ef94f30909f88dcbe9e13e2340c4916781a7eea4fb1e6f2acc8d835c6b8be0e
+SHA256_RPM_arm64=647a790049241e2db671b64289922ecc245bd91e5234f0e96112edc9ff3f7266
 
 default: all
 all:
