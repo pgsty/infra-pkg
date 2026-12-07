@@ -21,7 +21,7 @@ Artifacts are available from the [**pigsty-infra**](https://pigsty.io/docs/repo/
 
 ## What's inside?
 
-The December 6 batch contains 55 DEBs and 55 RPMs. The local APT and YUM repositories now contain 27 package updates. CDN publication is pending. Stalwart 1.2.3 remains on hold pending SELv2 redistribution authorization.
+The December 7 batch contains 2 locally built package updates awaiting repository admission. Stalwart 1.2.3 remains on hold pending SELv2 redistribution authorization.
 
 Pigsty Infra RPM & DEB packages for `amd64`(`x86_64`) & `arm64`(`aarch64`).
 
@@ -138,7 +138,7 @@ release, called out inline. External-build exceptions are also noted inline.
 These recipes preserve the vendor-published native DEB/RPM packages byte for
 byte, including their original release metadata.
 
-- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.292) 1.4.292 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
+- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.293) 1.4.293 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
 
 - [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) 6.0 (DEB `ivorysql-6`; RPM `ivorysql6`; PostgreSQL 19.0 kernel)
 
@@ -162,11 +162,11 @@ byte, including their original release metadata.
   - deb arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code_1.149.0-1796167586_arm64.deb
   - rpm amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-1.149.0-1796167774.el8.x86_64.rpm
   - rpm arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-1.149.0-1796167637.el8.aarch64.rpm
-- [code-server](https://github.com/coder/code-server): 4.146.0
-  - deb amd64: https://github.com/coder/code-server/releases/download/v4.146.0/code-server_4.146.0_amd64.deb
-  - deb arm64: https://github.com/coder/code-server/releases/download/v4.146.0/code-server_4.146.0_arm64.deb
-  - rpm amd64: https://github.com/coder/code-server/releases/download/v4.146.0/code-server-4.146.0-amd64.rpm
-  - rpm arm64: https://github.com/coder/code-server/releases/download/v4.146.0/code-server-4.146.0-arm64.rpm
+- [code-server](https://github.com/coder/code-server): 4.149.0
+  - deb amd64: https://github.com/coder/code-server/releases/download/v4.149.0/code-server_4.149.0_amd64.deb
+  - deb arm64: https://github.com/coder/code-server/releases/download/v4.149.0/code-server_4.149.0_arm64.deb
+  - rpm amd64: https://github.com/coder/code-server/releases/download/v4.149.0/code-server-4.149.0-amd64.rpm
+  - rpm arm64: https://github.com/coder/code-server/releases/download/v4.149.0/code-server-4.149.0-arm64.rpm
 - [grafana](https://github.com/grafana/grafana/) : 13.3.2
   - deb amd64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_amd64.deb
   - rpm amd64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_amd64.rpm
@@ -183,34 +183,34 @@ byte, including their original release metadata.
   - deb arm64: https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.deb
   - rpm amd64: https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.rpm
   - rpm arm64: https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.rpm
-- [kes](https://github.com/pgsty/kes): 20261026000000.0.0 (AGPL-3.0-only; upstream native packages)
-  - deb amd64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-10-26T00-00-00Z/kes_20261026000000.0.0_amd64.deb
-  - deb arm64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-10-26T00-00-00Z/kes_20261026000000.0.0_arm64.deb
-  - rpm amd64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-10-26T00-00-00Z/kes-20261026000000.0.0-1.x86_64.rpm
-  - rpm arm64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-10-26T00-00-00Z/kes-20261026000000.0.0-1.aarch64.rpm
+- [kes](https://github.com/pgsty/kes): 20261207070000.0.0 (AGPL-3.0-only; upstream native packages)
+  - deb amd64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-12-07T07-00-00Z/kes_20261207070000.0.0_amd64.deb
+  - deb arm64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-12-07T07-00-00Z/kes_20261207070000.0.0_arm64.deb
+  - rpm amd64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-12-07T07-00-00Z/kes-20261207070000.0.0-1.x86_64.rpm
+  - rpm arm64: https://github.com/pgsty/kes/releases/download/RELEASE.2026-12-07T07-00-00Z/kes-20261207070000.0.0-1.aarch64.rpm
   - native layout: `/usr/local/bin/kes`; preserves upstream paths, legal files, RPM release `1`, and DEB version without a release suffix; repository RPMs use the PGSTY signing key
-- [mcli](https://github.com/pgsty/mc) 20261112000000.0.0 (upstream native packages)
-  - rpm arm64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli-20261112000000.0.0-1.aarch64.rpm
-  - rpm amd64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli-20261112000000.0.0-1.x86_64.rpm
-  - deb amd64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli_20261112000000.0.0_amd64.deb
-  - deb arm64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-11-12T00-00-00Z/mcli_20261112000000.0.0_arm64.deb
+- [mcli](https://github.com/pgsty/mc) 20261207070000.0.0 (upstream native packages)
+  - rpm arm64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-07T07-00-00Z/mcli-20261207070000.0.0-1.aarch64.rpm
+  - rpm amd64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-07T07-00-00Z/mcli-20261207070000.0.0-1.x86_64.rpm
+  - deb amd64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-07T07-00-00Z/mcli_20261207070000.0.0_amd64.deb
+  - deb arm64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-07T07-00-00Z/mcli_20261207070000.0.0_arm64.deb
   - native layout: `/usr/local/bin/mcli` (previous repack: `/usr/bin/mcli`); preserves upstream legal files, RPM release `1`, DEB version without a release suffix; repository RPMs use the PGSTY signing key
 - [pgext](https://github.com/pgsty/pgext) 1.9.0 (PostgreSQL extension catalog CLI and web app; upstream native packages)
   - rpm arm64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext-1.9.0-1PGSTY.aarch64.rpm
   - rpm amd64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext-1.9.0-1PGSTY.x86_64.rpm
   - deb amd64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext_1.9.0-1PGSTY_amd64.deb
   - deb arm64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext_1.9.0-1PGSTY_arm64.deb
-- [silo](https://github.com/pgsty/silo): 20261112000000.0.0
-  - rpm arm64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo-20261112000000.0.0-1PGSTY.aarch64.rpm
-  - rpm amd64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo-20261112000000.0.0-1PGSTY.x86_64.rpm
-  - deb amd64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo_20261112000000.0.0-1PGSTY_amd64.deb
-  - deb arm64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo_20261112000000.0.0-1PGSTY_arm64.deb
+- [silo](https://github.com/pgsty/silo): 20261207070000.0.0
+  - rpm arm64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo-20261207070000.0.0-1PGSTY.aarch64.rpm
+  - rpm amd64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo-20261207070000.0.0-1PGSTY.x86_64.rpm
+  - deb amd64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo_20261207070000.0.0-1PGSTY_amd64.deb
+  - deb arm64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo_20261207070000.0.0-1PGSTY_arm64.deb
   - migration: `silo` replaces `minio` as the package, binary, and systemd service name while preserving S3/Admin APIs, `/minio/*`, `MINIO_*`, and on-disk compatibility
-- [silo-console](https://github.com/pgsty/silo-console) 2.7.2 (standalone console; upstream native packages)
-  - deb amd64: https://github.com/pgsty/silo-console/releases/download/v2.7.2/silo-console_2.7.2_linux_amd64.deb
-  - rpm amd64: https://github.com/pgsty/silo-console/releases/download/v2.7.2/silo-console_2.7.2_linux_amd64.rpm
-  - deb arm64: https://github.com/pgsty/silo-console/releases/download/v2.7.2/silo-console_2.7.2_linux_arm64.deb
-  - rpm arm64: https://github.com/pgsty/silo-console/releases/download/v2.7.2/silo-console_2.7.2_linux_arm64.rpm
+- [silo-console](https://github.com/pgsty/silo-console) 2.8.2 (standalone console; upstream native packages)
+  - deb amd64: https://github.com/pgsty/silo-console/releases/download/v2.8.2/silo-console_2.8.2_linux_amd64.deb
+  - rpm amd64: https://github.com/pgsty/silo-console/releases/download/v2.8.2/silo-console_2.8.2_linux_amd64.rpm
+  - deb arm64: https://github.com/pgsty/silo-console/releases/download/v2.8.2/silo-console_2.8.2_linux_arm64.deb
+  - rpm arm64: https://github.com/pgsty/silo-console/releases/download/v2.8.2/silo-console_2.8.2_linux_arm64.rpm
 - [vector](https://github.com/vectordotdev/vector/releases) : 0.63.0
   - deb amd64: https://github.com/vectordotdev/vector/releases/download/v0.63.0/vector_0.63.0-1_amd64.deb
   - deb arm64: https://github.com/vectordotdev/vector/releases/download/v0.63.0/vector_0.63.0-1_arm64.deb
@@ -221,6 +221,17 @@ byte, including their original release metadata.
 --------
 
 ## Changelog
+
+**2026-12-07**
+
+| Name | Indexed | Built | Comment |
+| --- | --- | --- | --- |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.0) | 4.146.0 | 4.149.0 | Code 1.149.0, configurable cookie lifetime |
+| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261026000000.0.0 | 20261207070000.0.0 | Go 1.27.4, cloud KMS SDK refresh, GPG-signed RPMs |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | Matches SILO 20261207, GPG-signed RPMs |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.293) | 1.4.292 | 1.4.293 | Faster worktree removal |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | Embeds Console 2.8.2 and mcli 20261207, GPG-signed RPMs |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.2) | 2.7.2 | 2.8.2 | Matches SILO 20261207 |
 
 **2026-12-06**
 
