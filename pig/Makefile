@@ -13,13 +13,13 @@ export ARCH RARCH
 
 REPONAME=pgsty/pig
 PACKAGE=pig
-VERSION=1.12.1
+VERSION=1.12.2
 RELEASE=1PGSTY
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 FILENAME=$(PACKAGE)-v$(VERSION).linux-$(ARCH).tar.gz
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
-SHA256_amd64=046ce28b0ccd5cdec82fb693023543d57b07c441325b1f9fceb8e0c2af3515d0
-SHA256_arm64=407d221c7057758e22b2ca1e70477e60cd12ef9e98b9d4cfa4ff954cf065866d
+SHA256_amd64=701c452c94339d00f6d2571650b259f8b4f3b0b366556166a2ce779bd036aebe
+SHA256_arm64=a69109e0c2774be82351b6a8e59b5697b3b636a81d050f3174dc4163d977718d
 SHA256=$(SHA256_$(ARCH))
 PROXY ?= http://127.0.0.1:8888
 CURL=curl --proxy "$(PROXY)" --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
