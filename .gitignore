@@ -35,6 +35,7 @@ __pycache__/
 /uv/uv/
 /pig/pig/
 /caddy/caddy/
+/lego/stage/
 /dblab/dblab/
 /redis-exporter/redis_exporter/
 /pgbackrest-exporter/pgbackrest_exporter/
