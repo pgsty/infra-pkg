@@ -13,14 +13,14 @@ export ARCH RARCH
 
 REPONAME=seaweedfs/seaweedfs
 PACKAGE=seaweedfs
-VERSION=4.56
+VERSION=4.57
 PROXY ?= http://127.0.0.1:8888
 CURL=curl --proxy "$(PROXY)" -fSL --retry 3
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/$(VERSION)
 FILENAME=linux_$(ARCH).tar.gz
 WEB_URL=https://github.com/$(REPONAME)/releases/download/$(VERSION)/$(FILENAME)
-SHA256_amd64=a8e88eddf8d3d11bcc1ed9da13f005a62f30d2c960d0f33e1ad1c34642223a77
-SHA256_arm64=34b9eaada26c42c73de8a76c12810ceede0803ac9afb608c9beca83a53fb032e
+SHA256_amd64=e20d33496bb982551add00186127794731c61933f49d50e3c37ffbc80853cee9
+SHA256_arm64=3e6782a90b68980b074bff6c335fbd900c29ef0c511331a65f3579170daf04a8
 SHA256=$(SHA256_$(ARCH))
 
 CACHE=$(PACKAGE)-$(VERSION)-linux-$(ARCH).tar.gz
