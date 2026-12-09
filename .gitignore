@@ -185,3 +185,6 @@ bin/*
 /nginx-exporter/nginx_exporter/
 /postgrest/postgrest/
 /postgrest/*.tar.xz
+
+# WireGuard source-build workspace.
+/wg/build/

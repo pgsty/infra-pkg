@@ -12,8 +12,8 @@ DEVEL_PATH = sv:/data/pgsty/infra-pkg
 
 # every top-level directory holding a Makefile is a package recipe target
 PACKAGE_RECIPES := $(sort $(patsubst %/,%,$(dir $(wildcard */Makefile))))
-# Keep the large air-gap image archives out of the default batch build.
-ON_DEMAND_PKGS := k3s-images rust-toolchain cargo-pgrx-0191 cargo-pgrx-0192 cargo-pgrx-0193 cargo-pgrx-0194 cargo-pgrx-0195 cargo-pgrx-0200 cargo-pgrx-0201
+# Large archives and recipes requiring dedicated builders are built explicitly.
+ON_DEMAND_PKGS := k3s-images rust-toolchain cargo-pgrx-0191 cargo-pgrx-0192 cargo-pgrx-0193 cargo-pgrx-0194 cargo-pgrx-0195 cargo-pgrx-0200 cargo-pgrx-0201 wg
 PKGS := $(filter-out $(ON_DEMAND_PKGS),$(PACKAGE_RECIPES))
 
 ###############################################################
