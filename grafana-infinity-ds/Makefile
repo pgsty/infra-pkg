@@ -13,11 +13,11 @@ export ARCH RARCH
 
 REPONAME1=grafana/grafana-infinity-datasource
 PACKAGE1=yesoreyeram-infinity-datasource
-VERSION1=4.1.8
+VERSION1=4.1.9
 FILENAME1=yesoreyeram-infinity-datasource-$(VERSION1).linux_$(ARCH).zip
 WEB_URL1=https://github.com/$(REPONAME1)/releases/download/v$(VERSION1)/$(FILENAME1)
-SHA2561_amd64=e637e1d8e4a5245e4d0ae6a9f5ff26e3aeedb9a0fad994ea43fe24bfb3f3ffcb
-SHA2561_arm64=0b366b0051264a2558da5173123acb53775884ea8a81c45e2db92eb149fc3655
+SHA2561_amd64=b7d9e7219e26f655c9b03dc19c3d58bd2c4243c5b603956dab34c1c299c3cbe4
+SHA2561_arm64=91fb7a81cbe9290186113cca68e454ca5e11521ee1db6fe2a6d652cb3a44c888
 SHA2561=$(SHA2561_$(ARCH))
 
 PROXY ?= http://127.0.0.1:8888
