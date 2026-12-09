@@ -219,7 +219,13 @@ def lint_manifest(path: Path, data: Dict[str, Any], errors: List[str],
         if arch != "all":
             errors.append(f'{rel}: noarch-style manifest must use arch: all (found {arch!r})')
 
-    for field in sorted(FORBIDDEN_RELATION_FIELDS & set(data)):
+    forbidden = FORBIDDEN_RELATION_FIELDS
+    if path.parent.name == "wg" and name == "wg":
+        # Both packages own /usr/bin/wg, wg-quick and the same systemd units.
+        if data.get("conflicts") != ["wireguard-tools"]:
+            errors.append(f"{rel}: wg must conflict with wireguard-tools")
+        forbidden = forbidden - {"conflicts"}
+    for field in sorted(forbidden & set(data)):
         errors.append(
             f"{rel}: package compatibility field {field} is forbidden; "
             "do not encode migration policy in current packages"

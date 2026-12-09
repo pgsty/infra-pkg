@@ -27,6 +27,11 @@ class CheckUpdateTests(unittest.TestCase):
         result = scanner.catalog(scanner.Check("code", "1.99.9", "vendor"), json.dumps(feed).encode())
         self.assertEqual(result["latest"], "1.100.0")
 
+    def test_wireguard_release_tags(self):
+        tags = b"<a>v1.0.20260223</a><a>v1.0.20270101-rc1</a><a>v1.0.20250521</a>"
+        result = scanner.catalog(scanner.Check("wg", "1.0.20250521", "vendor"), tags)
+        self.assertEqual((result["tag"], result["latest"]), ("v1.0.20260223", "1.0.20260223"))
+
     def test_release_channels_and_unpublished_tag(self):
         project = {"latestRelease": release("v1.9.0"),
                    "releases": {"nodes": [release("v2.1.0"), release("v1.10.0"),

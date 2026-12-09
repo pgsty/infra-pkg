@@ -30,6 +30,7 @@ OFFICIAL = {
     "grafana": GRAFANA + "/grafana/versions/stable",
     "kafka": "https://downloads.apache.org/kafka/",
     "nodejs": "https://nodejs.org/dist/index.json",
+    "wg": "https://git.zx2c4.com/wireguard-tools/refs/tags",
     "rust-toolchain": "https://static.rust-lang.org/dist/channel-rust-stable.toml",
 }
 ALIASES = {"claude": "claude-code", "orca": "orca-ide", "t3-code": "t3code", "tofu": "opentofu",
@@ -194,6 +195,8 @@ def catalog(check, raw):
         tags = [p["Version"] for p in packages if p["Package"] == name and p["Architecture"] == "amd64"]
     elif name == "rust-toolchain":
         tags = [tomllib.loads(raw.decode())["pkg"]["rust"]["version"].split()[0]]
+    elif name == "wg":
+        tags = re.findall(r">(v\d+\.\d+\.\d{8})</a>", raw.decode())
     elif name == "kafka":
         tags = re.findall(r'href="(\d+\.\d+\.\d+)/"', raw.decode())
     elif check.policy == "slot":
