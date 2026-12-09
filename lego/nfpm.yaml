@@ -1,0 +1,37 @@
+name: lego
+arch: "${ARCH}"
+platform: linux
+section: net
+priority: optional
+version: v5.9.0
+release: 1PGSTY
+version_schema: semver
+description: ACME client for obtaining and renewing TLS certificates
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://github.com/go-acme/lego
+license: MIT
+changelog: "${NFPM_CHANGELOG}"
+depends:
+  - ca-certificates
+
+contents:
+  - src: stage/lego
+    dst: /usr/bin/lego
+    file_info:
+      mode: 0755
+  - src: stage/LICENSE
+    dst: /usr/share/doc/lego/LICENSE
+    file_info:
+      mode: 0644
+  - src: stage/CHANGELOG.md
+    dst: /usr/share/doc/lego/CHANGELOG.md
+    file_info:
+      mode: 0644
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/lego/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+      owner: root
+      group: root
