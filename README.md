@@ -81,6 +81,7 @@ release, called out inline. External-build exceptions are also noted inline.
 - [grafana-plugins](https://github.com/pgsty/infra-pkg/tree/main/grafana-plugins) 13.3.2 (noarch)
 - [kafka](https://kafka.apache.org/downloads) 4.4.0
 - [caddy](https://github.com/caddyserver/caddy) 2.11.9 (creates `/usr/share/caddy` as the default document root)
+- [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) 5.9.0-1PGSTY (ACME client)
 - [headscale](https://github.com/juanfont/headscale) 0.29.8
 - [tailcat](https://github.com/tailscale/tailcat) 0.8.0
 - [hugo](https://github.com/gohugoio/hugo) 0.171.1
@@ -221,6 +222,14 @@ byte, including their original release metadata.
 --------
 
 ## Changelog
+
+**2026-12-09**
+
+| Name | Old | New | Comment |
+| --- | --- | --- | --- |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) | — | 5.9.0-1PGSTY | New ACME client. Indexed in the signed local APT and YUM repositories for both architectures. CDN publication is pending. |
+
+The package uses the Debian and Ubuntu name `lego`. When upgrading from v4, run `lego migrate` before using existing data and switch renewal jobs to `lego run`. [Upstream CLI migration guide](https://go-acme.github.io/lego/migration/cli/)
 
 **2026-12-07**
 
