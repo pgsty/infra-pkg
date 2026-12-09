@@ -21,7 +21,9 @@ Artifacts are available from the [**pigsty-infra**](https://pigsty.io/docs/repo/
 
 ## What's inside?
 
-The December 7 batch brings 32 package updates to the local APT and YUM repositories. Stalwart 1.2.3 remains on hold pending SELv2 redistribution authorization. CDN publication is pending.
+The December 8 batch updates 10 packages in the local APT and YUM repositories for amd64 and arm64. CDN publication is pending.
+
+The December 9 build adds nine amd64 and arm64 package updates pending repository import. [Package versions](#changelog)
 
 Pigsty Infra RPM & DEB packages for `amd64`(`x86_64`) & `arm64`(`aarch64`).
 
@@ -47,7 +49,7 @@ release, called out inline. External-build exceptions are also noted inline.
 - [jmx-exporter](https://github.com/prometheus/jmx_exporter) : 1.7.0 (noarch)
 - [mongodb-exporter](https://github.com/percona/mongodb_exporter) : 0.55.0
 - [promscale](https://github.com/timescale/promscale) : 0.17.0 (obsolete, frozen; upstream discontinued)
-- [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) : 1.157.0
+- [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) : 1.158.0
 - [VictoriaLogs](https://github.com/VictoriaMetrics/VictoriaLogs) : 1.55.0
 - [VictoriaTraces](https://github.com/VictoriaMetrics/VictoriaTraces) : 0.13.0
 - [duckdb](https://github.com/duckdb/duckdb) : 2.0.1
@@ -77,15 +79,16 @@ release, called out inline. External-build exceptions are also noted inline.
 - [promtail](https://github.com/grafana/loki/releases/tag/v3.6.11) : 3.6.11 (obsolete, EOL; 3.6.11 artifacts remain available; absent from Loki 3.7 releases)
 - [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/) 0.35.0
 - [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/) 1.0.3
-- [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/) 4.1.8
+- [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/) 4.1.9
 - [grafana-plugins](https://github.com/pgsty/infra-pkg/tree/main/grafana-plugins) 13.3.2 (noarch)
 - [kafka](https://kafka.apache.org/downloads) 4.4.0
 - [caddy](https://github.com/caddyserver/caddy) 2.11.9 (creates `/usr/share/caddy` as the default document root)
 - [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) 5.9.0-1PGSTY (ACME client)
 - [headscale](https://github.com/juanfont/headscale) 0.29.8
+- [wg](https://git.zx2c4.com/wireguard-tools/tag/?h=v1.0.20260223) 1.0.20260223-1PGSTY (WireGuard userspace tools, indexed locally for both architectures, CDN pending)
 - [tailcat](https://github.com/tailscale/tailcat) 0.8.0
-- [hugo](https://github.com/gohugoio/hugo) 0.171.1
-- [seaweedfs](https://github.com/seaweedfs/seaweedfs) 4.56
+- [hugo](https://github.com/gohugoio/hugo) 0.172.0
+- [seaweedfs](https://github.com/seaweedfs/seaweedfs) 4.57
 - [sealos](https://github.com/labring/sealos/releases/tag/v5.0.1) 5.0.1 (`2PGSTY`; **locked / 锁定**, final Apache-2.0 stable release; no further upstream updates; locally indexed as 5.0.1-2PGSTY; historical 5.1.1 removed; APT/DNF select the locked version by default; publication pending; see [version lock](sealos/LOCKED.md))
 - [garage](https://git.deuxfleurs.fr/Deuxfleurs/garage) 2.6.0
 - [rustfs](https://github.com/rustfs/rustfs) 1.0.7 (stable release; `1PGSTY`)
@@ -96,9 +99,9 @@ release, called out inline. External-build exceptions are also noted inline.
 - [timescaledb-tools](https://github.com/timescale/timescaledb-tune) 0.19.1 (release `3PGSTY`; bundles timescaledb-parallel-copy 0.14.1; Go 1.27.4 source builds)
 - [timescaledb-event-streamer](https://github.com/noctarius/timescaledb-event-streamer) 0.20.0
 - [agentsview](https://github.com/kenn-io/agentsview) 0.50.0
-- [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14) 0.1.14 (T3 Code desktop; official DEBs, locally repackaged RPMs `1PGSTY`; `make t3-code` alias; glibc 2.34+, KDE capture / arm64 Cursor sandbox 2.39+)
+- [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15) 0.1.15 (T3 Code desktop; official DEBs, locally repackaged RPMs `1PGSTY`; `make t3-code` alias; glibc 2.34+ for RPMs and amd64 DEB, 2.39+ for arm64 DEB, KDE capture and arm64 Cursor sandbox)
 - [pi-coding-agent](https://github.com/earendil-works/pi) 1.8.0 (complete upstream runtime)
-- [codex](https://github.com/openai/codex) 0.174.0
+- [codex](https://github.com/openai/codex) 0.175.0
 - [stalwart](https://github.com/stalwartlabs/stalwart) 1.2.3 (breaking database-layout change; [migration from 0.16.x required](https://stalw.art/docs/migration/upgrade-0-16/)) Built locally. Admission is on hold pending SELv2 redistribution authorization. The repository selects 1.2.1.
 - [maddy](https://github.com/foxcpp/maddy) 0.9.8
 - [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) 1.19.0 (dual-architecture CGO source build; checksum-pinned local recipe)
@@ -116,10 +119,10 @@ release, called out inline. External-build exceptions are also noted inline.
 - [rclone](https://github.com/rclone/rclone) 1.76.0
 - [cloudflared](https://github.com/cloudflare/cloudflared) 2026.12.0
 - [pev2](https://github.com/dalibo/pev2/releases) 1.25.0 (noarch)
-- [pig](https://github.com/pgsty/pig) 1.12.0
-- [golang](https://go.dev/dl/) 1.27.4
-  - x86_64: https://go.dev/dl/go1.27.4.linux-amd64.tar.gz
-  - arm64: https://go.dev/dl/go1.27.4.linux-arm64.tar.gz
+- [pig](https://github.com/pgsty/pig) 1.12.1
+- [golang](https://go.dev/dl/) 1.27.5
+  - x86_64: https://go.dev/dl/go1.27.5.linux-amd64.tar.gz
+  - arm64: https://go.dev/dl/go1.27.5.linux-arm64.tar.gz
 - [nodejs](https://nodejs.org/en/download/) 26.14.0 (release 1PGSTY; RPM epoch 2; npm global prefix `/usr/local`; requires `libatomic`)
   - x86_64: https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz
   - arm64: https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.xz
@@ -139,7 +142,7 @@ release, called out inline. External-build exceptions are also noted inline.
 These recipes preserve the vendor-published native DEB/RPM packages byte for
 byte, including their original release metadata.
 
-- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.294) 1.4.294 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
+- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.300) 1.4.300 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
 
 - [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) 6.0 (DEB `ivorysql-6`; RPM `ivorysql6`; PostgreSQL 19.0 kernel)
 
@@ -153,26 +156,26 @@ byte, including their original release metadata.
   - rpm amd64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow-0.9.0-1PGSTY.x86_64.rpm
   - deb arm64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow_0.9.0-1PGSTY_arm64.deb
   - rpm arm64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow-0.9.0-1PGSTY.aarch64.rpm
-- [claude-code](https://github.com/anthropics/claude-code) 2.1.337 (official APT/DNF packages preserved byte-for-byte in `dist`. See the changelog for import status and the migration from the legacy `claude` package.)
-  - deb amd64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.337-1_amd64.deb
-  - deb arm64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.337-1_arm64.deb
-  - rpm amd64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.337-1.x86_64.rpm
-  - rpm arm64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.337-1.aarch64.rpm
-- [code](https://code.visualstudio.com/) 1.149.0
-  - deb amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code_1.149.0-1796167719_amd64.deb
-  - deb arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code_1.149.0-1796167586_arm64.deb
-  - rpm amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-1.149.0-1796167774.el8.x86_64.rpm
-  - rpm arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-1.149.0-1796167637.el8.aarch64.rpm
-- [code-server](https://github.com/coder/code-server): 4.149.0
-  - deb amd64: https://github.com/coder/code-server/releases/download/v4.149.0/code-server_4.149.0_amd64.deb
-  - deb arm64: https://github.com/coder/code-server/releases/download/v4.149.0/code-server_4.149.0_arm64.deb
-  - rpm amd64: https://github.com/coder/code-server/releases/download/v4.149.0/code-server-4.149.0-amd64.rpm
-  - rpm arm64: https://github.com/coder/code-server/releases/download/v4.149.0/code-server-4.149.0-arm64.rpm
-- [grafana](https://github.com/grafana/grafana/) : 13.3.2
-  - deb amd64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_amd64.deb
-  - rpm amd64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_amd64.rpm
-  - deb arm64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_arm64.deb
-  - rpm arm64: https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_arm64.rpm
+- [claude-code](https://github.com/anthropics/claude-code) 2.1.340 (official APT/DNF packages preserved byte-for-byte in `dist`. See the changelog for import status and the migration from the legacy `claude` package.)
+  - deb amd64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.340-1_amd64.deb
+  - deb arm64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.340-1_arm64.deb
+  - rpm amd64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.340-1.x86_64.rpm
+  - rpm arm64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.340-1.aarch64.rpm
+- [code](https://code.visualstudio.com/) 1.149.1
+  - deb amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code_1.149.1-1796404682_amd64.deb
+  - deb arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code_1.149.1-1796404667_arm64.deb
+  - rpm amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code-1.149.1-1796404735.el8.x86_64.rpm
+  - rpm arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code-1.149.1-1796404718.el8.aarch64.rpm
+- [code-server](https://github.com/coder/code-server): 4.149.1
+  - deb amd64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server_4.149.1_amd64.deb
+  - deb arm64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server_4.149.1_arm64.deb
+  - rpm amd64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server-4.149.1-amd64.rpm
+  - rpm arm64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server-4.149.1-arm64.rpm
+- [grafana](https://github.com/grafana/grafana/) : 13.4.0
+  - deb amd64: https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_amd64.deb
+  - rpm amd64: https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_amd64.rpm
+  - deb arm64: https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_arm64.deb
+  - rpm arm64: https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_arm64.rpm
   - upstream: https://grafana.com/grafana/download?edition=oss
 - [OpenBao](https://github.com/openbao/openbao) : 2.7.3
   - deb amd64: https://github.com/openbao/openbao/releases/download/v2.7.3/openbao_2.7.3_linux_amd64.deb
@@ -196,11 +199,11 @@ byte, including their original release metadata.
   - deb amd64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-07T07-00-00Z/mcli_20261207070000.0.0_amd64.deb
   - deb arm64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-07T07-00-00Z/mcli_20261207070000.0.0_arm64.deb
   - native layout: `/usr/local/bin/mcli` (previous repack: `/usr/bin/mcli`); preserves upstream legal files, RPM release `1`, DEB version without a release suffix; repository RPMs use the PGSTY signing key
-- [pgext](https://github.com/pgsty/pgext) 1.9.0 (PostgreSQL extension catalog CLI and web app; upstream native packages)
-  - rpm arm64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext-1.9.0-1PGSTY.aarch64.rpm
-  - rpm amd64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext-1.9.0-1PGSTY.x86_64.rpm
-  - deb amd64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext_1.9.0-1PGSTY_amd64.deb
-  - deb arm64: https://github.com/pgsty/pgext/releases/download/v1.9.0/pgext_1.9.0-1PGSTY_arm64.deb
+- [pgext](https://github.com/pgsty/pgext) 1.9.1 (PostgreSQL extension catalog CLI and web app; upstream native packages)
+  - rpm arm64: https://github.com/pgsty/pgext/releases/download/v1.9.1/pgext-1.9.1-1PGSTY.aarch64.rpm
+  - rpm amd64: https://github.com/pgsty/pgext/releases/download/v1.9.1/pgext-1.9.1-1PGSTY.x86_64.rpm
+  - deb amd64: https://github.com/pgsty/pgext/releases/download/v1.9.1/pgext_1.9.1-1PGSTY_amd64.deb
+  - deb arm64: https://github.com/pgsty/pgext/releases/download/v1.9.1/pgext_1.9.1-1PGSTY_arm64.deb
 - [silo](https://github.com/pgsty/silo): 20261207070000.0.0
   - rpm arm64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo-20261207070000.0.0-1PGSTY.aarch64.rpm
   - rpm amd64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo-20261207070000.0.0-1PGSTY.x86_64.rpm
@@ -228,8 +231,38 @@ byte, including their original release metadata.
 | Name | Old | New | Comment |
 | --- | --- | --- | --- |
 | [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) | — | 5.9.0-1PGSTY | New ACME client. Indexed in the signed local APT and YUM repositories for both architectures. CDN publication is pending. |
+| [wg](https://git.zx2c4.com/wireguard-tools/tag/?h=v1.0.20260223) | — | 1.0.20260223-1PGSTY | WireGuard userspace tools. Conflicts with `wireguard-tools`. Both architectures are indexed in the signed local APT and YUM repositories. CDN publication is pending. |
 
 The package uses the Debian and Ubuntu name `lego`. When upgrading from v4, run `lego migrate` before using existing data and switch renewal jobs to `lego run`. [Upstream CLI migration guide](https://go-acme.github.io/lego/migration/cli/)
+
+Local amd64 and arm64 DEBs and RPMs for the following nine packages are ready for repository import.
+
+| Name | Old | New | Comment |
+| --- | --- | --- | --- |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) | 2.1.339-1 | 2.1.340-1 | Official Anthropic APT and RPM packages |
+| [code](https://github.com/microsoft/vscode/releases/tag/1.149.1) | 1.149.0 | 1.149.1 | Preserves Microsoft’s release number for each architecture and format |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.1) | 4.149.0 | 4.149.1 | Bundles VS Code 1.149.1 and adds `--app-icon` |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.175.0) | 0.174.0 | 0.175.0 | Includes the upstream CLI, helpers, and voice runtime |
+| [golang](https://go.dev/doc/devel/release#go1.27.5) | 1.27.4 | 1.27.5 | Security fixes in the JSON, MIME, and HTTP standard library packages |
+| [grafana](https://grafana.com/api/grafana/versions/13.4.0) | 13.3.2 | 13.4.0 | OSS build `47910217634`. The DEB drops its systemd dependency |
+| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.9) | 4.1.8 | 4.1.9 | Checks allowed hosts and the base URL on every redirect |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.0) | 0.171.2 | 0.172.0 | Extended edition with built-in client-side search |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.300) | 1.4.297 | 1.4.300 | Official Linux desktop packages |
+
+**2026-12-08**
+
+The December 8 batch updates 10 packages in the local APT and YUM repositories for amd64 and arm64. CDN publication is pending.
+
+| Name | Old | New | Comment |
+| --- | --- | --- | --- |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/InRelease) | 2.1.337-1 | 2.1.339-1 | Official DEBs and RPMs for both architectures |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.2) | 0.171.1 | 0.171.2 | Extended build. Fixes page rebuilds after a failed build |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.297) | 1.4.294 | 1.4.297 | Official desktop packages with updated Linux installation scripts |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.1) | 1.9.0 | 1.9.1 | Standalone 1.9.0 databases require a four-ID migration before loading catalog snapshots |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.1) | 1.12.0 | 1.12.1 | Refreshes 161 catalog records and fills 26 PostgreSQL 19 platform and architecture gaps |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.57) | 4.56 | 4.57 | RPM and DEB package version 4.57.0-1PGSTY |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15) | 0.1.14 | 0.1.15 | Ships the official DEBs. RPMs use the same payload |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0) | 1.157.0 | 1.158.0 | Includes victoria-metrics-cluster and vmutils. Snapshot creation and other state changes require POST |
 
 **2026-12-07**
 
