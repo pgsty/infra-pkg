@@ -15,13 +15,13 @@ REPONAME=cybertec-postgresql/pg_hardstorage
 PACKAGE=pg-hardstorage
 BINARY=pg_hardstorage
 STAGING=payload
-VERSION=1.7.0
+VERSION=1.7.1
 RELEASE=1PGSTY
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 FILENAME=$(BINARY)_$(VERSION)_linux_$(ARCH).tar.gz
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
-SHA256_amd64=81999bae901ed432bb53cfb520b6daadd025af12c1a897f2a811516c1798525b
-SHA256_arm64=2d53b1fee58627cc82432f186bd2a5d818edf443ff7f8f5c760f439633983703
+SHA256_amd64=7c0f35170dc63cf36653a5856131b5e62724d53d058eadf0db48d22df5546dcb
+SHA256_arm64=bc31f88ea763e249e8e7ad169f1a448e8200ccd39c02ee9a7b19f50b2eb83c0a
 SHA256=$(SHA256_$(ARCH))
 CURL=curl --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
 
