@@ -138,6 +138,7 @@ python3 bin/infra_update_all.py --check --proxy http://127.0.0.1:8888
 ### 5.3 配方与载荷约定
 
 - 自建目录和包名采用小写、连字符；保持 RPM/DEB 名一致，官方原包的命名差异照实记录。二进制命令名保持软件实际接口。
+- `wg` 是 WireGuard 用户态工具的正式包名，使用独立 EL8 双架构构建器。RPM 和 DEB 均须声明 `Conflicts: wireguard-tools`，两者安装相同的命令和 unit。
 - 自建包 `vendor: PGSTY`、`maintainer: Ruohang Feng <rh@vonng.com>`；许可证使用准确 SPDX 表达式，不能复制旧版错误许可。
 - 新上游版本通常从 `1PGSTY` 开始；同一上游版本重打包递增 release，保证客户端能升级。保留已有合理 Epoch；预发布按现有 manifest 的 `prerelease`/版本规则表达，不伪装 stable。官方包保留原 release。
 - 检查所有相关版本和摘要：包括组合配方的多个 YAML、附属二进制、插件版本、硬编码 URL/文件名及分架构 pin；不能只替换 `VERSION=`。
