@@ -21,9 +21,7 @@ Artifacts are available from the [**pigsty-infra**](https://pigsty.io/docs/repo/
 
 ## What's inside?
 
-The December 8 batch updates 10 packages in the local APT and YUM repositories for amd64 and arm64. CDN publication is pending.
-
-The December 9 build adds nine amd64 and arm64 package updates pending repository import. [Package versions](#changelog)
+The December 9 batch publishes 17 package updates for amd64 and arm64 in both public APT and YUM repositories. [Package versions](#changelog)
 
 Pigsty Infra RPM & DEB packages for `amd64`(`x86_64`) & `arm64`(`aarch64`).
 
@@ -41,7 +39,7 @@ release, called out inline. External-build exceptions are also noted inline.
 - [node-exporter](https://github.com/prometheus/node_exporter) : 1.13.1
 - [zfs-exporter](https://github.com/waitingsong/zfs_exporter/releases/) : 3.8.1
 - [keepalived-exporter](https://github.com/mehdy/keepalived-exporter) : 1.7.1
-- [pg-exporter](https://github.com/pgsty/pg_exporter): 1.7.0
+- [pg-exporter](https://github.com/pgsty/pg_exporter): 1.7.2
 - [pgbackrest-exporter](https://github.com/woblerr/pgbackrest_exporter) 0.25.0 (reproducible build from pinned upstream source; no upstream binary assets)
 - [mysqld-exporter](https://github.com/prometheus/mysqld_exporter) : 0.21.0
 - [redis-exporter](https://github.com/oliver006/redis_exporter) : 1.99.0
@@ -70,7 +68,7 @@ release, called out inline. External-build exceptions are also noted inline.
 - [sql-studio](https://github.com/frectonz/sql-studio) 0.1.54
 - [rainfrog](https://github.com/achristmascarl/rainfrog) 0.4.7
 - [pg-timetable](https://github.com/cybertec-postgresql/pg_timetable): 7.1.0
-- [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage): 1.7.0 (binary-only package; service lifecycle managed by Pigsty)
+- [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage): 1.7.1 (binary-only package; service lifecycle managed by Pigsty)
 - [ferretdb](https://github.com/FerretDB/FerretDB): 2.7.0
 - [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) 0.18.0
 - [loki](https://github.com/grafana/loki) : 3.7.11
@@ -113,19 +111,19 @@ release, called out inline. External-build exceptions are also noted inline.
 - [asciinema](https://github.com/asciinema/asciinema) 3.2.1
 - [opencode](https://github.com/anomalyco/opencode) 1.19.6-1PGSTY
 - [uv](https://github.com/astral-sh/uv) 0.13.13
-- [pgschema](https://github.com/pgplex/pgschema) 1.15.0
+- [pgschema](https://github.com/pgplex/pgschema) 2.0.0
 - [crush](https://github.com/charmbracelet/crush) 0.105.0
   - repacked from the official Linux archives with the FSL-1.1-MIT license, completions, and man page
 - [rclone](https://github.com/rclone/rclone) 1.76.0
 - [cloudflared](https://github.com/cloudflare/cloudflared) 2026.12.0
 - [pev2](https://github.com/dalibo/pev2/releases) 1.25.0 (noarch)
-- [pig](https://github.com/pgsty/pig) 1.12.1
+- [pig](https://github.com/pgsty/pig) 1.12.2
 - [golang](https://go.dev/dl/) 1.27.5
   - x86_64: https://go.dev/dl/go1.27.5.linux-amd64.tar.gz
   - arm64: https://go.dev/dl/go1.27.5.linux-arm64.tar.gz
-- [nodejs](https://nodejs.org/en/download/) 26.14.0 (release 1PGSTY; RPM epoch 2; npm global prefix `/usr/local`; requires `libatomic`)
-  - x86_64: https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz
-  - arm64: https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.xz
+- [nodejs](https://nodejs.org/en/download/) 26.15.0 (release 1PGSTY; RPM epoch 2; npm global prefix `/usr/local`; requires `libatomic`)
+  - x86_64: https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz
+  - arm64: https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-arm64.tar.xz
 
 
 - [rust-toolchain](https://www.rust-lang.org/) 1.100.1 (signed upstream toolchain, private prefix `/usr/lib/pgsty/rust`)
@@ -142,30 +140,30 @@ release, called out inline. External-build exceptions are also noted inline.
 These recipes preserve the vendor-published native DEB/RPM packages byte for
 byte, including their original release metadata.
 
-- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.300) 1.4.300 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
+- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.301) 1.4.301 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
 
 - [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) 6.0 (DEB `ivorysql-6`; RPM `ivorysql6`; PostgreSQL 19.0 kernel)
 
-- [barn](https://github.com/pgsty/barn) 1.5.0 (native packages)
-  - deb amd64: https://github.com/pgsty/barn/releases/download/v1.5.0/barn_1.5.0_linux_amd64.deb
-  - rpm amd64: https://github.com/pgsty/barn/releases/download/v1.5.0/barn_1.5.0_linux_amd64.rpm
-  - deb arm64: https://github.com/pgsty/barn/releases/download/v1.5.0/barn_1.5.0_linux_arm64.deb
-  - rpm arm64: https://github.com/pgsty/barn/releases/download/v1.5.0/barn_1.5.0_linux_arm64.rpm
-- [sow](https://github.com/pgsty/sow/releases/tag/v0.9.0) 0.9.0 (upstream native packages)
-  - deb amd64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow_0.9.0-1PGSTY_amd64.deb
-  - rpm amd64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow-0.9.0-1PGSTY.x86_64.rpm
-  - deb arm64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow_0.9.0-1PGSTY_arm64.deb
-  - rpm arm64: https://github.com/pgsty/sow/releases/download/v0.9.0/sow-0.9.0-1PGSTY.aarch64.rpm
+- [barn](https://github.com/pgsty/barn) 1.6.0 (native packages)
+  - deb amd64: https://github.com/pgsty/barn/releases/download/v1.6.0/barn_1.6.0_linux_amd64.deb
+  - rpm amd64: https://github.com/pgsty/barn/releases/download/v1.6.0/barn_1.6.0_linux_amd64.rpm
+  - deb arm64: https://github.com/pgsty/barn/releases/download/v1.6.0/barn_1.6.0_linux_arm64.deb
+  - rpm arm64: https://github.com/pgsty/barn/releases/download/v1.6.0/barn_1.6.0_linux_arm64.rpm
+- [sow](https://github.com/pgsty/sow/releases/tag/v0.9.1) 0.9.1 (upstream native packages)
+  - deb amd64: https://github.com/pgsty/sow/releases/download/v0.9.1/sow_0.9.1-1PGSTY_amd64.deb
+  - rpm amd64: https://github.com/pgsty/sow/releases/download/v0.9.1/sow-0.9.1-1PGSTY.x86_64.rpm
+  - deb arm64: https://github.com/pgsty/sow/releases/download/v0.9.1/sow_0.9.1-1PGSTY_arm64.deb
+  - rpm arm64: https://github.com/pgsty/sow/releases/download/v0.9.1/sow-0.9.1-1PGSTY.aarch64.rpm
 - [claude-code](https://github.com/anthropics/claude-code) 2.1.340 (official APT/DNF packages preserved byte-for-byte in `dist`. See the changelog for import status and the migration from the legacy `claude` package.)
   - deb amd64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.340-1_amd64.deb
   - deb arm64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.340-1_arm64.deb
   - rpm amd64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.340-1.x86_64.rpm
   - rpm arm64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.340-1.aarch64.rpm
-- [code](https://code.visualstudio.com/) 1.149.1
-  - deb amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code_1.149.1-1796404682_amd64.deb
-  - deb arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code_1.149.1-1796404667_arm64.deb
-  - rpm amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code-1.149.1-1796404735.el8.x86_64.rpm
-  - rpm arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code-1.149.1-1796404718.el8.aarch64.rpm
+- [code](https://code.visualstudio.com/) 1.150.0
+  - deb amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796795979_amd64.deb
+  - deb arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796796028_arm64.deb
+  - rpm amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-1.150.0-1796796029.el8.x86_64.rpm
+  - rpm arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-1.150.0-1796796080.el8.aarch64.rpm
 - [code-server](https://github.com/coder/code-server): 4.149.1
   - deb amd64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server_4.149.1_amd64.deb
   - deb arm64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server_4.149.1_arm64.deb
@@ -199,11 +197,11 @@ byte, including their original release metadata.
   - deb amd64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-07T07-00-00Z/mcli_20261207070000.0.0_amd64.deb
   - deb arm64: https://github.com/pgsty/mc/releases/download/RELEASE.2026-12-07T07-00-00Z/mcli_20261207070000.0.0_arm64.deb
   - native layout: `/usr/local/bin/mcli` (previous repack: `/usr/bin/mcli`); preserves upstream legal files, RPM release `1`, DEB version without a release suffix; repository RPMs use the PGSTY signing key
-- [pgext](https://github.com/pgsty/pgext) 1.9.1 (PostgreSQL extension catalog CLI and web app; upstream native packages)
-  - rpm arm64: https://github.com/pgsty/pgext/releases/download/v1.9.1/pgext-1.9.1-1PGSTY.aarch64.rpm
-  - rpm amd64: https://github.com/pgsty/pgext/releases/download/v1.9.1/pgext-1.9.1-1PGSTY.x86_64.rpm
-  - deb amd64: https://github.com/pgsty/pgext/releases/download/v1.9.1/pgext_1.9.1-1PGSTY_amd64.deb
-  - deb arm64: https://github.com/pgsty/pgext/releases/download/v1.9.1/pgext_1.9.1-1PGSTY_arm64.deb
+- [pgext](https://github.com/pgsty/pgext) 1.9.2 (PostgreSQL extension catalog CLI and web app; upstream native packages)
+  - rpm arm64: https://github.com/pgsty/pgext/releases/download/v1.9.2/pgext-1.9.2-1PGSTY.aarch64.rpm
+  - rpm amd64: https://github.com/pgsty/pgext/releases/download/v1.9.2/pgext-1.9.2-1PGSTY.x86_64.rpm
+  - deb amd64: https://github.com/pgsty/pgext/releases/download/v1.9.2/pgext_1.9.2-1PGSTY_amd64.deb
+  - deb arm64: https://github.com/pgsty/pgext/releases/download/v1.9.2/pgext_1.9.2-1PGSTY_arm64.deb
 - [silo](https://github.com/pgsty/silo): 20261207070000.0.0
   - rpm arm64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo-20261207070000.0.0-1PGSTY.aarch64.rpm
   - rpm amd64: https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo-20261207070000.0.0-1PGSTY.x86_64.rpm
@@ -235,19 +233,27 @@ byte, including their original release metadata.
 
 The package uses the Debian and Ubuntu name `lego`. When upgrading from v4, run `lego migrate` before using existing data and switch renewal jobs to `lego run`. [Upstream CLI migration guide](https://go-acme.github.io/lego/migration/cli/)
 
-Local amd64 and arm64 DEBs and RPMs for the following nine packages are ready for repository import.
+The following 17 versions are published for both architectures on both mirrors.
 
 | Name | Old | New | Comment |
 | --- | --- | --- | --- |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.6.0) | 1.5.0 | 1.6.0 | barn ps lists guests across homes. By default barn nuke removes the discovered Linux VMs and their disks |
 | [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) | 2.1.339-1 | 2.1.340-1 | Official Anthropic APT and RPM packages |
-| [code](https://github.com/microsoft/vscode/releases/tag/1.149.1) | 1.149.0 | 1.149.1 | Preserves Microsoft’s release number for each architecture and format |
-| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.1) | 4.149.0 | 4.149.1 | Bundles VS Code 1.149.1 and adds `--app-icon` |
-| [codex](https://github.com/openai/codex/releases/tag/rust-v0.175.0) | 0.174.0 | 0.175.0 | Includes the upstream CLI, helpers, and voice runtime |
-| [golang](https://go.dev/doc/devel/release#go1.27.5) | 1.27.4 | 1.27.5 | Security fixes in the JSON, MIME, and HTTP standard library packages |
-| [grafana](https://grafana.com/api/grafana/versions/13.4.0) | 13.3.2 | 13.4.0 | OSS build `47910217634`. The DEB drops its systemd dependency |
-| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.9) | 4.1.8 | 4.1.9 | Checks allowed hosts and the base URL on every redirect |
-| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.0) | 0.171.2 | 0.172.0 | Extended edition with built-in client-side search |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.300) | 1.4.297 | 1.4.300 | Official Linux desktop packages |
+| [code](https://github.com/microsoft/vscode/releases/tag/1.150.0) | 1.149.0 | 1.150.0 | Official Microsoft packages with the vendor release number for each format and architecture |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.1) | 4.149.0 | 4.149.1 | Bundles VS Code 1.149.1 with configurable cookie lifetime and --app-icon |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.175.0) | 0.174.0 | 0.175.0 | Includes the upstream CLI, helpers and voice runtime |
+| [golang](https://go.dev/doc/devel/release#go1.27.5) | 1.27.4 | 1.27.5 | Security fixes for the JSON, MIME and HTTP standard libraries |
+| [grafana](https://grafana.com/api/grafana/versions/13.4.0) | 13.3.2 | 13.4.0 | OSS build 47910217634. The DEB drops its systemd dependency |
+| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.9) | 4.1.8 | 4.1.9 | Checks allowed hosts and the base URL on each redirect |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.0) | 0.171.2 | 0.172.0 | Extended build with client-side search |
+| [nodejs](https://nodejs.org/dist/v26.15.0/) | 26.14.0 | 26.15.0 | Lithium LTS. RPM retains epoch 2 |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.301) | 1.4.297 | 1.4.301 | Official Linux desktop packages |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.2) | 1.7.0 | 1.7.2 | Fixes HTTP 503 on concurrent scrapes of the same target and rebuilds with Go 1.27.5 |
+| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.1) | 1.7.0 | 1.7.1 | Adds selective database restore and fixes blocked backups after a backup process is killed |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.2) | 1.9.1 | 1.9.2 | Adds 16 catalog entries and retains the 1.9.1 extension IDs. Standalone 1.9.0 catalogs require the four-ID migration |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v2.0.0) | 1.15.0 | 2.0.0 | Moves ignore rules from .pgschemaignore to pgschema.toml |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.2) | 1.12.1 | 1.12.2 | Refreshes 19 extension records and updates the common package sets for wg and lego |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.9.1) | 0.9.0 | 0.9.1 | Keeps workspace schema v13. Let active writers finish before upgrading |
 
 **2026-12-08**
 
