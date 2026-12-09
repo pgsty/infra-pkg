@@ -10,22 +10,22 @@ export ARCH RARCH
 
 VENDOR_DIRECT=1
 PACKAGE=grafana
-VERSION=13.3.2
-BUILD=44555861735
+VERSION=13.4.0
+BUILD=47910217634
 PROXY ?= http://127.0.0.1:8888
 
-DEB_FILE_amd64=grafana_13.3.2_44555861735_linux_amd64.deb
-DEB_FILE_arm64=grafana_13.3.2_44555861735_linux_arm64.deb
-RPM_FILE_amd64=grafana_13.3.2_44555861735_linux_amd64.rpm
-RPM_FILE_arm64=grafana_13.3.2_44555861735_linux_arm64.rpm
-DEB_URL_amd64=https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_amd64.deb
-DEB_URL_arm64=https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_arm64.deb
-RPM_URL_amd64=https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_amd64.rpm
-RPM_URL_arm64=https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_arm64.rpm
-SHA256_DEB_amd64=ab62d8122404cc7510778d4f1c8cd7e8414b95f781a7a3d13f89f07ebb9382a6
-SHA256_DEB_arm64=23b7e3c971c7f1dc81f6dcd9d9d846da11718416ec4f76396f26d8e613fcbcb7
-SHA256_RPM_amd64=4a54124bc112bc78c610b8242c878c337ad0425b36a38df529daa863ffccae2d
-SHA256_RPM_arm64=30739b717e3aba00a811777c2e9720374884f76f510dad94cca9fbb7c8cf0146
+DEB_FILE_amd64=grafana_13.4.0_47910217634_linux_amd64.deb
+DEB_FILE_arm64=grafana_13.4.0_47910217634_linux_arm64.deb
+RPM_FILE_amd64=grafana_13.4.0_47910217634_linux_amd64.rpm
+RPM_FILE_arm64=grafana_13.4.0_47910217634_linux_arm64.rpm
+DEB_URL_amd64=https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_amd64.deb
+DEB_URL_arm64=https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_arm64.deb
+RPM_URL_amd64=https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_amd64.rpm
+RPM_URL_arm64=https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_arm64.rpm
+SHA256_DEB_amd64=9166bed5a2579e2f03d21b346b39aca4a5ea9ff622427f47f2442b6d751d887d
+SHA256_DEB_arm64=eb8eacf885c2a1748b6756631f7a5c40b28e1907f06ca768e762a35026fcdaae
+SHA256_RPM_amd64=2bf7008c1750ea9a1879e0214b73f107b0a0c1b21389b9640230eac84a6aba50
+SHA256_RPM_arm64=45ff0eb0d515ac71cc0326a2638005be3b374ac4e3f4841ee96d4d2d5e9d3023
 
 default: all
 all:
