@@ -1,0 +1,13 @@
+# Install as /etc/wireguard/wg0.conf, owned by root with mode 0600.
+# Replace key placeholders with locally generated or securely provisioned keys.
+[Interface]
+Address = 192.0.2.1/32
+PrivateKey = <local-private-key>
+ListenPort = 51820
+
+[Peer]
+PublicKey = <peer-public-key>
+PresharedKey = <shared-key-for-this-pair>
+Endpoint = 198.51.100.2:51820
+AllowedIPs = 192.0.2.2/32
+# PersistentKeepalive = 25

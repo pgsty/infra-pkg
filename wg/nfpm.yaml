@@ -1,0 +1,74 @@
+name: wg
+arch: "${ARCH}"
+platform: linux
+section: net
+priority: optional
+version: "1.0.20260223"
+release: "1PGSTY"
+version_schema: semver
+description: WireGuard userspace tools for configuring Linux tunnels (wg and wg-quick)
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://www.wireguard.com/
+license: GPL-2.0-only
+changelog: "${NFPM_CHANGELOG}"
+conflicts:
+  - wireguard-tools
+overrides:
+  rpm:
+    depends:
+      - glibc >= 2.28
+      - bash
+      - coreutils
+      - iproute
+  deb:
+    depends:
+      - libc6 (>= 2.28)
+      - iproute2
+    suggests:
+      - openresolv | resolvconf
+scripts:
+  postinstall: src/daemon-reload.sh
+  preremove: src/preremove.sh
+  postremove: src/daemon-reload.sh
+contents:
+  - src: build/stage/usr/bin/wg
+    dst: /usr/bin/wg
+    file_info: {mode: 0755}
+  - src: build/stage/usr/bin/wg-quick
+    dst: /usr/bin/wg-quick
+    file_info: {mode: 0755}
+  - dst: /etc/wireguard
+    type: dir
+    file_info: {mode: 0700, owner: root, group: root}
+  - src: build/stage/usr/lib/systemd/system/wg-quick@.service
+    dst: /usr/lib/systemd/system/wg-quick@.service
+    file_info: {mode: 0644, owner: root, group: root}
+  - src: build/stage/usr/lib/systemd/system/wg-quick.target
+    dst: /usr/lib/systemd/system/wg-quick.target
+    file_info: {mode: 0644, owner: root, group: root}
+  - src: build/stage/usr/share/man/man8/*.8.gz
+    dst: /usr/share/man/man8/
+    file_info: {mode: 0644}
+  - src: build/stage/usr/share/bash-completion/completions/*
+    dst: /usr/share/bash-completion/completions/
+    file_info: {mode: 0644}
+  - src: build/stage/usr/share/doc/wg/COPYING
+    dst: /usr/share/doc/wg/COPYING
+    file_info: {mode: 0644}
+  - src: build/stage/usr/share/doc/wg/README.md
+    dst: /usr/share/doc/wg/README.md
+    file_info: {mode: 0644}
+  - src: build/stage/usr/share/doc/wg/BUILDINFO
+    dst: /usr/share/doc/wg/BUILDINFO
+    file_info: {mode: 0644}
+  - src: build/stage/usr/share/doc/wg/ELF-ABI.txt
+    dst: /usr/share/doc/wg/ELF-ABI.txt
+    file_info: {mode: 0644}
+  - src: src/wg0.conf.example
+    dst: /usr/share/doc/wg/wg0.conf.example
+    file_info: {mode: 0644}
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/wg/copyright
+    packager: deb
+    file_info: {mode: 0644, owner: root, group: root}
