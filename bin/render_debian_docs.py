@@ -23,7 +23,7 @@ except ImportError:
 
 
 LEGAL_DOCUMENT_RE = re.compile(
-    r"^(?:licen[cs]e(?:s)?|copying|copyright|notice|third-party-licenses)(?:[._-].*)?$",
+    r"^(?:licen[cs]e(?:s)?|copying|copyright|notice|third[-_]party[-_](?:licenses|notices))(?:[._-].*)?$",
     re.I,
 )
 SEMVER_RE = re.compile(

@@ -63,6 +63,7 @@ SPDX_LICENSE_IDS = {
     "GPL-3.0-only",
     "GPL-3.0-or-later",
     "LGPL-2.1-or-later",
+    "LGPL-3.0-or-later",
     "MIT",
     "MPL-2.0",
     "PostgreSQL",
@@ -235,6 +236,10 @@ def lint_manifest(path: Path, data: Dict[str, Any], errors: List[str],
     if not isinstance(overrides, dict):
         errors.append(f"{rel}: overrides must be a mapping")
     else:
+        if name == "grafana-gcx":
+            deb = overrides.get("deb")
+            if not isinstance(deb, dict) or deb.get("conflicts") != ["gcx"]:
+                errors.append(f"{rel}: grafana-gcx must conflict with the Debian gcx package")
         for packager, override in overrides.items():
             if packager not in PACKAGE_FORMATS:
                 errors.append(f"{rel}: unsupported package override: {packager}")
@@ -250,7 +255,11 @@ def lint_manifest(path: Path, data: Dict[str, Any], errors: List[str],
                 values = override[field]
                 if not isinstance(values, list) or not all(isinstance(value, str) for value in values):
                     errors.append(f"{rel}: overrides.{packager}.{field} must be a string list")
-            for field in sorted(FORBIDDEN_RELATION_FIELDS & set(override)):
+            forbidden_overrides = FORBIDDEN_RELATION_FIELDS
+            if name == "grafana-gcx" and packager == "deb":
+                # Debian's unrelated astronomy package also installs /usr/bin/gcx.
+                forbidden_overrides = forbidden_overrides - {"conflicts"}
+            for field in sorted(forbidden_overrides & set(override)):
                 errors.append(
                     f"{rel}: overrides.{packager}.{field} is forbidden; "
                     "do not encode migration policy in current packages"
@@ -632,6 +641,8 @@ def lint_makefiles(errors: List[str]) -> None:
     for pkg in package_dirs():
         path = pkg / "Makefile"
         text = path.read_text(encoding="utf-8")
+        if "include ../mk/release-binary.mk" in text.splitlines():
+            text += "\n" + (ROOT / "mk/release-binary.mk").read_text(encoding="utf-8")
         rel = path.relative_to(ROOT)
         locked_version = make_variable(text, "LOCKED_VERSION")
         if locked_version and make_variable(text, "VERSION") != locked_version:
@@ -688,7 +699,10 @@ def lint_makefiles(errors: List[str]) -> None:
                 errors.append(f"{rel}: VENDOR_DEB must verify before extracting and building")
             if make_variable(text, "PROXY") != "http://127.0.0.1:8888":
                 errors.append(f"{rel}: VENDOR_DEB downloads must default to Xray proxy port 8888")
-            if not re.search(r"^deb:\n\tmkdir -p ../dist/deb\n\tcp -p \$\(DEB_FILE\) ../dist/deb/\$\(PACKAGE\)_\$\(VERSION\)_\$\(ARCH\)\.deb\s*$", text, re.M):
+            deb_copy = (r"^deb:(?: verify)?\n\tmkdir -p ../dist/deb\n"
+                        r"\tcp -p \$\(DEB_FILE\) ../dist/deb/"
+                        r"(?:\$\(DEB_FILE\)|\$\(PACKAGE\)_\$\(VERSION\)_\$\(ARCH\)\.deb)\s*$")
+            if not re.search(deb_copy, text, re.M):
                 errors.append(f"{rel}: VENDOR_DEB must copy the upstream DEB unchanged")
             lint_vendor_inputs(pkg, text, errors, ("DEB",))
         elif configs["rpm"] != configs["deb"]:
