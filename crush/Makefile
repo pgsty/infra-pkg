@@ -14,14 +14,14 @@ export ARCH RARCH
 
 REPONAME=charmbracelet/crush
 PACKAGE=crush
-VERSION=0.105.0
+VERSION=1.0.0
 RELEASE=1PGSTY
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 DIRNAME=$(PACKAGE)_$(VERSION)_Linux_$(XARCH)
 FILENAME=$(DIRNAME).tar.gz
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
-SHA256_amd64=6ead7a88f2e947213ce80e4cbd3fe39bfabf30de28c1244d81ac05bd38f2e1ad
-SHA256_arm64=3c722c66f374e6fe73c5ecea315eccb261e5ac1e61248fe5c8b583fb8e5292a9
+SHA256_amd64=0f4b5c737e080a6d85dacc7b947523198732b543c89d98b686bf7a1d5dabb99e
+SHA256_arm64=5fa575b79f7546bf6a953b3077effd2026c30825ade12c0dfc67150eeff9ab3e
 SHA256=$(SHA256_$(ARCH))
 CURL=curl --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
 
