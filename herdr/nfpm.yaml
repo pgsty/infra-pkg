@@ -1,0 +1,39 @@
+name: herdr
+arch: "${ARCH}"
+platform: linux
+section: utils
+priority: optional
+version: "0.9.5"
+release: 1PGSTY
+version_schema: semver
+description: Persistent terminal multiplexer for development and agent sessions
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://github.com/herdrdev/herdr
+license: Apache-2.0
+changelog: "${NFPM_CHANGELOG}"
+
+contents:
+  - src: stage/herdr
+    dst: /usr/bin/herdr
+    file_info:
+      mode: 0755
+  - src: src/LICENSE.ghostty
+    dst: /usr/share/doc/herdr/LICENSE.ghostty
+    file_info:
+      mode: 0644
+  - src: src/LICENSE.portable-pty
+    dst: /usr/share/doc/herdr/LICENSE.portable-pty
+    file_info:
+      mode: 0644
+  - src: ../LICENSES/Apache-2.0.txt
+    dst: /usr/share/doc/herdr/LICENSE
+    file_info:
+      mode: 0644
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/herdr/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+      owner: root
+      group: root
