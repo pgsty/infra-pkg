@@ -1,0 +1,63 @@
+name: sub2api
+arch: "${ARCH}"
+platform: linux
+section: web
+priority: optional
+version: "0.2.28"
+release: 1PGSTY
+version_schema: semver
+description: Multi-user model gateway with usage accounting and quota management
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://github.com/Wei-Shaw/sub2api
+license: LGPL-3.0-or-later
+changelog: "${NFPM_CHANGELOG}"
+
+contents:
+  - src: stage/sub2api
+    dst: /usr/bin/sub2api
+    file_info:
+      mode: 0755
+  - src: src/admin-compliance.en.md
+    dst: /usr/share/doc/sub2api/admin-compliance.en.md
+    file_info:
+      mode: 0644
+  - src: src/admin-compliance.zh.md
+    dst: /usr/share/doc/sub2api/admin-compliance.zh.md
+    file_info:
+      mode: 0644
+  - src: ../LICENSES/GPL-3.0.txt
+    dst: /usr/share/doc/sub2api/COPYING.GPL
+    file_info:
+      mode: 0644
+  - src: stage/LICENSE
+    dst: /usr/share/doc/sub2api/LICENSE
+    file_info:
+      mode: 0644
+  - src: stage/README.md
+    dst: /usr/share/doc/sub2api/README.md
+    file_info:
+      mode: 0644
+  - src: stage/README_CN.md
+    dst: /usr/share/doc/sub2api/README_CN.md
+    file_info:
+      mode: 0644
+  - src: stage/deploy/config.example.yaml
+    dst: /usr/share/doc/sub2api/config.example.yaml
+    file_info:
+      mode: 0644
+  - src: stage/deploy/codex-instructions.md.tmpl
+    dst: /usr/share/doc/sub2api/codex-instructions.md.tmpl
+    file_info:
+      mode: 0644
+  - src: src/SOURCE
+    dst: /usr/share/doc/sub2api/SOURCE
+    file_info:
+      mode: 0644
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/sub2api/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+      owner: root
+      group: root
