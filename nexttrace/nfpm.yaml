@@ -1,0 +1,39 @@
+name: nexttrace
+arch: "${ARCH}"
+platform: linux
+section: net
+priority: optional
+version: "1.7.7"
+release: 1PGSTY
+version_schema: semver
+description: Full NextTrace network route diagnostics client
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://github.com/nxtrace/NTrace-core
+license: GPL-3.0-only
+changelog: "${NFPM_CHANGELOG}"
+
+contents:
+  - src: stage/usr/bin/nexttrace
+    dst: /usr/bin/nexttrace
+    file_info:
+      mode: 0755
+  - src: ../LICENSES/GPL-3.0.txt
+    dst: /usr/share/doc/nexttrace/LICENSE
+    file_info:
+      mode: 0644
+  - src: stage/usr/share/doc/nexttrace/copyright
+    dst: /usr/share/doc/nexttrace/NOTICE.debian
+    file_info:
+      mode: 0644
+  - src: src/SOURCE
+    dst: /usr/share/doc/nexttrace/SOURCE
+    file_info:
+      mode: 0644
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/nexttrace/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+      owner: root
+      group: root
