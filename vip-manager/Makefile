@@ -13,15 +13,15 @@ export ARCH RARCH
 
 REPONAME=cybertec-postgresql/vip-manager
 PACKAGE=vip-manager
-VERSION=5.0.0
+VERSION=5.1.0
 RELEASE=1PGSTY
 TAG=v$(VERSION)
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/$(TAG)
 DIRNAME=$(PACKAGE)_$(VERSION)_Linux_$(RARCH)
 FILENAME=$(DIRNAME).tar.gz
 WEB_URL=https://github.com/$(REPONAME)/releases/download/$(TAG)/$(FILENAME)
-SHA256_amd64=0f9d118d2c1e6a7e561406749be008a9a8fca40a59dfdc53897685b8da06d2ef
-SHA256_arm64=396165193e3278d53e43be75f70474500d5c2a1c954ac1b316bd8c137272b68b
+SHA256_amd64=fbdd4f846cf5e6f58d36802cad1527e7bc1e76b49a48bad585f35e19d209dd0e
+SHA256_arm64=1a68ed7f548af550f5ef440aa407cf9da70ebf770fb85159dbe4c4d66167331b
 SHA256=$(SHA256_$(ARCH))
 CURL=curl --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
 

@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: "linux"
 section: "net"
 priority: "optional"
-version: "5.0.0"
+version: "5.1.0"
 release: "1PGSTY"
 version_schema: semver
 description: Manages a virtual IP based on state kept in etcd, Consul, or Patroni
