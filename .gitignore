@@ -185,6 +185,41 @@ bin/*
 /nginx-exporter/nginx_exporter/
 /postgrest/postgrest/
 /postgrest/*.tar.xz
+/vip-manager/vip-manager/
+/vip-manager/vip-manager_*_Linux_x86_64/
+/vip-manager/vip-manager_*_Linux_arm64/
 
 # WireGuard source-build workspace.
 /wg/build/
+
+# December 2026 native packages and extracted release files.
+/gh/*.deb
+/gh/*.rpm
+/gh/*.part
+/nexttrace/*.deb
+/nexttrace/*.part
+/packslip/*.deb
+/packslip/*.rpm
+/packslip/*.part
+/pgfathom/*.deb
+/pgfathom/*.rpm
+/pgfathom/*.part
+/syft/*.deb
+/syft/*.rpm
+/syft/*.part
+/waggle/*.deb
+/waggle/*.rpm
+/waggle/*.part
+/bifrost-http/stage/
+/cli-proxy-api/stage/
+/doggo/stage/
+/grafana-gcx/stage/
+/herdr/stage/
+/magpie-cli/stage/
+/mcp-grafana/stage/
+/nexttrace/stage/
+/obi/stage/
+/pgvector-filterbench/stage/
+/sccache/stage/
+/squawk/stage/
+/sub2api/stage/
