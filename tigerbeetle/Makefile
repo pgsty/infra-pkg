@@ -13,13 +13,13 @@ export ARCH RARCH
 
 REPONAME=tigerbeetle/tigerbeetle
 PACKAGE=tigerbeetle
-VERSION=0.18.0
+VERSION=0.18.1
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/$(VERSION)
 DIRNAME=$(PACKAGE)-$(RARCH)-linux
 FILENAME=$(DIRNAME).zip
 CACHE=$(PACKAGE)-$(VERSION)-$(ARCH).zip
-SHA256_amd64=cef82bad3ddedaddb69f9f09f6fdde317c81702a8d4d40647557982bf37577bd
-SHA256_arm64=649100f819367e512b75e995ee7bd3043323b467ddf3f890b6a1964de28d01a9
+SHA256_amd64=9e8f2cd6e0e4b80a846caf73ec3e881cc3dae92f1196e136caab358124d29a49
+SHA256_arm64=3144d2257a5e7abf4d73c8a16e5c0a5a90e50e3078b7cc7f0ae2c599c8ffa147
 SHA256=$(SHA256_$(ARCH))
 WEB_URL=https://github.com/$(REPONAME)/releases/download/$(VERSION)/$(FILENAME)
 CURL=curl --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
