@@ -1,0 +1,39 @@
+name: doggo
+arch: "${ARCH}"
+platform: linux
+section: net
+priority: optional
+version: "1.4.2"
+release: 1PGSTY
+version_schema: semver
+description: DNS lookup client with support for encrypted transports and structured output
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://github.com/mr-karan/doggo
+license: GPL-3.0-only
+changelog: "${NFPM_CHANGELOG}"
+
+contents:
+  - src: stage/doggo
+    dst: /usr/bin/doggo
+    file_info:
+      mode: 0755
+  - src: stage/LICENSE
+    dst: /usr/share/doc/doggo/LICENSE
+    file_info:
+      mode: 0644
+  - src: stage/README.md
+    dst: /usr/share/doc/doggo/README.md
+    file_info:
+      mode: 0644
+  - src: src/SOURCE
+    dst: /usr/share/doc/doggo/SOURCE
+    file_info:
+      mode: 0644
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/doggo/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+      owner: root
+      group: root
