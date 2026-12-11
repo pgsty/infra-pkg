@@ -22,6 +22,14 @@ def release(tag, **flags):
 
 
 class CheckUpdateTests(unittest.TestCase):
+    def test_gateway_release_channels(self):
+        check = scanner.Check("magpie-cli", "0.1.5500", scanner.OFFICIAL["magpie-cli"])
+        feed = dict(version="0.1.5560", url="https://github.com/yetone/magpie-releases/releases/tag/v0.1.5560")
+        result = scanner.catalog(check, json.dumps(feed).encode())
+        self.assertEqual((result["tag"], result["url"]), ("v0.1.5560", feed["url"]))
+        self.assertEqual(scanner.tag_version("transports/v2.9.0", "bifrost-http"), "2.9.0")
+        self.assertIsNone(scanner.tag_version("ent-v2.9.0-base", "bifrost-http"))
+
     def test_vscode_historical_labels(self):
         feed = ["1.99.9", "1.100.0", "0.10.6-release", "0.10.1-preview"]
         result = scanner.catalog(scanner.Check("code", "1.99.9", "vendor"), json.dumps(feed).encode())

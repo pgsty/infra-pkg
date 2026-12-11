@@ -29,6 +29,7 @@ OFFICIAL = {
     "golang": "https://go.dev/dl/?mode=json",
     "grafana": GRAFANA + "/grafana/versions/stable",
     "kafka": "https://downloads.apache.org/kafka/",
+    "magpie-cli": "https://usemagpie.ai/api/latest?channel=stable",
     "nodejs": "https://nodejs.org/dist/index.json",
     "wg": "https://git.zx2c4.com/wireguard-tools/refs/tags",
     "rust-toolchain": "https://static.rust-lang.org/dist/channel-rust-stable.toml",
@@ -115,7 +116,7 @@ def tag_version(tag, package):
         if re.fullmatch(r"RELEASE\.\d{4}-\d\d-\d\dT\d\d-\d\d-\d\dZ", tag):
             return "".join(re.findall(r"\d+", tag)) + ".0.0"
         return None
-    prefix = {"codex": "rust-v", "ivorysql": "IvorySQL_"}.get(package, r"(?:v\.?)?")
+    prefix = {"bifrost-http": "transports/v", "codex": "rust-v", "ivorysql": "IvorySQL_"}.get(package, r"(?:v\.?)?")
     pattern = r"\d+(?:\.\d+)+(?:[-+][\w.+-]+)?"
     if package in ("k3s", "k3s-images"):
         pattern = r"\d+\.\d+\.\d+\+k3s\d+"
@@ -219,6 +220,10 @@ def catalog(check, raw):
         elif name == "garage":
             tags = [r["version"] for group in data if group["name"] == "Release" for r in group["builds"]
                     if re.fullmatch(r"v?\d+\.\d+\.\d+", r["version"])]
+        elif name == "magpie-cli":
+            version = data["version"]
+            version_key(version)
+            return dict(latest=version, tag="v" + version, url=data["url"])
         else:  # Grafana stable or a plugin in the official catalog.
             tags = [data["version"]]
     tag = max(tags, key=version_key)
