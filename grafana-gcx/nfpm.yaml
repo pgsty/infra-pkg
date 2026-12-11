@@ -1,0 +1,40 @@
+name: grafana-gcx
+arch: "${ARCH}"
+platform: linux
+section: admin
+priority: optional
+version: "1.10.0"
+release: 1PGSTY
+version_schema: semver
+description: Grafana command-line client for managing dashboards and observability resources
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://github.com/grafana/gcx
+license: Apache-2.0
+changelog: "${NFPM_CHANGELOG}"
+
+overrides:
+  deb:
+    conflicts:
+      - gcx
+
+contents:
+  - src: stage/gcx
+    dst: /usr/bin/gcx
+    file_info:
+      mode: 0755
+  - src: stage/LICENSE
+    dst: /usr/share/doc/grafana-gcx/LICENSE
+    file_info:
+      mode: 0644
+  - src: stage/README.md
+    dst: /usr/share/doc/grafana-gcx/README.md
+    file_info:
+      mode: 0644
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/grafana-gcx/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+      owner: root
+      group: root
