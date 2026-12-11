@@ -1,0 +1,90 @@
+# pgvector-filterbench sample configuration
+#
+# Run against a local PostgreSQL instance with pgvector installed.
+# For the Docker Compose demo, use sample-config-docker.yaml instead.
+
+connection:
+  dsn: "postgres://postgres:benchmark@localhost:5432/filterbench"
+  statement_timeout: 30s
+  lock_timeout: 5s
+
+table:
+  schema: public
+  name: documents
+  id_column: id
+  vector_column: embedding
+  # Trusted SQL escape hatch; this value is interpolated as an expression.
+  # vector_expression: "embedding::halfvec"  # uncomment for halfvec
+
+index:
+  name: documents_embedding_idx
+  type: vector       # vector or halfvec
+  metric: cosine     # cosine, l2, ip
+
+# Filters define the WHERE clause for all queries.
+# Adjust tier to test different selectivity levels:
+#   Remove tier filter  → 100% selectivity (all rows)
+#   tier = standard     → 10% selectivity
+#   tier = premium      → 1% selectivity
+#   tier = enterprise   → 0.1% selectivity
+filters:
+  - column: status
+    values: ["active"]
+  - column: tier
+    values: ["standard"]
+
+sampling:
+  seed: 42
+  count: 50
+  self_exclude: true
+  # query_vectors_file: "queries.jsonl"  # uncomment to use external vectors
+
+k:
+  exact: 10
+  ann: 10
+
+strategies:
+  - exact
+  - bounded_ann
+  - strict_iterative
+  - relaxed_iterative
+
+ef_search:
+  - 64
+  - 128
+  - 200
+  - 400
+
+max_scan_tuples:
+  - 10000
+  - 20000
+  - 50000
+
+warmup:
+  runs: 2
+
+benchmark:
+  runs: 3
+  randomize_order: true
+
+gate:
+  min_recall: 0.90
+  max_sequential_scans: 0
+  require_index_scan: true
+  # Fail the gate when a measured ANN configuration returns fewer than k.ann
+  # rows. Disabled by default because filtered HNSW commonly returns short
+  # result sets; enable it to treat that as a regression.
+  require_full_results: false
+
+report:
+  format:
+    - json
+    - markdown
+  output_dir: "./reports"
+  target_label: "local-demo"
+  include_target_details: false
+  include_vectors: false
+  include_row_ids: false
+  hash_row_ids: true
+  redact_connection: true
+  include_full_explain: false
