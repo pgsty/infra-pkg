@@ -5,13 +5,13 @@ export ARCH RARCH
 
 PACKAGE=lego
 REPONAME=go-acme/lego
-VERSION=5.9.0
+VERSION=5.10.0
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 FILENAME=$(PACKAGE)_v$(VERSION)_linux_$(ARCH).tar.gz
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
 ARCHIVE=../tarball/$(FILENAME)
-SHA256_amd64=996d191bd3684e812df703d8dd72cf4f8afe8965f41c5bf49da1f2df9904a793
-SHA256_arm64=3bce4a80ae89416ce3f31dc661e2a6e3c1e98e2c96217091f20bee46a9647dcc
+SHA256_amd64=5a62f559ffd4df410e37ae299d79b8d8ce5fa1c8aa8498bd1422fc2df97a210d
+SHA256_arm64=17623b42abc5ff655bf0683323d3418a113b2ab5c90dd3ebbf8a6c8e235ed95f
 SHA256=$(SHA256_$(ARCH))
 SHA256SUM := $(shell command -v sha256sum 2>/dev/null || echo 'shasum -a 256')
 
