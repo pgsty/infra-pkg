@@ -1,0 +1,43 @@
+name: bifrost-http
+arch: "${ARCH}"
+platform: linux
+section: web
+priority: optional
+version: "2.9.0"
+release: 1PGSTY
+version_schema: semver
+description: Open-source Bifrost HTTP gateway for model routing and failover
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://github.com/maximhq/bifrost
+license: Apache-2.0
+changelog: "${NFPM_CHANGELOG}"
+
+contents:
+  - src: stage/bifrost-http
+    dst: /usr/bin/bifrost-http
+    file_info:
+      mode: 0755
+  - src: src/LICENSE
+    dst: /usr/share/doc/bifrost-http/LICENSE
+    file_info:
+      mode: 0644
+  - src: src/THIRD_PARTY_NOTICES.md
+    dst: /usr/share/doc/bifrost-http/THIRD_PARTY_NOTICES.md
+    file_info:
+      mode: 0644
+  - src: src/NOTICE.gormigrate
+    dst: /usr/share/doc/bifrost-http/NOTICE.gormigrate
+    file_info:
+      mode: 0644
+  - src: src/SOURCE
+    dst: /usr/share/doc/bifrost-http/SOURCE
+    file_info:
+      mode: 0644
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/bifrost-http/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+      owner: root
+      group: root
