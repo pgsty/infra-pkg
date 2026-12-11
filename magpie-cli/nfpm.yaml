@@ -1,0 +1,35 @@
+name: magpie-cli
+arch: "${ARCH}"
+platform: linux
+section: net
+priority: optional
+version: "0.1.5560"
+release: 1PGSTY
+version_schema: semver
+description: Terminal edition of Magpie for managing and serving model providers
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://github.com/yetone/magpie
+license: MIT
+changelog: "${NFPM_CHANGELOG}"
+
+contents:
+  - src: stage/magpie
+    dst: /usr/bin/magpie
+    file_info:
+      mode: 0755
+  - src: src/LICENSE
+    dst: /usr/share/doc/magpie-cli/LICENSE
+    file_info:
+      mode: 0644
+  - src: src/THIRD_PARTY_NOTICES
+    dst: /usr/share/doc/magpie-cli/THIRD_PARTY_NOTICES
+    file_info:
+      mode: 0644
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/magpie-cli/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+      owner: root
+      group: root
