@@ -1,0 +1,43 @@
+name: cli-proxy-api
+arch: "${ARCH}"
+platform: linux
+section: net
+priority: optional
+version: "8.1.20"
+release: 1PGSTY
+version_schema: semver
+description: OpenAI-compatible gateway for coding tools, built without dynamic plugins
+maintainer: Ruohang Feng <rh@vonng.com>
+vendor: PGSTY
+homepage: https://github.com/router-for-me/CLIProxyAPI
+license: MIT
+changelog: "${NFPM_CHANGELOG}"
+
+contents:
+  - src: stage/cli-proxy-api
+    dst: /usr/bin/cli-proxy-api
+    file_info:
+      mode: 0755
+  - src: stage/LICENSE
+    dst: /usr/share/doc/cli-proxy-api/LICENSE
+    file_info:
+      mode: 0644
+  - src: stage/README.md
+    dst: /usr/share/doc/cli-proxy-api/README.md
+    file_info:
+      mode: 0644
+  - src: stage/README_CN.md
+    dst: /usr/share/doc/cli-proxy-api/README_CN.md
+    file_info:
+      mode: 0644
+  - src: stage/config.example.yaml
+    dst: /usr/share/doc/cli-proxy-api/config.example.yaml
+    file_info:
+      mode: 0644
+  - src: "${NFPM_COPYRIGHT}"
+    dst: /usr/share/doc/cli-proxy-api/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+      owner: root
+      group: root
