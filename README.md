@@ -15,11 +15,13 @@ Artifacts are available from the [**pigsty-infra**](https://pigsty.io/docs/repo/
 - Package recipe directories and package names use lowercase hyphen-separated names. `victoria-logs` and `victoria-metrics` intentionally remain grouped recipes because each upstream release supplies several version-locked artifacts.
 - Locally rebuilt packages use vendor `PGSTY`, maintainer `Ruohang Feng <rh@vonng.com>`, SPDX license expressions, and default release `1PGSTY`; rebuilds of the same upstream version increment the release.
 - Vendor-direct recipes preserve upstream DEB/RPM bytes and release metadata; all four architecture/format inputs are URL- and SHA256-pinned and use the local Xray proxy on port `8888` for overseas downloads. Set `PROXY=` to download directly when a proxy is unnecessary; cached inputs require no network.
-- `VENDOR_DEB=1` preserves official DEBs while nFPM builds the missing RPMs from their verified payloads; `t3code` uses this path. Both architecture inputs are URL- and SHA256-pinned.
+- `VENDOR_DEB=1` preserves official DEBs while nFPM builds the missing RPMs from their verified payloads; `t3code` and `nexttrace` use this path. Both architecture inputs are URL- and SHA256-pinned.
 - Locally rebuilt package payloads do not write to `/usr/local`; environment files use `/etc/default/<name>`, vendor units use `/usr/lib/systemd/system`, and LICENSE/NOTICE files use `/usr/share/doc/<package>/`.
 - Service units stay portable by avoiding nonessential, compatibility-sensitive systemd directives. There is no repository-wide minimum systemd version.
 
 ## What's inside?
+
+The December 11 batch adds 18 packages and upgrades 16 in the local APT and YUM repositories for amd64 and arm64. CDN publication is pending. [Package versions](#changelog)
 
 The December 9 batch publishes 17 package updates for amd64 and arm64 in both public APT and YUM repositories. [Package versions](#changelog)
 
@@ -68,20 +70,20 @@ release, called out inline. External-build exceptions are also noted inline.
 - [sql-studio](https://github.com/frectonz/sql-studio) 0.1.54
 - [rainfrog](https://github.com/achristmascarl/rainfrog) 0.4.7
 - [pg-timetable](https://github.com/cybertec-postgresql/pg_timetable): 7.1.0
-- [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage): 1.7.1 (binary-only package; service lifecycle managed by Pigsty)
+- [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage): 1.7.2 (binary-only package; service lifecycle managed by Pigsty)
 - [ferretdb](https://github.com/FerretDB/FerretDB): 2.7.0
-- [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) 0.18.0
+- [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) 0.18.1
 - [loki](https://github.com/grafana/loki) : 3.7.11
 - [logcli](https://grafana.com/docs/loki/latest/query/logcli/) : 3.7.11
 - [loki-canary](https://grafana.com/docs/loki/latest/operations/loki-canary/) : 3.7.11
 - [promtail](https://github.com/grafana/loki/releases/tag/v3.6.11) : 3.6.11 (obsolete, EOL; 3.6.11 artifacts remain available; absent from Loki 3.7 releases)
-- [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/) 0.35.0
+- [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/) 0.36.0
 - [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/) 1.0.3
 - [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/) 4.1.9
 - [grafana-plugins](https://github.com/pgsty/infra-pkg/tree/main/grafana-plugins) 13.3.2 (noarch)
 - [kafka](https://kafka.apache.org/downloads) 4.4.0
 - [caddy](https://github.com/caddyserver/caddy) 2.11.9 (creates `/usr/share/caddy` as the default document root)
-- [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) 5.9.0-1PGSTY (ACME client)
+- [lego](https://github.com/go-acme/lego/releases/tag/v5.10.0) 5.10.0-1PGSTY (ACME client)
 - [headscale](https://github.com/juanfont/headscale) 0.29.8
 - [wg](https://git.zx2c4.com/wireguard-tools/tag/?h=v1.0.20260223) 1.0.20260223-1PGSTY (WireGuard userspace tools, indexed locally for both architectures, CDN pending)
 - [tailcat](https://github.com/tailscale/tailcat) 0.8.0
@@ -96,25 +98,25 @@ release, called out inline. External-build exceptions are also noted inline.
 - [sabiql](https://github.com/riii111/sabiql) 3.3.0 (requires glibc 2.39)
 - [timescaledb-tools](https://github.com/timescale/timescaledb-tune) 0.19.1 (release `3PGSTY`; bundles timescaledb-parallel-copy 0.14.1; Go 1.27.4 source builds)
 - [timescaledb-event-streamer](https://github.com/noctarius/timescaledb-event-streamer) 0.20.0
-- [agentsview](https://github.com/kenn-io/agentsview) 0.50.0
+- [agentsview](https://github.com/kenn-io/agentsview) 0.51.0
 - [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15) 0.1.15 (T3 Code desktop; official DEBs, locally repackaged RPMs `1PGSTY`; `make t3-code` alias; glibc 2.34+ for RPMs and amd64 DEB, 2.39+ for arm64 DEB, KDE capture and arm64 Cursor sandbox)
-- [pi-coding-agent](https://github.com/earendil-works/pi) 1.8.0 (complete upstream runtime)
-- [codex](https://github.com/openai/codex) 0.175.0
+- [pi-coding-agent](https://github.com/earendil-works/pi) 1.9.1 (complete upstream runtime)
+- [codex](https://github.com/openai/codex) 0.177.0
 - [stalwart](https://github.com/stalwartlabs/stalwart) 1.2.3 (breaking database-layout change; [migration from 0.16.x required](https://stalw.art/docs/migration/upgrade-0-16/)) Built locally. Admission is on hold pending SELv2 redistribution authorization. The repository selects 1.2.1.
 - [maddy](https://github.com/foxcpp/maddy) 0.9.8
 - [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) 1.19.0 (dual-architecture CGO source build; checksum-pinned local recipe)
 - [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest) 4.2.0
-- [vip-manager](https://github.com/cybertec-postgresql/vip-manager) 5.0.0 (built; installed disabled by default)
+- [vip-manager](https://github.com/cybertec-postgresql/vip-manager) 5.1.0 (service disabled by default)
   - warning: review `/etc/vip-manager/vip-manager.yml` before explicitly enabling the service; 5.0 has breaking configuration and DCS-loss behavior changes, and the packaged sample uses `manager-type` instead of the ignored upstream `hosting-type` key
-- [postgrest](https://github.com/PostgREST/postgrest) 16.7 (requires PostgreSQL 14+)
+- [postgrest](https://github.com/PostgREST/postgrest) 16.8 (requires PostgreSQL 14+)
 - [sqlcmd](https://github.com/microsoft/go-sqlcmd) 1.11.0
 - [asciinema](https://github.com/asciinema/asciinema) 3.2.1
 - [opencode](https://github.com/anomalyco/opencode) 1.19.6-1PGSTY
-- [uv](https://github.com/astral-sh/uv) 0.13.13
-- [pgschema](https://github.com/pgplex/pgschema) 2.0.0
-- [crush](https://github.com/charmbracelet/crush) 0.105.0
+- [uv](https://github.com/astral-sh/uv) 0.13.14
+- [pgschema](https://github.com/pgplex/pgschema) 2.0.1
+- [crush](https://github.com/charmbracelet/crush) 1.0.0
   - repacked from the official Linux archives with the FSL-1.1-MIT license, completions, and man page
-- [rclone](https://github.com/rclone/rclone) 1.76.0
+- [rclone](https://github.com/rclone/rclone) 1.76.1
 - [cloudflared](https://github.com/cloudflare/cloudflared) 2026.12.0
 - [pev2](https://github.com/dalibo/pev2/releases) 1.25.0 (noarch)
 - [pig](https://github.com/pgsty/pig) 1.12.2
@@ -135,12 +137,44 @@ release, called out inline. External-build exceptions are also noted inline.
 - [cargo-pgrx-0200](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.0) 0.20.0 (new independent slot; Rust >= 1.99.1; PostgreSQL 15–19)
 - [cargo-pgrx-0201](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.1) 0.20.1 (Rust >= 1.99.1, PostgreSQL 15–19)
 
+- [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.0) 2.9.0 (Open-source Bifrost model gateway with SQLite and PostgreSQL backends)
+  - [amd64 binary](https://downloads.getmaxim.ai/bifrost/v2.9.0/linux/amd64/bifrost-http) · [arm64 binary](https://downloads.getmaxim.ai/bifrost/v2.9.0/linux/arm64/bifrost-http) · [Offline pricing catalog setup](https://github.com/maximhq/bifrost/tree/transports/v2.9.0/examples/configs/withlocalpricingfiles)
+- [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.20) 8.1.20 (Gateway for coding subscriptions, using the static no-plugin build)
+- [doggo](https://github.com/mr-karan/doggo/releases/tag/v1.4.2) 1.4.2 (DNS lookup and delegation diagnostics with encrypted DNS support)
+- [grafana-gcx](https://github.com/grafana/gcx/releases/tag/v1.10.0) 1.10.0 (Grafana administration CLI. Its gcx command conflicts with Debian’s astronomy package gcx)
+- [herdr](https://github.com/herdrdev/herdr/releases/tag/v0.9.5) 0.9.5 (Terminal multiplexer that keeps sessions running after a client disconnects)
+- [magpie-cli](https://github.com/yetone/magpie-releases/releases/tag/v0.1.5560) 0.1.5560 (Terminal edition of Magpie from the Stable channel. Run it as magpie)
+- [mcp-grafana](https://github.com/grafana/mcp-grafana/releases/tag/v2.7.0) 2.7.0 (MCP server for Grafana dashboards, metrics and logs)
+- [obi](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/releases/tag/v1.0.1) 1.0.1 (OpenTelemetry application instrumentation with eBPF. Tracing requires kernel BTF and probe capabilities)
+- [pgvector-filterbench](https://github.com/lame13/pgvector-filterbench/releases/tag/v0.1.2) 0.1.2 (Checks filtered pgvector HNSW recall and query plans against exact search)
+- [sccache](https://github.com/mozilla/sccache/releases/tag/v0.21.0) 0.21.0 (Compiler cache for Rust, C and C++)
+- [squawk](https://github.com/sbdchd/squawk/releases/tag/v2.75.0) 2.75.0 (SQL linter for PostgreSQL migrations)
+- [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.28) 0.2.28 (Wei-Shaw’s multi-user model gateway. Full deployments require PostgreSQL 15+ and Redis 7+)
+- [nexttrace](https://github.com/nxtrace/nexttrace-debs/releases/tag/v1.7.7) (official DEB 1.7.7+1, RPM 1.7.7-1PGSTY built from the Full DEB payload)
+  - [amd64 DEB](https://github.com/nxtrace/nexttrace-debs/releases/download/v1.7.7/nexttrace_1.7.7%2B1_amd64.deb) · [arm64 DEB](https://github.com/nxtrace/nexttrace-debs/releases/download/v1.7.7/nexttrace_1.7.7%2B1_arm64.deb)
+
 **Vendor-direct packages**:
 
 These recipes preserve the vendor-published native DEB/RPM packages byte for
 byte, including their original release metadata.
 
-- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.301) 1.4.301 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
+- [gh](https://github.com/cli/cli/releases/tag/v2.107.0) 2.107.0 (GitHub CLI for repositories, pull requests and releases)
+  - amd64 · [DEB](https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_amd64.deb) · [RPM](https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_amd64.rpm)
+  - arm64 · [DEB](https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_arm64.deb) · [RPM](https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_arm64.rpm)
+- [packslip](https://github.com/jdx/packslip/releases/tag/v1.12.0) 1.12.0 (Official verification and installation client. Publisher commands are available in the full upstream CLI)
+  - amd64 · [DEB](https://packslip.dev/apt/pool/main/packslip-ec1ee17694d7d19b4a5a39d198d73a66325754258568bb67e2edb24edafbb60d_amd64.deb) · [RPM](https://packslip.dev/rpm/x86_64/packages/packslip-c6d3093de01b46eee6b7b9968e01f9c9de29ba6acdf47207a00e361d90489c61.rpm)
+  - arm64 · [DEB](https://packslip.dev/apt/pool/main/packslip-4cdf298857a3bdf309e6bd511c8a90bae8271b0c1656ac6823310f0bd0dc658e_arm64.deb) · [RPM](https://packslip.dev/rpm/aarch64/packages/packslip-b85cb0ef1e2d5618857789fd57023d49fdc6bca6c8d9dde0ce7dd4657b736611.rpm)
+- [pgfathom](https://github.com/lvcas-dotcom/pgfathom/releases/tag/v0.2.0) 0.2.0 (Discovers and validates undeclared PostgreSQL foreign keys using read-only queries)
+  - amd64 · [DEB](https://github.com/lvcas-dotcom/pgfathom/releases/download/v0.2.0/pgfathom_0.2.0_linux_amd64.deb) · [RPM](https://github.com/lvcas-dotcom/pgfathom/releases/download/v0.2.0/pgfathom_0.2.0_linux_amd64.rpm)
+  - arm64 · [DEB](https://github.com/lvcas-dotcom/pgfathom/releases/download/v0.2.0/pgfathom_0.2.0_linux_arm64.deb) · [RPM](https://github.com/lvcas-dotcom/pgfathom/releases/download/v0.2.0/pgfathom_0.2.0_linux_arm64.rpm)
+- [syft](https://github.com/anchore/syft/releases/tag/v1.57.2) 1.57.2 (Generates software bills of materials from filesystems, binaries and container images)
+  - amd64 · [DEB](https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_amd64.deb) · [RPM](https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_amd64.rpm)
+  - arm64 · [DEB](https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_arm64.deb) · [RPM](https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_arm64.rpm)
+- [waggle](https://github.com/danielloader/waggle/releases/tag/v0.22.1) 0.22.1 (Local OTLP viewer that stores traces, logs and metrics in SQLite)
+  - amd64 · [DEB](https://github.com/danielloader/waggle/releases/download/v0.22.1/waggle_0.22.1_amd64.deb) · [RPM](https://github.com/danielloader/waggle/releases/download/v0.22.1/waggle-0.22.1-1.x86_64.rpm)
+  - arm64 · [DEB](https://github.com/danielloader/waggle/releases/download/v0.22.1/waggle_0.22.1_arm64.deb) · [RPM](https://github.com/danielloader/waggle/releases/download/v0.22.1/waggle-0.22.1-1.aarch64.rpm)
+
+- [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.304) 1.4.304 (Orca desktop; official amd64/arm64 DEB/RPM; `make orca` alias; CLI `orca-ide` avoids GNOME Orca)
 
 - [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) 6.0 (DEB `ivorysql-6`; RPM `ivorysql6`; PostgreSQL 19.0 kernel)
 
@@ -154,21 +188,21 @@ byte, including their original release metadata.
   - rpm amd64: https://github.com/pgsty/sow/releases/download/v0.9.1/sow-0.9.1-1PGSTY.x86_64.rpm
   - deb arm64: https://github.com/pgsty/sow/releases/download/v0.9.1/sow_0.9.1-1PGSTY_arm64.deb
   - rpm arm64: https://github.com/pgsty/sow/releases/download/v0.9.1/sow-0.9.1-1PGSTY.aarch64.rpm
-- [claude-code](https://github.com/anthropics/claude-code) 2.1.340 (official APT/DNF packages preserved byte-for-byte in `dist`. See the changelog for import status and the migration from the legacy `claude` package.)
-  - deb amd64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.340-1_amd64.deb
-  - deb arm64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.340-1_arm64.deb
-  - rpm amd64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.340-1.x86_64.rpm
-  - rpm arm64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.340-1.aarch64.rpm
+- [claude-code](https://github.com/anthropics/claude-code) 2.1.345 (official APT/DNF packages preserved byte-for-byte in `dist`. See the changelog for import status and the migration from the legacy `claude` package.)
+  - deb amd64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.345-1_amd64.deb
+  - deb arm64: https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.345-1_arm64.deb
+  - rpm amd64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.345-1.x86_64.rpm
+  - rpm arm64: https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.345-1.aarch64.rpm
 - [code](https://code.visualstudio.com/) 1.150.0
   - deb amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796795979_amd64.deb
   - deb arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796796028_arm64.deb
   - rpm amd64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-1.150.0-1796796029.el8.x86_64.rpm
   - rpm arm64: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-1.150.0-1796796080.el8.aarch64.rpm
-- [code-server](https://github.com/coder/code-server): 4.149.1
-  - deb amd64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server_4.149.1_amd64.deb
-  - deb arm64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server_4.149.1_arm64.deb
-  - rpm amd64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server-4.149.1-amd64.rpm
-  - rpm arm64: https://github.com/coder/code-server/releases/download/v4.149.1/code-server-4.149.1-arm64.rpm
+- [code-server](https://github.com/coder/code-server): 4.150.0
+  - deb amd64: https://github.com/coder/code-server/releases/download/v4.150.0/code-server_4.150.0_amd64.deb
+  - deb arm64: https://github.com/coder/code-server/releases/download/v4.150.0/code-server_4.150.0_arm64.deb
+  - rpm amd64: https://github.com/coder/code-server/releases/download/v4.150.0/code-server-4.150.0-amd64.rpm
+  - rpm arm64: https://github.com/coder/code-server/releases/download/v4.150.0/code-server-4.150.0-arm64.rpm
 - [grafana](https://github.com/grafana/grafana/) : 13.4.0
   - deb amd64: https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_amd64.deb
   - rpm amd64: https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_amd64.rpm
@@ -223,6 +257,47 @@ byte, including their original release metadata.
 --------
 
 ## Changelog
+
+**2026-12-11**
+
+The local APT and YUM repositories now include all 18 additions and 16 upgrades for amd64 and arm64. CDN publication is pending.
+
+| Name                                                                                                       |   Old   |   New    | Comment                                        |
+| :--------------------------------------------------------------------------------------------------------- | :-----: | :------: | :--------------------------------------------- |
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.51.0)                                   | 0.50.0  |  0.51.0  |                                                |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)                             | 2.1.340 | 2.1.345  |                                                |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.150.0)                                  | 4.149.1 | 4.150.0  |                                                |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.0)                                        | 0.175.0 | 0.177.0  |                                                |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)                                        | 0.105.0 |  1.0.0   |                                                |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.0) | 0.35.0  |  0.36.0  |                                                |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.10.0)                                               |  5.9.0  |  5.10.0  |                                                |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.304)                                         | 1.4.301 | 1.4.304  |                                                |
+| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.2)                |  1.7.1  |  1.7.2   |                                                |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v2.0.1)                                         |  2.0.0  |  2.0.1   |                                                |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.9.1)                                |  1.8.0  |  1.9.1   |                                                |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.8)                                     |  16.7   |   16.8   |                                                |
+| [rclone](https://github.com/rclone/rclone/releases/tag/v1.76.1)                                            | 1.76.0  |  1.76.1  |                                                |
+| [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.1)                              | 0.18.0  |  0.18.1  | Upgrade from replica 0.17.7+ (clients 0.16.4+) |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.14)                                                 | 0.13.13 | 0.13.14  |                                                |
+| [vip-manager](https://github.com/cybertec-postgresql/vip-manager/releases/tag/v5.1.0)                      |  5.0.0  |  5.1.0   | Releases the VIP on etcd failure               |
+| [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.0)                          |    —    |  2.9.0   | LLM API gateway                                |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.20)                         |    —    |  8.1.20  | API proxy for AI coding tools                  |
+| [doggo](https://github.com/mr-karan/doggo/releases/tag/v1.4.2)                                             |    —    |  1.4.2   | DNS client                                     |
+| [gh](https://github.com/cli/cli/releases/tag/v2.107.0)                                                     |    —    | 2.107.0  | GitHub CLI                                     |
+| [grafana-gcx](https://github.com/grafana/gcx/releases/tag/v1.10.0)                                         |    —    |  1.10.0  | Grafana CLI (conflicts with `gcx` on Debian)   |
+| [herdr](https://github.com/herdrdev/herdr/releases/tag/v0.9.5)                                             |    —    |  0.9.5   | Terminal multiplexer                           |
+| [magpie-cli](https://github.com/yetone/magpie-releases/releases/tag/v0.1.5560)                             |    —    | 0.1.5560 | CLI for managing model providers               |
+| [mcp-grafana](https://github.com/grafana/mcp-grafana/releases/tag/v2.7.0)                                  |    —    |  2.7.0   | MCP server for Grafana                         |
+| [nexttrace](https://github.com/nxtrace/nexttrace-debs/releases/tag/v1.7.7)                                 |    —    |  1.7.7   | Traceroute tool                                |
+| [obi](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/releases/tag/v1.0.1)            |    —    |  1.0.1   | OpenTelemetry eBPF instrumentation             |
+| [packslip](https://github.com/jdx/packslip/releases/tag/v1.12.0)                                           |    —    |  1.12.0  | Package verification and installation          |
+| [pgfathom](https://github.com/lvcas-dotcom/pgfathom/releases/tag/v0.2.0)                                   |    —    |  0.2.0   | Finds undeclared PostgreSQL foreign keys       |
+| [pgvector-filterbench](https://github.com/lame13/pgvector-filterbench/releases/tag/v0.1.2)                 |    —    |  0.1.2   | Benchmark for filtered pgvector queries        |
+| [sccache](https://github.com/mozilla/sccache/releases/tag/v0.21.0)                                         |    —    |  0.21.0  | Compiler cache                                 |
+| [squawk](https://github.com/sbdchd/squawk/releases/tag/v2.75.0)                                            |    —    |  2.75.0  | SQL linter for PostgreSQL migrations           |
+| [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.28)                                        |    —    |  0.2.28  | Multi-user LLM gateway                         |
+| [syft](https://github.com/anchore/syft/releases/tag/v1.57.2)                                               |    —    |  1.57.2  | SBOM generator                                 |
+| [waggle](https://github.com/danielloader/waggle/releases/tag/v0.22.1)                                      |    —    |  0.22.1  | Local OTLP viewer                              |
 
 **2026-12-09**
 
