@@ -14,10 +14,10 @@ PRUNE_SUFFIX = $(if $(filter arm64,$(ARCH)),linux_amd64,linux_arm64)
 
 REPONAME1=VictoriaMetrics/victorialogs-datasource
 PACKAGE1=victoriametrics-logs-datasource
-VERSION1=0.36.0
+VERSION1=0.36.1
 FILENAME1=$(PACKAGE1)-v$(VERSION1).tar.gz
 WEB_URL1=https://github.com/$(REPONAME1)/releases/download/v$(VERSION1)/$(FILENAME1)
-SHA2561=567e68b7738ff1b26c3b2bbf77f0d44c1ae611aa02aed18a6fc0f86ba1723b65
+SHA2561=df4348621321aa69f146c7d9583b740338eaef24a55f4fac9f9d1de03ee81cc8
 
 PROXY ?= http://127.0.0.1:8888
 CURL=curl --proxy "$(PROXY)" -fSL --retry 5 --retry-all-errors
