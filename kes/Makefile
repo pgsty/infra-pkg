@@ -10,8 +10,8 @@ export ARCH RARCH
 
 VENDOR_DIRECT=1
 PACKAGE=kes
-VERSION=20261207070000.0.0
-TAG=RELEASE.2026-12-07T07-00-00Z
+VERSION=20261216000000.0.0
+TAG=RELEASE.2026-12-16T00-00-00Z
 RELEASE=1
 PROXY ?= http://127.0.0.1:8888
 
@@ -23,10 +23,10 @@ DEB_URL_amd64=https://github.com/pgsty/kes/releases/download/$(TAG)/$(DEB_FILE_a
 DEB_URL_arm64=https://github.com/pgsty/kes/releases/download/$(TAG)/$(DEB_FILE_arm64)
 RPM_URL_amd64=https://github.com/pgsty/kes/releases/download/$(TAG)/$(RPM_FILE_amd64)
 RPM_URL_arm64=https://github.com/pgsty/kes/releases/download/$(TAG)/$(RPM_FILE_arm64)
-SHA256_DEB_amd64=832f9257fb6b8978c8a44187d0d5539a9994bc1582b6affd34a7b4950d0d06e5
-SHA256_DEB_arm64=58123cf40acaaa2c5149cf1bb23096cfb285f437fdcd3c0f7b92c89dd45deb9d
-SHA256_RPM_amd64=c91ed3027b0ba781d88769c894b441206ee41ad24cd3e57a1d2915d88f90a359
-SHA256_RPM_arm64=ec45d1bfc7e52c9bd87c9ef5bcc46525ea8b00811ad865ace5ea981c7f344a25
+SHA256_DEB_amd64=de218f0289f0fec44fa14dcc7a66f151406ec2601891429687faccca9f8b21c8
+SHA256_DEB_arm64=1cbe259892f82559002ea3fd18b89dc476833788c66baebd332b68ddedd2ff6d
+SHA256_RPM_amd64=68ca17c93baa2f6cba65e9bc060681f15260ab0ca65333cd6e78de95bac1a71d
+SHA256_RPM_arm64=6936655bad642d0ac29aeeacec6d686d8765028b35b564df359ce52ec3fad529
 
 default: all
 all:
