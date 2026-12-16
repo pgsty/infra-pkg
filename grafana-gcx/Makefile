@@ -4,14 +4,14 @@ RARCH = $(if $(filter arm64,$(ARCH)),aarch64,x86_64)
 export ARCH RARCH
 
 PACKAGE=grafana-gcx
-VERSION=1.10.0
+VERSION=1.11.0
 RELEASE=1PGSTY
 REPONAME=grafana/gcx
 ASSET=gcx_$(VERSION)_linux_$(ARCH).tar.gz
 FILENAME=$(ASSET)
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(ASSET)
-SHA256_amd64=6d2732e6577a12b24bddb4509365dd67039a2a767e5c5e50eb4e915e4ad193da
-SHA256_arm64=7c17100897bfea9996305f71a5bcf50eace6a7b9fb3ef900b102dc4defb1e7f3
+SHA256_amd64=f089aa5409685aa2de6492dd5b723e5a5e8f5dddf884bfe83595662cf5927781
+SHA256_arm64=f4a4692225a9308f7270ec61c090f4dc7afbac7da4411299760613de50ed2df4
 
 default: all
 one: build clean
