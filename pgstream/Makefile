@@ -13,15 +13,15 @@ export ARCH RARCH
 
 REPONAME=xataio/pgstream
 PACKAGE=pgstream
-VERSION=1.6.0
+VERSION=1.7.0
 TAG=v$(VERSION)
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/$(TAG)
-# v1.6.0 has no upstream binaries. Pin the release commit and source archive.
-SOURCE_COMMIT=97d7ab464f0accf6cf1373b3c3f7b328debae4b9
+# Build both Linux architectures from the same pinned upstream commit.
+SOURCE_COMMIT=de3ac178474705606740c79f79ae57fa23e437e8
 FILENAME=$(PACKAGE)-$(VERSION)-source.tar.gz
-SHA256_SOURCE=765679852af40cc607935fb63f754172270c98f50369270ab689fe2cca22020c
+SHA256_SOURCE=20098a09ce5d042ace383296ee2d492781c0f5b15ba0fa4ddb314a2abb111a25
 WEB_URL=https://codeload.github.com/$(REPONAME)/tar.gz/$(SOURCE_COMMIT)
-GO_VERSION=1.27.3
+GO_VERSION=1.27.5
 PROXY ?= http://127.0.0.1:8888
 CURL=curl --proxy "$(PROXY)" -fSL --retry 5 --retry-all-errors --retry-delay 2
 LDFLAGS=-s -w -buildid= -X github.com/xataio/pgstream/cmd.Version=$(VERSION)

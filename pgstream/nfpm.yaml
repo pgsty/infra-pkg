@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: "linux"
 section: "database"
 priority: "optional"
-version: "v1.6.0"
+version: "v1.7.0"
 release: "1PGSTY"
 version_schema: semver
 description: PostgreSQL replication with DDL changes.
