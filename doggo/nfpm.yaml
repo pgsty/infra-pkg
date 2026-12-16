@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: linux
 section: net
 priority: optional
-version: "1.4.2"
+version: "1.5.0"
 release: 1PGSTY
 version_schema: semver
 description: DNS lookup client with support for encrypted transports and structured output

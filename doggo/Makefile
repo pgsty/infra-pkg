@@ -4,14 +4,14 @@ RARCH = $(if $(filter arm64,$(ARCH)),aarch64,x86_64)
 export ARCH RARCH
 
 PACKAGE=doggo
-VERSION=1.4.2
+VERSION=1.5.0
 RELEASE=1PGSTY
 REPONAME=mr-karan/doggo
 ASSET=doggo-linux-$(RARCH).tar.gz
 FILENAME=$(PACKAGE)-$(VERSION)-linux-$(ARCH).tar.gz
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(ASSET)
-SHA256_amd64=634d88c92e1e98a8e5f6bc9758ca39a797f4237e4c542156e48c441be702742c
-SHA256_arm64=87f876e7c7f78282b4ceb5cfef119a82f9bfa54ef7e6ab916e5a6edb5f1cb878
+SHA256_amd64=61e05402b9f00b7e9a655f2c2f78b82a9c5d1465c0080e38998110dc75b07614
+SHA256_arm64=d89c906ae017c1eb43da800883c366334ab84c360244cbb76d2d2b3483324891
 
 default: all
 one: build clean
