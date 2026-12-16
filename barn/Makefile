@@ -8,21 +8,21 @@ export ARCH RARCH
 VENDOR_DIRECT=1
 REPONAME=pgsty/barn
 PACKAGE=barn
-VERSION=1.6.0
+VERSION=1.7.0
 PROXY ?= http://127.0.0.1:8888
 
-DEB_FILE_amd64=barn_1.6.0_linux_amd64.deb
-DEB_FILE_arm64=barn_1.6.0_linux_arm64.deb
-RPM_FILE_amd64=barn_1.6.0_linux_amd64.rpm
-RPM_FILE_arm64=barn_1.6.0_linux_arm64.rpm
-DEB_URL_amd64=https://github.com/pgsty/barn/releases/download/v1.6.0/barn_1.6.0_linux_amd64.deb
-DEB_URL_arm64=https://github.com/pgsty/barn/releases/download/v1.6.0/barn_1.6.0_linux_arm64.deb
-RPM_URL_amd64=https://github.com/pgsty/barn/releases/download/v1.6.0/barn_1.6.0_linux_amd64.rpm
-RPM_URL_arm64=https://github.com/pgsty/barn/releases/download/v1.6.0/barn_1.6.0_linux_arm64.rpm
-SHA256_DEB_amd64=f04430a61fe68740b85633482316a226c5aca536f8736ff117f79bc08aae82f3
-SHA256_DEB_arm64=dca6e6158e0528a4c048fefe8a7708c7c8afbc8f51e725cf92eb3fcd4f1ddd2a
-SHA256_RPM_amd64=add1bace6998e9ef69e6315cb039fb8bad38a6d8a0514d7a70b7034c1f2dc586
-SHA256_RPM_arm64=c2bbb4d8a6c7e56253c28215748e4a85f1a76ecd9aa396f0af15ea281d7429f2
+DEB_FILE_amd64=barn_1.7.0_linux_amd64.deb
+DEB_FILE_arm64=barn_1.7.0_linux_arm64.deb
+RPM_FILE_amd64=barn_1.7.0_linux_amd64.rpm
+RPM_FILE_arm64=barn_1.7.0_linux_arm64.rpm
+DEB_URL_amd64=https://github.com/pgsty/barn/releases/download/v1.7.0/barn_1.7.0_linux_amd64.deb
+DEB_URL_arm64=https://github.com/pgsty/barn/releases/download/v1.7.0/barn_1.7.0_linux_arm64.deb
+RPM_URL_amd64=https://github.com/pgsty/barn/releases/download/v1.7.0/barn_1.7.0_linux_amd64.rpm
+RPM_URL_arm64=https://github.com/pgsty/barn/releases/download/v1.7.0/barn_1.7.0_linux_arm64.rpm
+SHA256_DEB_amd64=5e4078052280e216d040db58b4089aa01c5cc2cdfe9008e2b713aa7a34cc4c5e
+SHA256_DEB_arm64=822fecb120b4bf7edbb2fdf7f4d59e43a206d016591bd5e76988cb1bb8002d8c
+SHA256_RPM_amd64=8659b0be22265c421d501299969e92cc4ca8e6a58d1776b22f497a08694c6ad3
+SHA256_RPM_arm64=355abd7bce98797b5f60acad63275253d158fa32e8a7213e3948c820de473104
 
 default: all
 all:
