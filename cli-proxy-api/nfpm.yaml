@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: linux
 section: net
 priority: optional
-version: "8.1.20"
+version: "8.1.27"
 release: 1PGSTY
 version_schema: semver
 description: OpenAI-compatible gateway for coding tools, built without dynamic plugins
