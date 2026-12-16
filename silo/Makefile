@@ -8,12 +8,12 @@ ARCHS ?= amd64 arm64
 RARCH  = $(if $(filter arm64,$(ARCH)),aarch64,x86_64)
 export ARCH RARCH
 
-# Release ID 471677712; public assets verified after formal release publication.
-# The release tag and both binaries resolve to commit ce33110a0f5b7a16a162846ade0e1b07117266c8.
+# Release ID 483920630. Public assets verified after publication.
+# The release tag resolves to commit 863e1f307ed264f79dbb4a54f49e31d99c9c9e2e.
 VENDOR_DIRECT=1
 PACKAGE=silo
-VERSION=20261207070000.0.0
-TAG=RELEASE.2026-12-07T07-00-00Z
+VERSION=20261216000000.0.0
+TAG=RELEASE.2026-12-16T00-00-00Z
 RELEASE=1PGSTY
 PROXY ?= http://127.0.0.1:8888
 
@@ -25,10 +25,10 @@ DEB_URL_amd64=https://github.com/pgsty/silo/releases/download/$(TAG)/$(DEB_FILE_
 DEB_URL_arm64=https://github.com/pgsty/silo/releases/download/$(TAG)/$(DEB_FILE_arm64)
 RPM_URL_amd64=https://github.com/pgsty/silo/releases/download/$(TAG)/$(RPM_FILE_amd64)
 RPM_URL_arm64=https://github.com/pgsty/silo/releases/download/$(TAG)/$(RPM_FILE_arm64)
-SHA256_DEB_amd64=540df2991b3471e8950570d375ca9f8053b42d8a0fb361de0c314df9b2701d7a
-SHA256_DEB_arm64=9a94bdba1d48ecb906f59fafad9e02f5fa1fa0f601cd222a94703c36b99dcf51
-SHA256_RPM_amd64=203dddf4210a20634e622aa5226e3ee357818eee8b120c1fbd6b84240fbab049
-SHA256_RPM_arm64=7bbe2fc0574acfb8c473421c46828f2979cc60ba4154d16286b015c74592240d
+SHA256_DEB_amd64=6a2454ed0c9b58fba15aac8967d56c140aafaa81f05c4a9dcd2fb2f4e49b8b40
+SHA256_DEB_arm64=69e185092aa24d9f6aa23be0932a3c3c4c45a3a226bdbb00a1398cfc808ea788
+SHA256_RPM_amd64=d0a4130b8ab5cd5dfaf854e648d1a0b6fe26e58b05578974fc26ece0e0dc3dce
+SHA256_RPM_arm64=ef2792eb0b15f92e173749448bd23c647354836d3786cbc8a5e68bbc4998d12b
 
 default: all
 all:
