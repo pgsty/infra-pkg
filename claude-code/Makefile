@@ -20,21 +20,21 @@ export ARCH RARCH
 
 VENDOR_DIRECT=1
 PACKAGE=claude-code
-VERSION=2.1.345
+VERSION=2.1.348
 PROXY ?= http://127.0.0.1:8888
 
-DEB_FILE_amd64=claude-code_2.1.345-1_amd64.deb
-DEB_FILE_arm64=claude-code_2.1.345-1_arm64.deb
-RPM_FILE_amd64=claude-code-2.1.345-1.x86_64.rpm
-RPM_FILE_arm64=claude-code-2.1.345-1.aarch64.rpm
-DEB_URL_amd64=https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.345-1_amd64.deb
-DEB_URL_arm64=https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.345-1_arm64.deb
-RPM_URL_amd64=https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.345-1.x86_64.rpm
-RPM_URL_arm64=https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.345-1.aarch64.rpm
-SHA256_DEB_amd64=898ddb0bfa5cc7b1e488ba5efee4b98f07a5126a7d7533202f01b5e0e599cc13
-SHA256_DEB_arm64=1e608dd96e1065945f3864fc0dc60559fa88c81b90031cca2018586de5d8f1e6
-SHA256_RPM_amd64=1ad0b84fe2ad7ee00347696a1e1b36e39c9d2d45107322bb139c8594711fee26
-SHA256_RPM_arm64=e39667773841c99eafbbac321f44a55af880e258a711c91baa19077485c3bf1e
+DEB_FILE_amd64=claude-code_2.1.348-1_amd64.deb
+DEB_FILE_arm64=claude-code_2.1.348-1_arm64.deb
+RPM_FILE_amd64=claude-code-2.1.348-1.x86_64.rpm
+RPM_FILE_arm64=claude-code-2.1.348-1.aarch64.rpm
+DEB_URL_amd64=https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.348-1_amd64.deb
+DEB_URL_arm64=https://downloads.claude.ai/claude-code/apt/latest/pool/main/c/claude-code/claude-code_2.1.348-1_arm64.deb
+RPM_URL_amd64=https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.348-1.x86_64.rpm
+RPM_URL_arm64=https://downloads.claude.ai/claude-code/rpm/latest/Packages/claude-code-2.1.348-1.aarch64.rpm
+SHA256_DEB_amd64=106f0e306cf94dc8be69352724528017838ce6151fd5162b83fe6c1aa12f9f2b
+SHA256_DEB_arm64=e7bbf24ca4876b5aca0721612f7928fd3e0d0b1687dddd0a52d047ae35a01a1d
+SHA256_RPM_amd64=7a8bfeceb78f2d7eab394cb7d47e3b3d9f59aeadcb2c03bd7ab71eb514905312
+SHA256_RPM_arm64=ade3d049cf280d5cb09b77f20aee532b4a33a68e2dd9f0a13cca139814c1c509
 
 default: all
 all:
