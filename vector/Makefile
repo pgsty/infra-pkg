@@ -10,7 +10,7 @@ export ARCH RARCH
 
 VENDOR_DIRECT=1
 PACKAGE=vector
-VERSION=0.63.0
+VERSION=0.64.0
 RELEASE=1
 PROXY ?= http://127.0.0.1:8888
 
@@ -22,10 +22,10 @@ DEB_URL_amd64=https://github.com/vectordotdev/vector/releases/download/v$(VERSIO
 DEB_URL_arm64=https://github.com/vectordotdev/vector/releases/download/v$(VERSION)/$(DEB_FILE_arm64)
 RPM_URL_amd64=https://github.com/vectordotdev/vector/releases/download/v$(VERSION)/$(RPM_FILE_amd64)
 RPM_URL_arm64=https://github.com/vectordotdev/vector/releases/download/v$(VERSION)/$(RPM_FILE_arm64)
-SHA256_DEB_amd64=e895864f73aecf91aa0dd568715cbe7baa95746cd04480200e66157a832a1bcd
-SHA256_DEB_arm64=6bc1025de656b735828eb3b8faa9a1d78123e93eaf69a20663c8391b2820f009
-SHA256_RPM_amd64=ee77441dd8fafd4ba2aaa5ab198d9cd6d920d079313e806075fa4d5838e364e6
-SHA256_RPM_arm64=1d16c2a6b2ec4fda6e6e3c2877c0314612b9df378f8a9b3e0d6b29f8c75ea2fe
+SHA256_DEB_amd64=b7aa9eba2f214452eff60c8e37bf7749fecb951bea95e538d70c9febcb30b576
+SHA256_DEB_arm64=366108ffebac15e844b96f98b57df09bece722b5b1312942dfa5de635ae7b43e
+SHA256_RPM_amd64=c641b1e845dc7b23fcccc01b9bd22dbd6f1efb0e4da5702e2c340858e9cbc286
+SHA256_RPM_arm64=7153645bdf3e8fc7e09bd173f1a7ebda8cde770f7393c76cf8f4653e3f4dcc2b
 
 default: all
 all:
