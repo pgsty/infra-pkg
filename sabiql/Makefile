@@ -13,11 +13,11 @@ export ARCH RARCH
 
 REPONAME=riii111/sabiql
 PACKAGE=sabiql
-VERSION=3.3.0
+VERSION=3.4.0
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 FILENAME=$(PACKAGE)-$(RARCH)-unknown-linux-gnu.tar.gz
-SHA256_amd64=19f200283669790a93023146b3b8b978eff4ac7f744590b84aa4b28b6bef8aaf
-SHA256_arm64=1474c6215eb8477da66cddf2b396d3e6d1debd2cbc978902f364280f2be8ba82
+SHA256_amd64=d0f19e40c258d5884be80466febad5e85720aba13ea3af6faaee066cb1c0622c
+SHA256_arm64=0e1abd41f4d297f1ece3b58a83d01f56841829813966f18f9460033f82264431
 SHA256=$(SHA256_$(ARCH))
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
 CURL=curl --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
