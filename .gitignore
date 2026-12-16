@@ -21,6 +21,7 @@ __pycache__/
 /codex/codex/
 /crush/crush/
 /crush/crush_*/
+/etcd/etcd/
 /maddy/maddy/
 /mcp-toolbox/*.bin
 /prometheus/prometheus/
