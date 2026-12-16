@@ -7,7 +7,7 @@ export ARCH RARCH
 VENDOR_DIRECT=1
 REPONAME=pgsty/silo-console
 PACKAGE=silo-console
-VERSION=2.8.2
+VERSION=2.8.5
 PROXY ?= http://127.0.0.1:8888
 
 DEB_FILE_amd64=silo-console_$(VERSION)_linux_amd64.deb
@@ -18,10 +18,10 @@ DEB_URL_amd64=https://github.com/pgsty/silo-console/releases/download/v$(VERSION
 DEB_URL_arm64=https://github.com/pgsty/silo-console/releases/download/v$(VERSION)/$(DEB_FILE_arm64)
 RPM_URL_amd64=https://github.com/pgsty/silo-console/releases/download/v$(VERSION)/$(RPM_FILE_amd64)
 RPM_URL_arm64=https://github.com/pgsty/silo-console/releases/download/v$(VERSION)/$(RPM_FILE_arm64)
-SHA256_DEB_amd64=8a3e6dd08dc88b8122a0f3d19909e7e591929c8e2eb49de21352401ae55ee391
-SHA256_DEB_arm64=0682e9c9b9bf5dd44648dfc26ce545ffd25ee5ac0d58a8aff1e55cd957f8fcbe
-SHA256_RPM_amd64=ff1219f0185460c9646e46d3648ede15a85f1580c954a9ac808c96d52f10e31a
-SHA256_RPM_arm64=0f91aa9b2ee87d24cede1f0bbda109d21f996c5d42dbcc441b843c5c161e9aab
+SHA256_DEB_amd64=1f9dc517c7a12f2a7d8f6ca8232e405b7bba691bea853b5bf3890ba02bb08680
+SHA256_DEB_arm64=02db2456e3011908759704a2c7df7b40e79e64ad38683ce791043dc00c0dc4ea
+SHA256_RPM_amd64=3dcd601bf6373def5e52256db60feca3830de1ec1f5f2d6d884e7d1a6e9aab1c
+SHA256_RPM_arm64=1d086490cf44478417e51ff7bd7baaa6d289427379fe686a3d2a52a2951d9edb
 
 default: all
 all:
