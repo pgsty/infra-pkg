@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: linux
 section: net
 priority: optional
-version: "0.1.5560"
+version: "0.1.6157"
 release: 1PGSTY
 version_schema: semver
 description: Terminal edition of Magpie for managing and serving model providers
