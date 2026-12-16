@@ -1,6 +1,6 @@
-Corresponding source for bifrost-http 2.9.0
-https://github.com/maximhq/bifrost/tree/transports/v2.9.0
-https://github.com/maximhq/bifrost/archive/refs/tags/transports/v2.9.0.tar.gz
+Corresponding source for bifrost-http 2.9.1
+https://github.com/maximhq/bifrost/tree/transports/v2.9.1
+https://github.com/maximhq/bifrost/archive/refs/tags/transports/v2.9.1.tar.gz
 
 MPL-2.0 components compiled into the HTTP transport
 https://github.com/cyphar/filepath-securejoin/tree/v0.6.1
