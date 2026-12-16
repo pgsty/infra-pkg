@@ -10,21 +10,21 @@ export ARCH RARCH
 
 VENDOR_DIRECT=1
 PACKAGE=code
-VERSION=1.150.0
+VERSION=1.151.0
 PROXY ?= http://127.0.0.1:8888
 
-DEB_FILE_amd64=code_1.150.0-1796795979_amd64.deb
-DEB_FILE_arm64=code_1.150.0-1796796028_arm64.deb
-RPM_FILE_amd64=code-1.150.0-1796796029.el8.x86_64.rpm
-RPM_FILE_arm64=code-1.150.0-1796796080.el8.aarch64.rpm
-DEB_URL_amd64=https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796795979_amd64.deb
-DEB_URL_arm64=https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796796028_arm64.deb
-RPM_URL_amd64=https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-1.150.0-1796796029.el8.x86_64.rpm
-RPM_URL_arm64=https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-1.150.0-1796796080.el8.aarch64.rpm
-SHA256_DEB_amd64=62f0f3444fd6da00b5cbb5112e35c32d974913be7d19aa9c3b42eafc20dd706e
-SHA256_DEB_arm64=1993b01db5776d0bdfa79244ff74debd0328fa37ce0f99260bc58532a74825a3
-SHA256_RPM_amd64=ef078bc5995a7b588c5c3ddcf4176f8eea758b775a92c97e8b7d6cf87a4c082e
-SHA256_RPM_arm64=9a3f0fe363f0e5f8618ffdbb95e86039d278faeae9f51e94d6bd1175b934e6e1
+DEB_FILE_amd64=code_1.151.0-1797318014_amd64.deb
+DEB_FILE_arm64=code_1.151.0-1797317939_arm64.deb
+RPM_FILE_amd64=code-1.151.0-1797318065.el8.x86_64.rpm
+RPM_FILE_arm64=code-1.151.0-1797317989.el8.aarch64.rpm
+DEB_URL_amd64=https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/code_1.151.0-1797318014_amd64.deb
+DEB_URL_arm64=https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/code_1.151.0-1797317939_arm64.deb
+RPM_URL_amd64=https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/code-1.151.0-1797318065.el8.x86_64.rpm
+RPM_URL_arm64=https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/code-1.151.0-1797317989.el8.aarch64.rpm
+SHA256_DEB_amd64=052130651145c4e2d1fb95b56af56712cdba64059d3fba89025f3feb8b08cfd4
+SHA256_DEB_arm64=60c4a8f639727b73e179e742841f3acb975606746a0f907fedb2c461753af607
+SHA256_RPM_amd64=53bb95e5f4adf4acc1ab0a482da13086a67da9ec23b1203eafc82b2610ed538a
+SHA256_RPM_arm64=0b846104ddb06f5a65f32a6bd3ea559167e14957e1e3fd16f00088eaffb40079
 
 default: all
 all:
