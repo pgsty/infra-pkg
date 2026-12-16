@@ -13,15 +13,15 @@ export ARCH RARCH
 
 REPONAME=openai/codex
 PACKAGE=codex
-VERSION=0.177.0
+VERSION=0.178.0
 TAG=rust-v$(VERSION)
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/$(TAG)
 TARGET=$(RARCH)-unknown-linux-musl
 # upstream's canonical package directory: bin/, codex-resources/, codex-path/
 FILENAME=$(PACKAGE)-package-$(TARGET).tar.gz
 WEB_URL=https://github.com/$(REPONAME)/releases/download/$(TAG)/$(FILENAME)
-SHA256_amd64=7bf8e24fce34ac461b4b4feb99030831ed083ee39c3a326faadf57b75eefae14
-SHA256_arm64=470157800043d61edb7f411a006143ac0950c8bc3cae2204e727df8e5b65deed
+SHA256_amd64=493626d618ba486c9322d273f475d28ab55d45301c4827f148b702a39377a84d
+SHA256_arm64=bff839b7a3e92e73b3258f3edf5c518ce2c14d25541430f1e74f8bbb2fcaeb5c
 SHA256=$(SHA256_$(ARCH))
 CURL=curl --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
 
