@@ -6,21 +6,21 @@ export ARCH RARCH
 
 VENDOR_DIRECT=1
 PACKAGE=orca-ide
-VERSION=1.4.304
+VERSION=1.4.311
 PROXY ?= http://127.0.0.1:8888
 
-RPM_FILE_arm64=orca-ide-1.4.304.aarch64.rpm
-RPM_URL_arm64=https://github.com/stablyai/orca/releases/download/v1.4.304/orca-ide-1.4.304.aarch64.rpm
-SHA256_RPM_arm64=860ca8bb31f7e744a841734c938a579a58080b8304e3660e629a6403f910882a
-RPM_FILE_amd64=orca-ide-1.4.304.x86_64.rpm
-RPM_URL_amd64=https://github.com/stablyai/orca/releases/download/v1.4.304/orca-ide-1.4.304.x86_64.rpm
-SHA256_RPM_amd64=edfa28aa7af24029f67d967c25226d9857525fc23ee03db8bc14a0863a178828
-DEB_FILE_amd64=orca-ide_1.4.304_amd64.deb
-DEB_URL_amd64=https://github.com/stablyai/orca/releases/download/v1.4.304/orca-ide_1.4.304_amd64.deb
-SHA256_DEB_amd64=6377bd8211d5932ce6a303843feb3ff024fbe0133484bfda45996b343fe9f2c2
-DEB_FILE_arm64=orca-ide_1.4.304_arm64.deb
-DEB_URL_arm64=https://github.com/stablyai/orca/releases/download/v1.4.304/orca-ide_1.4.304_arm64.deb
-SHA256_DEB_arm64=afd42dd640cbb2458a968f29734659fadbf7c4d2b36807c9dc24041172f4c6cc
+RPM_FILE_arm64=orca-ide-1.4.311.aarch64.rpm
+RPM_URL_arm64=https://github.com/stablyai/orca/releases/download/v1.4.311/orca-ide-1.4.311.aarch64.rpm
+SHA256_RPM_arm64=5da8fe27c6fc5a50e7b36cd7d09cba84d9ed0de7a041ff95d4b90502ea91c276
+RPM_FILE_amd64=orca-ide-1.4.311.x86_64.rpm
+RPM_URL_amd64=https://github.com/stablyai/orca/releases/download/v1.4.311/orca-ide-1.4.311.x86_64.rpm
+SHA256_RPM_amd64=4332cbc2d306cdffc937512f591759ba257f7dc00301d472ac87003ac606546b
+DEB_FILE_amd64=orca-ide_1.4.311_amd64.deb
+DEB_URL_amd64=https://github.com/stablyai/orca/releases/download/v1.4.311/orca-ide_1.4.311_amd64.deb
+SHA256_DEB_amd64=77e741ad296d25e89b801be918ee94ebe2ad1e17fa462aa0993ae2998325bb54
+DEB_FILE_arm64=orca-ide_1.4.311_arm64.deb
+DEB_URL_arm64=https://github.com/stablyai/orca/releases/download/v1.4.311/orca-ide_1.4.311_arm64.deb
+SHA256_DEB_arm64=e8ecf93c6c2c3e5ef951f0bb60aaa63b05e1a6ef58f1f1bb731f0ff735d6b6ec
 
 default: all
 all:
