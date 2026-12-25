@@ -13,7 +13,7 @@ export ARCH RARCH
 
 REPONAME=XTLS/Xray-core
 PACKAGE=xray
-VERSION=26.11.9
+VERSION=26.12.22
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 DIRNAME_amd64=Xray-linux-64
 DIRNAME_arm64=Xray-linux-arm64-v8a
@@ -21,8 +21,8 @@ DIRNAME=$(DIRNAME_$(ARCH))
 FILENAME=$(DIRNAME).zip
 CACHE=$(PACKAGE)-$(VERSION)-linux-$(ARCH).zip
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
-SHA256_amd64=b651f7e1d9966ee2c1b1ee1bf8b52c72771824d3065dce96bbc8bcc19ed95f82
-SHA256_arm64=64ed6858982a7f5eb85d88b811089063bd4f17561f4c8f44e0f1dc8e6f6430be
+SHA256_amd64=70d9c5eaee8950b117c1a00ee118ae1e65d3bfd4217c7447a4b37b0cb9d7d34e
+SHA256_arm64=8285bb6947cd549abdee391ec022860bdf1230a410b4fc57bd2ecbedbe9c4bd6
 SHA256=$(SHA256_$(ARCH))
 CURL=curl -fSL --retry 3
 

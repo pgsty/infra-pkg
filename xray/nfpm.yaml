@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: "linux"
 section: "net"
 priority: "optional"
-version: "26.11.9"
+version: "26.12.22"
 release: "1PGSTY"
 version_schema: semver
 description: Xray-core is a powerful platform for anti-censorship.
