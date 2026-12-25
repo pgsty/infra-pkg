@@ -4,14 +4,14 @@ RARCH = $(if $(filter arm64,$(ARCH)),aarch64,x86_64)
 export ARCH RARCH
 
 PACKAGE=sccache
-VERSION=0.21.0
+VERSION=0.23.0
 RELEASE=1PGSTY
 REPONAME=mozilla/sccache
 ASSET=sccache-v$(VERSION)-$(RARCH)-unknown-linux-musl.tar.gz
 FILENAME=$(ASSET)
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(ASSET)
-SHA256_amd64=178e37c0b0d48f8f95f72b6ea9e1f2c1327be93822dc98de36d25c851dc65c80
-SHA256_arm64=3665b29aa28a6bf40eb13cbc559a0597822d3cf6c868015de1dacd8372266918
+SHA256_amd64=14a7dbbc66390341a5107c442d01e2c79b384d9730eaa5e480c7fbb75133fecb
+SHA256_arm64=1fbb6f1e11cd2ffff123b448c45d4b436f79f308a7134a9f1bfb3f1138109007
 
 default: all
 one: build clean
