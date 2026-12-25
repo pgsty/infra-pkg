@@ -13,12 +13,12 @@ export ARCH RARCH
 
 REPONAME=juanfont/headscale
 PACKAGE=headscale
-VERSION=0.29.8
+VERSION=0.29.9
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 FILENAME=$(PACKAGE)_$(VERSION)_linux_$(ARCH)
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
-SHA256_amd64=4f55dc066924bdc234a4b300c7330df4fbd89d42ba180176b6335d4a3c19759b
-SHA256_arm64=0b02e6f23e0fc3cbe679f9fd3abf9933f6c579e1cb7fca94e2d921d15948b755
+SHA256_amd64=b40becb5d94675a05fa7ec11a5ccd0c5c92ecaf03aee80afd3b0c05ef1cfe746
+SHA256_arm64=06a6bd3a64847786bac16c1ee27a9fbd77e9bdeae2341c53b076e32acf30cea9
 SHA256=$(SHA256_$(ARCH))
 
 
