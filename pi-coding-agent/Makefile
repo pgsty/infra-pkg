@@ -15,7 +15,7 @@ export ARCH RARCH
 # unrelated `pi` (from cln) that owns /usr/bin/pi.
 REPONAME=earendil-works/pi
 PACKAGE=pi-coding-agent
-VERSION=1.10.0
+VERSION=1.11.0
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 # Upstream ships a directory, not a single binary: pi loads package.json, themes,
 # wasm and docs from the directory of its own executable.
@@ -27,8 +27,8 @@ FILENAME_amd64=pi-$(VERSION)-linux-x64.tar.gz
 FILENAME_arm64=pi-$(VERSION)-linux-arm64.tar.gz
 FILENAME=$(FILENAME_$(ARCH))
 # SHA256 digests published on the upstream GitHub release assets.
-SHA256_amd64=9d3ab63c88f9974b74526b206592f50b2ef6e5858a5016d174a0234b28a6bd82
-SHA256_arm64=8a481b3a167f8442813e2263b1f6025a99480ac39b1d02f841b4627a8b2aaaba
+SHA256_amd64=347e2f9f2a33eca08b60587e227ea9262772bf1f344708a9b7fc31f7d2bcb6ba
+SHA256_arm64=d13dfb0ea87bbac2b740b7a290e44aeded314aef8376a709cb01254528186ca9
 SHA256=$(SHA256_$(ARCH))
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(ASSET)
 CURL=curl -fSL --retry 3
