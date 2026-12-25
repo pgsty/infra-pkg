@@ -4,14 +4,14 @@ RARCH = $(if $(filter arm64,$(ARCH)),aarch64,x86_64)
 export ARCH RARCH
 
 PACKAGE=cli-proxy-api
-VERSION=8.1.27
+VERSION=8.1.37
 RELEASE=1PGSTY
 REPONAME=router-for-me/CLIProxyAPI
 ASSET=CLIProxyAPI_$(VERSION)_linux_$(if $(filter arm64,$(ARCH)),aarch64,amd64)_no-plugin.tar.gz
 FILENAME=$(ASSET)
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(ASSET)
-SHA256_amd64=6c2cce0d0441e1f0888478b9c57df71f991d83c872086fee6435fa81ab447c4f
-SHA256_arm64=345c00608429f5c570aad05b2051c5c91e41f3e5dfcec8c0961d5e320eca9c2a
+SHA256_amd64=10073e56f0b3daf96fb91ebdd8ff441958c58a885e0700606eb1ded12b4a4c8a
+SHA256_arm64=1fb18f0228e9b2f151e21e3e1b07277a6f1577a819d084fb258e816575fbe4b8
 
 default: all
 one: build clean
