@@ -42,6 +42,9 @@
 # Disable network access
 # offline = false
 
+# Use the system CA store for TLS verification
+# tls-ca-store = "system"
+
 # Avoid reading from or writing to the cache
 # no-cache = false
 
@@ -102,9 +105,6 @@
 
 # Don't install package dependencies
 # no-deps = false
-
-# Attempt to use system certificates
-# native-tls = false
 
 # Require a matching hash for each package
 # require-hashes = false
