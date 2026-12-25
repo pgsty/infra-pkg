@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: linux
 section: database
 priority: optional
-version: "2.75.0"
+version: "2.77.0"
 release: 1PGSTY
 version_schema: semver
 description: SQL linter for PostgreSQL schema migrations
