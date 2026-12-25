@@ -13,13 +13,13 @@ export ARCH RARCH
 
 REPONAME=pgplex/pgschema
 PACKAGE=pgschema
-VERSION=2.0.1
+VERSION=2.0.2
 RELEASE=1PGSTY
 RELEASE_PAGE=https://github.com/$(REPONAME)/releases/tag/v$(VERSION)
 FILENAME=$(PACKAGE)-$(VERSION)-linux-$(ARCH)
 WEB_URL=https://github.com/$(REPONAME)/releases/download/v$(VERSION)/$(FILENAME)
-SHA256_amd64=de5999f118e9b504b38d4edf0185b889865d406ac6594128ade0c08b94fec2ea
-SHA256_arm64=5fcf4c6a3fc9b6ec8ab3d9eb60f4c30943e034136f9a6acbaa32b5dffd5b9d4c
+SHA256_amd64=6cb796263b7b1ea52f56c423486852d0c6ca4fbeb5601a776b5162e1150144fc
+SHA256_arm64=ae4149ded4920f99b484dbdbe39542828aa3306c8d8ec4c5416874a446f91ee7
 SHA256=$(SHA256_$(ARCH))
 PROXY ?= http://127.0.0.1:8888
 CURL=curl --proxy "$(PROXY)" --http1.1 --retry 5 --retry-delay 2 --retry-connrefused --continue-at - -fL
