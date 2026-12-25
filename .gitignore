@@ -224,3 +224,7 @@ bin/*
 /sccache/stage/
 /squawk/stage/
 /sub2api/stage/
+
+# Local agent instructions
+/AGENTS.md
+/CLAUDE.md
