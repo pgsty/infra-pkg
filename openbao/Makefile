@@ -10,7 +10,7 @@ export ARCH RARCH
 
 VENDOR_DIRECT=1
 PACKAGE=openbao
-VERSION=2.7.3
+VERSION=2.7.4
 PROXY ?= http://127.0.0.1:8888
 
 DEB_FILE_amd64=openbao_$(VERSION)_linux_amd64.deb
@@ -21,10 +21,10 @@ DEB_URL_amd64=https://github.com/openbao/openbao/releases/download/v$(VERSION)/$
 DEB_URL_arm64=https://github.com/openbao/openbao/releases/download/v$(VERSION)/$(DEB_FILE_arm64)
 RPM_URL_amd64=https://github.com/openbao/openbao/releases/download/v$(VERSION)/$(RPM_FILE_amd64)
 RPM_URL_arm64=https://github.com/openbao/openbao/releases/download/v$(VERSION)/$(RPM_FILE_arm64)
-SHA256_DEB_amd64=0800c71469c1d7a5d5c9fb37ce0e441cad97d9fe122dab70391c8371e290b935
-SHA256_DEB_arm64=5b9f980245e083a6eaf88e7fce1e7d77a75bb1befd2b824e550fe6edd3e28d27
-SHA256_RPM_amd64=8b050f9ae9b1893e556a2e935adf2fc5f2fbfab340b8d8810c1b0765d5fde997
-SHA256_RPM_arm64=0de6120f338a4f5f2191cb525dbd59b408834fdee384edb67cc7511a9f5deb94
+SHA256_DEB_amd64=7798f67147dbde874f3169ded29fa1fb9978034a5eda2f03c190e2f8e4361816
+SHA256_DEB_arm64=c501729c5ce7f585672657e6ca47f7d04af07c87d51ea2268e3ebbf4c5ca62a1
+SHA256_RPM_amd64=1c42386676dbbd0fdf3b0304805b7b7b1c69e38405494a0bf318c5442b814cf8
+SHA256_RPM_arm64=0b15de35c5db53fe444172959029f0cad09ae8f5302166e5ff58342e159311aa
 
 default: all
 all:
