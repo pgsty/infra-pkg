@@ -1,19 +1,19 @@
 upstream=https://github.com/googleapis/mcp-toolbox
-tag=v1.20.0
-source_commit=a06773c5df4df550eec0bc52e43f3d336a70c5b5
-source_url=https://github.com/googleapis/mcp-toolbox/tree/a06773c5df4df550eec0bc52e43f3d336a70c5b5
+tag=v1.21.0
+source_commit=546b0a379687e9128fd5016205992b290969e7cf
+source_url=https://github.com/googleapis/mcp-toolbox/tree/546b0a379687e9128fd5016205992b290969e7cf
 go=1.27.5
 zig=0.15.2
 cgo=1
 glibc_target=2.28
 build_type=binary
-commit_label=a06773c5df4
+commit_label=546b0a37968
 nfpm=2.49.0
 binary_builder_host=darwin/arm64
 build_flags=-mod=readonly -buildvcs=false -p=8 -trimpath
-ldflags=-s -w -X github.com/googleapis/mcp-toolbox/cmd.buildType=binary -X github.com/googleapis/mcp-toolbox/cmd.commitSha=a06773c5df4
-sha256_amd64=b42202fc2aa662bb49b355adf1c3fa6ec3dd580d27d85eb390a44365e2e2ef8f
-sha256_arm64=446a4fe520492a884290c7f6f3392015833b386719d1e870862f99dc61cc5b63
-source_archive=mcp-toolbox-1.20.0-source.tar.gz
-source_archive_sha256=5bee0ddc62248df5c052e1d7ad28d31390f58a5d6fe195e29b45c02ecab96733
+ldflags=-s -w -X github.com/googleapis/mcp-toolbox/cmd.buildType=binary -X github.com/googleapis/mcp-toolbox/cmd.commitSha=546b0a37968
+sha256_amd64=35abc9c283c4985fbb78724cbe48e4d8c71cfcaeecb91d944e90b389f9d09dce
+sha256_arm64=7aa2096dc940fa98c7fc805a39cc3a44199f38f3682c618f0288663fb74d7c6e
+source_archive=mcp-toolbox-1.21.0-source.tar.gz
+source_archive_sha256=6f3b1d7fdd2636ed1c92a6f635b71a67a4c84951fe4bd9b2bb7b22eb0dc05c46
 provenance=Built from the verified tag commit with go mod verify and Zig targeting Linux glibc 2.28.
