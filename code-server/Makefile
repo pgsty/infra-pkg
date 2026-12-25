@@ -10,21 +10,21 @@ export ARCH RARCH
 
 VENDOR_DIRECT=1
 PACKAGE=code-server
-VERSION=4.150.0
+VERSION=4.151.0
 PROXY ?= http://127.0.0.1:8888
 
-DEB_FILE_amd64=code-server_4.150.0_amd64.deb
-DEB_FILE_arm64=code-server_4.150.0_arm64.deb
-RPM_FILE_amd64=code-server-4.150.0-amd64.rpm
-RPM_FILE_arm64=code-server-4.150.0-arm64.rpm
-DEB_URL_amd64=https://github.com/coder/code-server/releases/download/v4.150.0/code-server_4.150.0_amd64.deb
-DEB_URL_arm64=https://github.com/coder/code-server/releases/download/v4.150.0/code-server_4.150.0_arm64.deb
-RPM_URL_amd64=https://github.com/coder/code-server/releases/download/v4.150.0/code-server-4.150.0-amd64.rpm
-RPM_URL_arm64=https://github.com/coder/code-server/releases/download/v4.150.0/code-server-4.150.0-arm64.rpm
-SHA256_DEB_amd64=534c93fc2c137fbc1f4a3ae7a883b41dadd60c3741f7b9dc08a4965d41a5adb3
-SHA256_DEB_arm64=cec37d3f1fbc69df31d69bf9a2da7fe77dcf1baff0ccf40cc555812d2c4f7540
-SHA256_RPM_amd64=4043971712f7c23ceeee25743d300f91addad23e4f7389f859dd3efc5ed706c8
-SHA256_RPM_arm64=a595fd0a698f07ee61285539c1605a27c4ef4c501d3b0d0c7f07c65b04e58b46
+DEB_FILE_amd64=code-server_4.151.0_amd64.deb
+DEB_FILE_arm64=code-server_4.151.0_arm64.deb
+RPM_FILE_amd64=code-server-4.151.0-amd64.rpm
+RPM_FILE_arm64=code-server-4.151.0-arm64.rpm
+DEB_URL_amd64=https://github.com/coder/code-server/releases/download/v4.151.0/code-server_4.151.0_amd64.deb
+DEB_URL_arm64=https://github.com/coder/code-server/releases/download/v4.151.0/code-server_4.151.0_arm64.deb
+RPM_URL_amd64=https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-amd64.rpm
+RPM_URL_arm64=https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-arm64.rpm
+SHA256_DEB_amd64=e1b6f213383e0c5021ee5652a68769b99879fbdcc01cc0eac01a16967143be01
+SHA256_DEB_arm64=a7bfacea27dd6540399102df2f4e82197090e933081212d1187b170a809466f2
+SHA256_RPM_amd64=5d4ca6a801208e158daf9c35fef139abe880550a39f710f912143f6a7200cb05
+SHA256_RPM_arm64=5d78a8fb8ec4d729ce979d121621c50fd6251b12e692a2dc1573678767234286
 
 default: all
 all:
