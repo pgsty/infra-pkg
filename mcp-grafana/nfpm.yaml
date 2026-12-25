@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: linux
 section: admin
 priority: optional
-version: "2.7.0"
+version: "2.10.0"
 release: 1PGSTY
 version_schema: semver
 description: Model Context Protocol server for Grafana dashboards, metrics and logs
