@@ -3,7 +3,7 @@ arch: "${ARCH}"
 platform: linux
 section: web
 priority: optional
-version: "0.2.29"
+version: "0.2.32"
 release: 1PGSTY
 version_schema: semver
 description: Multi-user model gateway with usage accounting and quota management
