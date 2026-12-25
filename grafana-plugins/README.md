@@ -1,6 +1,6 @@
 # Grafana Plugins
 
-`plugins-13.3.2.tar.gz` is an intentionally curated one-shot archive. The
+`plugins-13.4.1.tar.gz` is an intentionally curated one-shot archive. The
 package recipe verifies the archive's pinned checksum but does not attempt to
 reconstruct it from individual upstream releases.
 
@@ -112,3 +112,7 @@ Archive SHA256: `d4783b1c718560d83c7f9adef2e45a190bcf43d8306a65aaf28e94fb45b22f0
 ## 2026-12-05 bundle
 
 Updated marcusolsson-json-datasource to 1.4.6. The official ZIP matches the Grafana catalog SHA256 `c76c7d60dcfa452dba36a8e8ddb5bdfc01de3450b43b8a64646c5109253ddeb0`. The other 13 plugins are retained from 13.3.1. Bundle SHA256 `821bee0ee44855c887110992005e681d30ed77caca5b3957a0a6e02b670f8d4d`.
+
+## 2026-12-25 bundle
+
+Updated `marcusolsson-static-datasource` from 6.1.1 to 6.1.2. The [catalog ZIP](https://grafana.com/api/plugins/marcusolsson-static-datasource/versions/6.1.2/download) matches SHA256 `17d5cf4ffa766f3f533a0382fc1f5a02098cfd37630d2f14d833b6d81b664e7d`. All files in the other 13 plugins match the pinned 13.3.2 archive. Bundle SHA256 `f5c100b8d3e0c1a2c9a9498c8871575c23b8c550032359253e899d15eeeb0505`.
